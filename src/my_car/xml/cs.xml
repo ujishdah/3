@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4">
+  <BehaviorTree ID="MainTree">
+    <WhileDoElse>
+      <CheckProgressGame/>
+      <WhileDoElse>
+        <CheckBloodVolume blood="205"/>
+        <ReactiveSequence>
+          <PointOne x="5.0"
+                    y="-3.0"/>
+          <WaitForArrival tolerance="0.5"/>
+        </ReactiveSequence>
+        <Sequence>
+          <ReactiveSequence>
+            <MoveToHome x="0"
+                        y="0"/>
+            <WaitForArrival tolerance="0.5"/>
+          </ReactiveSequence>
+          <WhileNotSuccess>
+            <CheckBloodVolume blood="390"/>
+          </WhileNotSuccess>
+        </Sequence>
+      </WhileDoElse>
+    </WhileDoElse>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Action ID="CheckBloodVolume"
+            editable="true">
+      <input_port name="blood"/>
+    </Action>
+    <Action ID="CheckProgressGame"
+            editable="true"/>
+    <Action ID="MoveToHome"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+    <Action ID="PointOne">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+    <Action ID="WaitForArrival"
+            editable="true">
+      <input_port name="tolerance"/>
+    </Action>
+    <Decorator ID="WhileNotSuccess"
+               editable="true"/>
+  </TreeNodesModel>
+</root>
+<!-- 测试回血 -->

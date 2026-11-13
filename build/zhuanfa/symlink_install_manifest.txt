@@ -1,0 +1,16 @@
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/lib/zhuanfa/zhuanfa_node
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/ament_index/resource_index/package_run_dependencies/zhuanfa
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/ament_index/resource_index/parent_prefix_path/zhuanfa
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/environment/ament_prefix_path.sh
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/environment/ament_prefix_path.dsv
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/environment/path.sh
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/environment/path.dsv
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/local_setup.bash
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/local_setup.sh
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/local_setup.zsh
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/local_setup.dsv
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.dsv
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/ament_index/resource_index/packages/zhuanfa
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/cmake/zhuanfaConfig.cmake
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/cmake/zhuanfaConfig-version.cmake
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.xml

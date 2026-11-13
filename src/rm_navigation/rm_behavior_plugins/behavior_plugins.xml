@@ -1,0 +1,11 @@
+<library path="rm_behavior_plugins">
+  <class name="rm_behavior_plugins/RotateToHeading"
+         type="rm_behavior_plugins::RotateToHeading"
+         base_class_type="nav2_core::Behavior">
+    <description>
+      原地旋转到全局坐标系（global_frame，通常为 map）下的绝对朝向。
+      复用 nav2_msgs/action/Spin 消息，但 target_yaw 的语义是绝对角度（rad），
+      不是相对当前朝向的增量。
+    </description>
+  </class>
+</library>

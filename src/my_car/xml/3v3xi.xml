@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  3v3xi.xml —— RMUL 2027 3V3 “过洞哨”（能穿隧道、上不了高地）控制区态势驱动主行为树
+  （对局在用的 3V3.xml 不动，这是新树。）
+
+  数据流：/sentry/robot_status（含三块控制区进度/归属、控制度、隧道 Buff、虚弱、stamp）
+          -> TacticalStateEstimator（战术状态估计器）（态势：净控制速率、中央状态、高地敌人数、数据是否新鲜）
+          -> TacticalModeSelector（按下面的矩阵选分支，带锁存/最短驻留/冷却防抖，原因写 {tactic_reason}）
+          -> ReactiveFallback 四个分支（ScriptCondition tactic_mode == N 守门，换模式时旧分支被 halt、导航目标取消）
+  坐标/区域/阈值：全在 map/3v3xi_zones.xml（LoadZoneConfig 加载并做禁区校验，写进黑板），本文件只写名字。
+
+  决策矩阵（净控制速率 = 我方已控制区数 - 敌方已控制区数）：
+    中央状态            | 高地状态                | 净控制  | 模式            | 关键动作
+    敌方正在占领(1~4)   | 任意                    | 任意    | 2 中央 A 紧急抢点 | 去中央己方侧边缘踩卡（冻结敌方进度），小陀螺来回
+    双方同踩(争夺)      | 任意                    | 任意    | 2 中央 留守/支援 | 同上，分支不抖
+    中立/我方进度衰减    | 敌方没控高地              | >= 0    | 2 中央 B 稳步控点 | 进中央边缘刷满 5，满了退回保守架枪
+    我方控制(5)         | 我方>=1、敌方 0          | +1~+2   | 4 保守消耗      | 开阔区架枪，周期穿己方隧道到北侧刷 Buff
+    我方控制/争夺中     | 敌方控 2 处高地/锚定       | -1~-2   | 3 激进突袭      | 穿己方隧道拿 Buff，冲敌方半场后场
+    敌方控制(5)         | 敌方>=1                 | -2~-3   | 中央只 1 台且血量够 -> 2 中央 C 强冲；重兵 -> 3 激进穿洞换家
+  优先级：1 自保（血量 < hp_retreat 或虚弱）> 2 中央 > 3 激进 > 4 保守（默认/数据不新鲜/虚弱放弃后）。
+
+  运行（仿真）：
+    source sim_env.sh && source /opt/ros/humble/setup.bash && source install/setup.bash
+    ros2 launch my_car sim_decision.launch.py stage:=all rviz:=false tree:=3v3xi.xml game_process:=4
+    ros2 topic echo /tactical_state      # JSON：当前分支、原因、态势
+  Groot2 连 1667 端口能看到每个分支的运行状态和黑板里的 {tactic_reason}。
+-->
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+
+    <ReactiveSequence name="3v3xi主循环">
+      <LoadZoneConfig config="map/3v3xi_zones.xml"/>
+      <TacticalStateEstimator net_control_rate="{net_control_rate}"
+                              mid_zone_state="{mid_zone_state}"
+                              enemy_on_highland_num="{enemy_on_highland_num}"
+                              data_fresh="{data_fresh}"
+                              tunnel_buff_active="{tunnel_buff_active}"
+                              tunnel_buff_remaining_s="{tunnel_buff_remaining_s}"
+                              virtual_state="{virtual_state}"
+                              our_control_score="{our_control_score}"
+                              enemy_control_score="{enemy_control_score}"
+                              current_hp="{current_hp}"
+                              remain_time="{remain_time}"
+                              tactical_state="{tactical_state}"/>
+      <CheckProgressGame/>
+      <TacticalModeSelector tactical_state="{tactical_state}"
+                            branch_failed="{branch_failed}"
+                            tactic_mode="{tactic_mode}"
+                            tactic_reason="{tactic_reason}"
+                            center_case="{center_case}"
+                            aggr_route="{aggr_route}"
+                            cons_trip="{cons_trip}"
+                            cons_trip_allowed="{cons_trip_allowed}"/>
+      <!-- 唯一的 /mode 发布者：分支写 {chassis_mode}，隧道里强制 0 收枪头 -->
+      <XiChassisMode mode="{chassis_mode}"
+                     home_flag="{home_flag}"/>
+      <ForceSuccess>
+        <PoseBasedAttitudeMode/>
+      </ForceSuccess>
+
+      <ReactiveFallback name="四分支_优先级从高到低">
+
+        <ReactiveSequence name="1_自保与虚弱恢复">
+          <ScriptCondition code="tactic_mode == 1"/>
+          <SubTree ID="SelfPreserve" _autoremap="true"/>
+        </ReactiveSequence>
+
+        <ReactiveSequence name="2_中央控制区_紧急接管与续点">
+          <ScriptCondition code="tactic_mode == 2"/>
+          <CheckNoFireZone/>
+          <SubTree ID="CenterControl" _autoremap="true"/>
+        </ReactiveSequence>
+
+        <ReactiveSequence name="3_激进_穿洞绕后">
+          <ScriptCondition code="tactic_mode == 3"/>
+          <CheckNoFireZone/>
+          <SubTree ID="AggressiveFlank" _autoremap="true"/>
+        </ReactiveSequence>
+
+        <ReactiveSequence name="4_保守_己方半场远程消耗_默认">
+          <CheckNoFireZone/>
+          <SubTree ID="Conservative" _autoremap="true"/>
+        </ReactiveSequence>
+
+      </ReactiveFallback>
+    </ReactiveSequence>
+  </BehaviorTree>
+
+
+  <!-- 1 自保与虚弱恢复：回补给区（回血 25%/s、刷卡解除虚弱）；去不了就退西侧走廊安全点。
+       等多久由 TacticalModeSelector 决定：血量 >= hp_resume 且不虚弱就解除，self_timeout_s 还没解除就放弃退保守。
+       不用 WhileNotSuccess（它内部 while(true) 会卡死整棵树），等待是不阻塞的 XiHold。 -->
+  <BehaviorTree ID="SelfPreserve">
+    <Sequence _onFailure="branch_failed := 1">
+      <Script code="chassis_mode := 3"/>
+      <Fallback name="回补给区_去不了就退安全点">
+        <XiNavigateRoute name="回补给区" route="to_supply"/>
+        <Sequence name="补给区不可达">
+          <XiNavigateRoute name="退己方半场安全点" route="to_safe_point"/>
+          <Script code="chassis_mode := 4"/>
+          <XiHold name="安全点待命" label="补给区去不了，在西侧走廊等分支切换"/>
+        </Sequence>
+      </Fallback>
+      <Script code="chassis_mode := 4"/>
+      <XiHold name="补给区等回血和解除虚弱" label="血量回到 hp_resume 且虚弱解除后由仲裁切走"/>
+    </Sequence>
+  </BehaviorTree>
+
+
+  <!-- 2 中央控制区：A 敌方正在占领 / 争夺 / C 敌控只 1 台 / B 中立或我方进度衰减。
+       动作相同：去中央己方侧边缘（不进中心），踩上卡开小陀螺，在两个己方侧边缘点之间来回，别站着当靶子。 -->
+  <BehaviorTree ID="CenterControl">
+    <Sequence _onFailure="branch_failed := 2">
+      <Script code="chassis_mode := 3"/>
+      <XiNavigateRoute name="进中央己方侧边缘" route="to_center_edge"/>
+      <Script code="chassis_mode := 4"/>
+      <SubTree ID="Patrol2" route_a="center_patrol_a" route_b="center_patrol_b" pause="{patrol_pause_s}"
+               _autoremap="true"/>
+    </Sequence>
+  </BehaviorTree>
+
+
+  <!-- 3 激进：{aggr_route} = aggr_tunnel（经补给区穿己方隧道顺路拿 Buff）或 aggr_direct（Buff 剩余 > 30s 不绕）。
+       整条路线一个 navigate_through_poses 目标，中间不停车；到敌方后场在两点间小陀螺来回压迫。
+       撤退由仲裁判断（血量、敌人下高地回防、中央有风险、终局保分、导航失败）。 -->
+  <BehaviorTree ID="AggressiveFlank">
+    <Sequence _onFailure="branch_failed := 3">
+      <Script code="chassis_mode := 3"/>
+      <XiNavigateRoute name="穿洞或直插敌方半场" route="{aggr_route}"/>
+      <Script code="chassis_mode := 4"/>
+      <SubTree ID="Patrol2" route_a="aggr_patrol_a" route_b="aggr_patrol_b" pause="{patrol_pause_s}"
+               _autoremap="true"/>
+    </Sequence>
+  </BehaviorTree>
+
+
+  <!-- 4 保守（默认）：开阔区架枪（盯中央中心和己方高地南坡道口），小范围来回；
+       Buff 快到期（{cons_trip}）或驻守满 hold_open_max_s 后，数据新鲜就经补给区穿己方隧道到北侧架枪
+       （补给区卡 -> 隧道卡，顺路刷 1.5 倍冷却），再穿回来。数据不新鲜时不过洞，只在开阔区。 -->
+  <BehaviorTree ID="Conservative">
+    <Sequence _onFailure="branch_failed := 4">
+      <Script code="chassis_mode := 3"/>
+      <XiNavigateRoute name="回开阔区架枪点" route="to_overwatch_open"/>
+      <KeepRunningUntilFailure>
+        <Sequence name="保守巡航循环">
+          <Script code="chassis_mode := 4"/>
+          <Parallel success_count="1" failure_count="2">
+            <XiHold name="开阔区架枪" label="Buff 快到期或驻守满时间就去隧道口"
+                    min_seconds="{hold_open_min_s}" seconds="{hold_open_max_s}" until="{cons_trip}"/>
+            <SubTree ID="Patrol2" route_a="cons_patrol_a" route_b="cons_patrol_b" pause="{patrol_pause_s}"
+                     _autoremap="true"/>
+          </Parallel>
+          <ReactiveSequence name="需要已核验增益且数据持续新鲜才穿洞">
+            <ScriptCondition code="cons_trip == 1 &amp;&amp; cons_trip_allowed == 1"/>
+              <Script code="chassis_mode := 3"/>
+              <XiNavigateRoute name="经补给区穿隧道到北侧" route="cons_to_north"/>
+              <Script code="chassis_mode := 4"/>
+              <XiHold name="隧道口北侧架枪" seconds="{hold_north_s}"/>
+              <Script code="chassis_mode := 3"/>
+              <XiNavigateRoute name="穿隧道回开阔区" route="cons_to_open"/>
+          </ReactiveSequence>
+        </Sequence>
+      </KeepRunningUntilFailure>
+    </Sequence>
+  </BehaviorTree>
+
+  
+  <!-- 两点来回（不阻塞）。导航失败就原地等 pause 秒再试，不会 10Hz 狂发目标。 -->
+  <BehaviorTree ID="Patrol2">
+    <KeepRunningUntilFailure>
+      <Sequence>
+        <Fallback>
+          <XiNavigateRoute name="巡逻点A" route="{route_a}"/>
+          <XiHold name="A点不可达稍等" seconds="{pause}"/>
+        </Fallback>
+        <XiHold name="A点停留" seconds="{pause}"/>
+        <Fallback>
+          <XiNavigateRoute name="巡逻点B" route="{route_b}"/>
+          <XiHold name="B点不可达稍等" seconds="{pause}"/>
+        </Fallback>
+        <XiHold name="B点停留" seconds="{pause}"/>
+      </Sequence>
+    </KeepRunningUntilFailure>
+  </BehaviorTree>
+
+
+
+
+  
+
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Action ID="LoadZoneConfig" editable="true">
+      <input_port name="config" default="map/3v3xi_zones.xml">区域/航点/阈值配置文件</input_port>
+    </Action>
+    <Action ID="TacticalStateEstimator" editable="true">
+      <input_port name="config" default="map/3v3xi_zones.xml"/>
+      <output_port name="net_control_rate">我方已控制区数 - 敌方 [-3,3]</output_port>
+      <output_port name="mid_zone_state">0未知 1我方控制 2敌方占领中 3争夺 4中立/衰减</output_port>
+      <output_port name="enemy_on_highland_num">高地上的敌人数，-1 未知</output_port>
+      <output_port name="data_fresh"/>
+      <output_port name="tunnel_buff_active"/>
+      <output_port name="tunnel_buff_remaining_s"/>
+      <output_port name="virtual_state"/>
+      <output_port name="our_control_score"/>
+      <output_port name="enemy_control_score"/>
+      <output_port name="current_hp"/>
+      <output_port name="remain_time"/>
+      <output_port name="tactical_state"/>
+    </Action>
+    <Action ID="TacticalModeSelector" editable="true">
+      <input_port name="config" default="map/3v3xi_zones.xml"/>
+      <input_port name="tactical_state"/>
+      <inout_port name="branch_failed"/>
+      <output_port name="tactic_mode">1自保 2中央 3激进 4保守</output_port>
+      <output_port name="tactic_reason"/>
+      <output_port name="center_case"/>
+      <output_port name="aggr_route"/>
+      <output_port name="cons_trip"/>
+      <output_port name="cons_trip_allowed"/>
+    </Action>
+    <Action ID="XiChassisMode" editable="true">
+      <input_port name="config" default="map/3v3xi_zones.xml"/>
+      <input_port name="mode" default="3"/>
+      <input_port name="retract_area" default="tunnel_retract"/>
+      <output_port name="home_flag"/>
+    </Action>
+    <Action ID="XiNavigateRoute" editable="true">
+      <input_port name="route">路线名或 ; 隔开的航点名</input_port>
+      <input_port name="config" default="map/3v3xi_zones.xml"/>
+      <input_port name="timeout_s" default="-1"/>
+    </Action>
+    <Action ID="XiHold" editable="true">
+      <input_port name="seconds" default="-1"/>
+      <input_port name="min_seconds" default="0"/>
+      <input_port name="until"/>
+      <input_port name="label" default=""/>
+    </Action>
+    <Condition ID="CheckProgressGame" editable="true"/>
+    <Condition ID="CheckNoFireZone" editable="true"/>
+    <Condition ID="PoseBasedAttitudeMode" editable="true"/>
+  </TreeNodesModel>
+</root>

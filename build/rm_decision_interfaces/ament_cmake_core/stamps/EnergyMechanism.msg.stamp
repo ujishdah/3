@@ -1,0 +1,1 @@
+int32 energymechanism # 0 = 不开符，1 = 去开符

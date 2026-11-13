@@ -1,0 +1,93 @@
+gicp_relocalization_node:
+  ros__parameters:
+    # 通用配置
+    mode: "initial_guess" # 可选值："multi_guess"、"initial_guess"
+    target_pcd_file: "/home/jc/hx_Sentry_jc_2025_small_pointlio/src/rm_nav_bringup/pcd/scan1.pcd"
+    # target_pcd_file: "src/perception/icp_relocalization/pcd/cloudlab_processed_red.pcd"
+    # target_pcd_file: "src/perception/point_lio/PCD/scans_1.pcd"
+    map_frame: "map"
+    visualization_en: true
+    source_cloud_topic: "/cloud_registered"
+    alignment_frequency: 2.0
+    accumulate_frames: 1
+    tf_publish_frequency: 100.0
+    # 收敛判据
+    gicp:
+      # small_gicp 的原始误差与点数相关。<= 0 表示禁用这个旧版安全阈值。
+      score_threshold: -1.0
+      # 主要质量门限，稀疏的 /cloud_registered 与稠密的全量点云共用。
+      normalized_score_threshold: 0.2  # 原始得分 / GICP 内点数
+      min_inlier_ratio: 0.5            # GICP 内点数 / 降采样后的源点云点数
+      min_overlap_ratio: 0.5           # 落在最大对应距离内的源点云点数占比
+      # 先做 0.5 m 的粗配准，再用更严格的 0.2 m 做精配准。
+      fine_alignment:
+        enable: true
+        coarse_first_window_only: false  # 后续稳定窗口使用已接受的位姿，仅做精配准 GICP
+        max_correspondence_distance: 0.2
+      # 先记录数据，观察实车分布后再启用这个门限。
+      planar_observability:
+        enable: false
+        min_eigen_ratio: 0.001
+      target_voxel_leaf_size: 0.05
+      source_voxel_leaf_size: 0.05  # 保留 0.05 m 的地图分辨率，同时降低全量点云作为源点云的开销
+      local_map_radius: 12.0        # 覆盖 ±8 m 的源点云 ROI，并留有余量
+      max_correspondence_distance: 0.5
+      max_iterations: 100
+      transformation_epsilon: 0.01
+      euclidean_fitness_epsilon: 0.01
+    # 三个独立的累积窗口必须在 XY 和 yaw 上保持一致。
+    converged_count_threshold: 3
+    convergence:
+      max_xy_spread: 0.15   # 米，两两之间最大 XY 距离
+      max_yaw_spread: 0.02  # 弧度，两两之间最大 yaw 差值
+
+    # 开机静态重定位必须保持在给定初始位姿附近。
+    initial_pose_guard:
+      enable: true
+      max_translation_correction: 0.4  # 米，仅 XY
+      max_yaw_correction: 0.2         # 弧度
+
+    # 可开关的 CSV 输出，用于实车阈值验证。
+    results:
+      enable: true
+      path: "src/rm_localization/icp_relocalization/gicp_relocalization_results.csv"
+
+    # 连续低频重定位
+    enable_continuous_relocalization: false
+    max_tracking_lost_count: 3
+    continuous_relocalization:
+      max_translation_jump: 0.3 # 米
+      max_yaw_jump: 0.18         # 弧度
+
+    timeout_seconds: 40.0  # 超时时间（秒）
+    # default_pose_on_timeout: [5.0, 7.0, 0.0, 0.0, 0.0, 0.0]  # 超时后发布的默认位姿
+    default_pose_on_timeout: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]  # 超时后发布的默认位姿
+    # default_pose_on_timeout: [13.5, 4.8, 0.0, 0.0, 0.0, 3.14]  # 超时后发布的默认位姿
+
+    # 初始位姿 (x, y, z, roll, pitch, yaw) —— 当 mode 为 "initial_guess" 时使用
+    #initial_pose: [4.234, 7.3, 0.0, 0.0, 0.0, 0.04]
+    # initial_pose: [13.5, 4.8, 0.0, 0.0, 0.0, 3.14]
+    initial_pose: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+    # 多猜测参数
+    multi_guess:
+      search_rectangles: [0.0, 3.0, 0.0, 3.0, -2.0, 0.0, -1.0, 1.0]
+      z_candidates: [0.0, 0.4]
+      step_x: 2.0
+      step_y: 2.0
+      step_yaw: 0.785398
+
+    # 保留地面和斜坡点。下面的源点云裁剪仅作为大致的传感器 ROI。
+    height_filter:
+      enable: true
+      min_z: -0.5
+      max_z: 2.5
+
+    # 源点云裁剪参数
+    source_crop:
+      enable: true
+      min_x: -8.0
+      max_x: 8.0
+      min_y: -8.0
+      max_y: 8.0
+      min_z: -0.5
+      max_z: 3.0

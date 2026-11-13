@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="MainTree">
+  <include path="go_home.xml"/>
+
+  <include path="abc_zhong.xml"/>
+
+  <include path="abc_patrols.xml"/>
+
+  <BehaviorTree ID="MainTree">
+    <ReactiveSequence>
+      <CheckSemanticAreaMode/>
+      <PoseBasedAttitudeMode/>
+      <CheckNoFireZone/>
+      <SubTree ID="abc_zhong"
+               name="中场三点巡逻"
+               _blackboard="MainTree"
+               sleep_ms="10000"
+                       x1="7"
+                       x2="12"
+                       x3="9.1"
+                       y1="-2.8"
+                       y2="0"
+                       y3="-4"
+               _autoremap="true"/>
+    </ReactiveSequence>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Action ID="CheckNoFireZone"
+            editable="true"/>
+    <Condition ID="CheckSemanticAreaMode"
+               editable="true"/>
+    <Action ID="PoseBasedAttitudeMode"
+            editable="true"/>
+  </TreeNodesModel>
+
+</root>

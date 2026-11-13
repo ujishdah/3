@@ -1,0 +1,115 @@
+[0.008s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car -- -j14 -l14
+[0.039s] Consolidate compiler generated dependencies of target t01
+[0.047s] [ 50%] Built target my_car_rotate_to_heading
+[0.048s] [ 75%] Building CXX object CMakeFiles/t01.dir/src/t01.cpp.o
+[29.309s] [100%] Linking CXX executable t01
+[29.559s] [100%] Built target t01
+[29.567s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car -- -j14 -l14
+[29.573s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car
+[29.577s] -- Install configuration: "Release"
+[29.578s] -- Execute custom install script
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car//behavior_plugins.xml
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/my_car/t01
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/libmy_car_rotate_to_heading.so
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckAim.h
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckAtPosition.hpp
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckBase.hpp
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckBloodVolume.hpp
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckBulletsFired.hpp
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckEnemyOutpost.hpp
+[29.578s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckEnergy.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckEnergyMechanism.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckNoFireZone.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckProgressGame.h
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckRemainingTime.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckSemanticAreaEnemy.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckSemanticAreaMode.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckSemanticAreahome.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/EnergyMechanism.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/FollowAction.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/IsAim.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/Iterate.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/LoadZoneConfig.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/MoveToHome.h
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/Parallel.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/PointOne.h
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/PoseBasedAttitudeMode.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/RandomSelector.hpp
+[29.579s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/RotateToHeadingAction.hpp
+[29.579s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/RunOnceDecorator.hpp
+[29.584s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendGoalCondition.hpp
+[29.584s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendGoalSync.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendGoalThroughSync.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendStop.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SetChassisMode.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/TacticalModeSelector.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/TacticalStateEstimator.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/WaitForArrival.h
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/WhileNotSuccess.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiChassisMode.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiConfig.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiHold.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiNavigateRoute.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiPose.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/rotate_to_heading.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/semantic_map.hpp
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/zhuiji01.h
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/3V3.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/3v3xi.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7 2.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7ce.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7huijia.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7kaifu.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7kaihuo.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7sandian.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7shijian.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 basegou.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 goulixian.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 timegou.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 timegouliantiao.xml
+[29.585s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7zhuantai.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7zhuiji002.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7zitai.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/abc_home.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/abc_patrols.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/abc_zhong.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/cs.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/go2ab.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/go2abc_feedback.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/go_home.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/r_zhongxin.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/zs.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/launch/my_car_launch.py
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/launch/sim_decision.launch.py
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/3v3dong.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/3v3initialmap.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/3v3xi_zones.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/77home.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/77yyzhuiji.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/77yyzitai.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/cs.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/no_fire_zones.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/testyou.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/testzhong.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/testzuo.xml
+[29.586s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/rviz/sentry_sim.rviz
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/urdf/sentry.urdf
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/package_run_dependencies/my_car
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/parent_prefix_path/my_car
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/ament_prefix_path.sh
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/ament_prefix_path.dsv
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/path.sh
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/path.dsv
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.bash
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.sh
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.zsh
+[29.587s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.dsv
+[29.587s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.dsv
+[29.593s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/packages/my_car
+[29.593s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/nav2_core__pluginlib__plugin/my_car
+[29.593s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/cmake/ament_cmake_export_dependencies-extras.cmake
+[29.593s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/cmake/my_carConfig.cmake
+[29.593s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/cmake/my_carConfig-version.cmake
+[29.593s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.xml
+[29.594s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car

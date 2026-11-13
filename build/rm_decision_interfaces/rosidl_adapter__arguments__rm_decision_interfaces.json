@@ -1,0 +1,19 @@
+{
+  "package_name": "rm_decision_interfaces",
+  "non_idl_tuples": [
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/AllRobotHP.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/Armor.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/Attitude.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/FriendLocation.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/GoalXY.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/Mode.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/RFID.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/RobotStatus.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/SpeedSolve.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/Flag.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/UdpData.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/Yaw.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/FireFlag.msg",
+    "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces:msg/EnergyMechanism.msg"
+  ]
+}

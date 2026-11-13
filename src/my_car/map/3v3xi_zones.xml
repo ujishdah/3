@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  3v3xi（过洞哨）区域 / 航点 / 路线 / 阈值配置 —— 坐标、阈值只写在这里，行为树 xml/3v3xi.xml 只引用名字。
+
+  坐标系：map（rm_nav_bringup/map/map1.yaml，由 RMUL2027_3V3_V1.0.0.STL 生成，分辨率 0.05，原点 -1,-1）。
+    实测：两块高地在 map1 里是 x 2.80~4.80 / y 3.30~7.35 与 x 7.80~9.80 / y 1.25~5.30，
+    正好等于规则手册图 3-5/3-8 的场地坐标（高地 2000x4060，左下角 2500,3000）整体 +0.3 m，
+    即  map = 场地坐标 + 0.3（四周 0.3 m 是围墙），场地中心 = map (6.3, 4.3)。
+    工作台缺口在 map1 的左上角 (0.30~1.05, 7.85~8.30)，与手册“红方补给区左上角工作台 750x450”一致，
+    所以 map1 的左上是红方。下面全部按红方视角写；打蓝方且 map 坐标系与红方相同（同一张场地图）时，
+    把 side 改成 blue，所有点会绕场地中心做中心对称。
+  来源：规则手册图 3-5（尺寸）、3-6（补给区 2500x2000、工作台）、3-8（高地）、3-9（隧道增益点）、
+    3-10（控制区 1200/3000）+ map1.pgm 实测。实车前必须在 RViz 里对照实际定位地图再核一遍。
+  航点可达性：按 Nav2 robot_radius=0.25 膨胀后用 A* 逐段验证过（离障碍最近 0.35 m，均不穿敌方补给禁区）。
+  转弯设计：Nav2 跟踪器前瞻 1~2 m 会切弯，RemovePassedGoals 在离中间点 0.7 m 时就换下一个点，
+    所以路线的转弯点都放在离高地角 >= 1 m 的空地上（sw_turn、center_south、center_ne、tunnel_exit），
+    进出隧道都沿通道中线（y=7.75）直进直出；路线按车所在区域（reg_*）选走法，见 <Routes>。
+-->
+<XiZoneConfig version="1" frame="map" side="red" mirror_center_x="6.3" mirror_center_y="4.3">
+
+  <Areas>
+    <!-- forbidden="true"：航点不得落在里面，也不得离它近于 forbidden_margin（加载时校验，不过就拒绝启动） -->
+    <Area name="own_highland" forbidden="true" desc="己方(红)高地本体，过洞哨上不去，绝不能把目标设到这里">
+      <Point x="2.80" y="3.30"/><Point x="4.80" y="3.30"/><Point x="4.80" y="7.35"/><Point x="2.80" y="7.35"/>
+    </Area>
+    <Area name="enemy_highland" forbidden="true" desc="敌方(蓝)高地本体">
+      <Point x="7.80" y="1.25"/><Point x="9.80" y="1.25"/><Point x="9.80" y="5.30"/><Point x="7.80" y="5.30"/>
+    </Area>
+    <Area name="enemy_supply" forbidden="true" desc="敌方补给区 = 我方补给禁区，停留 >3s 黄牌（R45）">
+      <Point x="9.80" y="0.30"/><Point x="12.30" y="0.30"/><Point x="12.30" y="2.30"/><Point x="9.80" y="2.30"/>
+    </Area>
+
+    <Area name="own_supply" desc="己方补给区兼启动区 2500x2000：回血 25%/s、刷卡解除虚弱、隧道增益点之一">
+      <Point x="0.30" y="6.30"/><Point x="2.80" y="6.30"/><Point x="2.80" y="8.30"/><Point x="0.30" y="8.30"/>
+    </Area>
+    <Area name="center_zone" desc="中央控制区 3000x3000，过洞哨唯一能踩的控制区">
+      <Point x="4.80" y="2.80"/><Point x="7.80" y="2.80"/><Point x="7.80" y="5.80"/><Point x="4.80" y="5.80"/>
+    </Area>
+    <Area name="own_highland_zone" desc="己方高地控制区 1200x1200（只做态势参考）">
+      <Point x="3.20" y="4.50"/><Point x="4.40" y="4.50"/><Point x="4.40" y="5.70"/><Point x="3.20" y="5.70"/>
+    </Area>
+    <Area name="enemy_highland_zone" desc="敌方高地控制区 1200x1200（只做态势参考）">
+      <Point x="8.20" y="2.90"/><Point x="9.40" y="2.90"/><Point x="9.40" y="4.10"/><Point x="8.20" y="4.10"/>
+    </Area>
+    <Area name="own_tunnel" desc="己方隧道：己方高地北端与北墙之间 0.8m 宽的通道">
+      <Point x="2.80" y="7.35"/><Point x="4.80" y="7.35"/><Point x="4.80" y="8.30"/><Point x="2.80" y="8.30"/>
+    </Area>
+    <Area name="own_tunnel_card" desc="己方隧道增益点（手册图 3-9），与补给区卡 3s 内先后检测到 = 1.5 倍冷却 60s">
+      <Point x="3.95" y="7.35"/><Point x="4.80" y="7.35"/><Point x="4.80" y="8.30"/><Point x="3.95" y="8.30"/>
+    </Area>
+    <Area name="tunnel_retract" desc="收枪头区：车心在里面时底盘模式强制 0。隧道两端各多留 0.6m（车半径 0.25 + 收枪延时）">
+      <Point x="2.20" y="7.10"/><Point x="5.40" y="7.10"/><Point x="5.40" y="8.30"/><Point x="2.20" y="8.30"/>
+    </Area>
+    <Area name="own_open_area" desc="己方启动区外侧开阔区 4500x3000（保守巡航/远程架枪）">
+      <Point x="0.30" y="0.30"/><Point x="4.80" y="0.30"/><Point x="4.80" y="3.30"/><Point x="0.30" y="3.30"/>
+    </Area>
+    <Area name="enemy_open_area" desc="敌方启动区外侧开阔区（激进时的压迫区域）">
+      <Point x="7.80" y="5.30"/><Point x="12.30" y="5.30"/><Point x="12.30" y="8.30"/><Point x="7.80" y="8.30"/>
+    </Area>
+
+    <!-- 选路线走法用的粗分区（覆盖全场可走区域；重叠处按 <Option> 顺序先命中先用） -->
+    <Area name="reg_west" desc="西侧：己方补给区 + 西侧走廊（己方高地西边）">
+      <Point x="0.30" y="3.30"/><Point x="2.80" y="3.30"/><Point x="2.80" y="8.30"/><Point x="0.30" y="8.30"/>
+    </Area>
+    <Area name="reg_south" desc="南侧：己方开阔区 + 中央南边的通道">
+      <Point x="0.30" y="0.30"/><Point x="7.80" y="0.30"/><Point x="7.80" y="2.80"/><Point x="4.80" y="2.80"/>
+      <Point x="4.80" y="3.30"/><Point x="0.30" y="3.30"/>
+    </Area>
+    <Area name="reg_north" desc="北侧：隧道 + 中央北边到敌方高地西边">
+      <Point x="2.80" y="7.35"/><Point x="4.80" y="7.35"/><Point x="4.80" y="5.80"/><Point x="7.80" y="5.80"/>
+      <Point x="7.80" y="8.30"/><Point x="2.80" y="8.30"/>
+    </Area>
+    <Area name="reg_enemy" desc="敌方半场：敌方高地以东（含敌方开阔区、东侧走廊）">
+      <Point x="7.80" y="0.30"/><Point x="12.30" y="0.30"/><Point x="12.30" y="8.30"/><Point x="7.80" y="8.30"/>
+    </Area>
+  </Areas>
+
+  <Waypoints>
+    <Waypoint name="supply"           x="1.60"  y="6.90" desc="补给区中部：回血/解除虚弱（离工作台、高地都 >1m）"/>
+    <Waypoint name="safe_point"       x="1.60"  y="4.80" desc="补给区去不了时的己方半场安全点：西侧走廊，高地挡住中央视线"/>
+    <Waypoint name="west_corridor"    x="1.60"  y="4.80" desc="西侧走廊（开阔区和补给区之间）"/>
+    <Waypoint name="sw_turn"          x="1.70"  y="2.60" desc="开阔区西北角转弯点：绕己方高地西南角时在这里转，离高地角 1.3m"/>
+    <Waypoint name="tunnel_entry"     x="1.50"  y="7.75" desc="隧道西口外，通道中线上，仍在补给区里（先刷补给区卡）"/>
+    <Waypoint name="tunnel_exit"      x="6.20"  y="7.75" desc="隧道东口外 1.4m，通道中线上（已过隧道增益卡、已出收枪头区）"/>
+    <Waypoint name="overwatch_open"   x="3.60"  y="2.10" desc="开阔区架枪点：看得到中央中心、己方高地南端坡道口、敌方隧道出来的南路"/>
+    <Waypoint name="overwatch_open_b" x="2.40"  y="1.60" desc="开阔区架枪点 B（来回移动，别当固定靶；离 sw_turn 1.2m）"/>
+    <Waypoint name="overwatch_north"  x="6.60"  y="7.60" desc="隧道口北侧架枪点：通道中线延长线上，往南看中央，随时可退进隧道"/>
+    <Waypoint name="center_south"     x="5.60"  y="2.30" desc="中央南侧进场转弯点（中央控制区外 0.5m，离己方高地东南角 1.3m）"/>
+    <Waypoint name="center_edge_a"    x="5.60"  y="3.40" desc="中央控制区己方侧（西南角内，离高地东南角 0.8m），踩卡点"/>
+    <Waypoint name="center_edge_b"    x="5.70"  y="4.70" desc="中央控制区己方侧（西边内 0.9m），踩卡来回点"/>
+    <Waypoint name="center_ne"        x="7.00"  y="6.20" desc="中央东北进场转弯点（从敌方半场回中央时用，离敌方高地西北角 1.2m）"/>
+    <Waypoint name="north_mid"        x="6.40"  y="6.90" desc="中央北侧通道（不绕隧道去敌方半场、从敌方半场撤回时经过）"/>
+    <Waypoint name="enemy_flank"      x="9.30"  y="6.90" desc="敌方开阔区，敌方高地北端外 1.6m"/>
+    <Waypoint name="enemy_backline"   x="11.10" y="4.40" desc="敌方后场东侧走廊：盯敌方补给区出口和敌方高地背面，离敌方补给禁区 2.1m"/>
+  </Waypoints>
+
+  <Routes>
+    <!-- 一条路线 = 一个 navigate_through_poses 目标，中间点不停车，只有终点停。
+         有 <Option> 的按车当前所在区域选走法（先命中先用，from 为空的是默认）。 -->
+    <Route name="to_supply">
+      <Option from="reg_west"              points="supply"/>
+      <Option from="reg_south center_zone" points="sw_turn supply"/>
+      <Option from="reg_north"             points="tunnel_entry supply"/>
+      <Option from="reg_enemy"             points="enemy_flank north_mid tunnel_entry supply"/>
+      <Option                              points="supply"/>
+    </Route>
+    <Route name="to_safe_point">
+      <Option from="reg_west"              points="safe_point"/>
+      <Option from="reg_south center_zone" points="sw_turn safe_point"/>
+      <Option from="reg_north"             points="tunnel_entry safe_point"/>
+      <Option from="reg_enemy"             points="enemy_flank north_mid tunnel_entry safe_point"/>
+      <Option                              points="safe_point"/>
+    </Route>
+    <Route name="to_center_edge">
+      <Option from="reg_south"             points="center_south center_edge_a"/>
+      <Option from="reg_west"              points="sw_turn center_south center_edge_a"/>
+      <Option from="center_zone"           points="center_edge_a"/>
+      <Option from="own_tunnel"            points="tunnel_exit center_edge_b"/>
+      <Option from="reg_north"             points="center_edge_b"/>
+      <Option from="reg_enemy"             points="enemy_flank center_ne center_edge_b"/>
+      <Option                              points="center_edge_a"/>
+    </Route>
+    <Route name="center_patrol_a"    points="center_edge_b"/>
+    <Route name="center_patrol_b"    points="center_edge_a"/>
+    <!-- 激进：Buff 不够时“顺路”才穿隧道（车在己方西侧/南侧）；已经在中央/北侧/敌方半场就不回头绕 -->
+    <Route name="aggr_tunnel">
+      <Option from="reg_west"              points="tunnel_entry tunnel_exit enemy_flank enemy_backline"/>
+      <Option from="reg_south"             points="sw_turn tunnel_entry tunnel_exit enemy_flank enemy_backline"/>
+      <Option from="own_tunnel"            points="tunnel_exit enemy_flank enemy_backline"/>
+      <Option from="reg_enemy"             points="enemy_flank enemy_backline"/>
+      <Option                              points="north_mid enemy_flank enemy_backline"/>
+    </Route>
+    <Route name="aggr_direct">
+      <Option from="reg_west"              points="tunnel_entry tunnel_exit enemy_flank enemy_backline"/>
+      <Option from="reg_south"             points="center_south north_mid enemy_flank enemy_backline"/>
+      <Option from="own_tunnel"            points="tunnel_exit enemy_flank enemy_backline"/>
+      <Option from="reg_enemy"             points="enemy_flank enemy_backline"/>
+      <Option                              points="north_mid enemy_flank enemy_backline"/>
+    </Route>
+    <Route name="aggr_patrol_a"      points="enemy_flank"/>
+    <Route name="aggr_patrol_b"      points="enemy_backline"/>
+    <!-- 保守：从哪儿回开阔区；从敌方半场撤回一律走北边经中央，绝不从敌方补给禁区旁边绕南路 -->
+    <Route name="to_overwatch_open">
+      <Option from="reg_south"             points="overwatch_open"/>
+      <Option from="reg_west"              points="sw_turn overwatch_open"/>
+      <Option from="own_tunnel"            points="tunnel_entry west_corridor sw_turn overwatch_open"/>
+      <Option from="center_zone reg_north" points="center_south overwatch_open"/>
+      <Option from="reg_enemy"             points="enemy_flank north_mid center_south overwatch_open"/>
+      <Option                              points="overwatch_open"/>
+    </Route>
+    <Route name="cons_patrol_a">
+      <Option from="reg_south"             points="overwatch_open_b"/>
+      <Option from="reg_west"              points="sw_turn overwatch_open_b"/>
+      <Option from="own_tunnel"            points="tunnel_entry west_corridor sw_turn overwatch_open_b"/>
+      <Option from="center_zone reg_north" points="center_south overwatch_open_b"/>
+      <Option from="reg_enemy"             points="enemy_flank north_mid center_south overwatch_open_b"/>
+      <Option                              points="overwatch_open_b"/>
+    </Route>
+    <Route name="cons_patrol_b">
+      <Option from="reg_south"             points="overwatch_open"/>
+      <Option from="reg_west"              points="sw_turn overwatch_open"/>
+      <Option from="own_tunnel"            points="tunnel_entry west_corridor sw_turn overwatch_open"/>
+      <Option from="center_zone reg_north" points="center_south overwatch_open"/>
+      <Option from="reg_enemy"             points="enemy_flank north_mid center_south overwatch_open"/>
+      <Option                              points="overwatch_open"/>
+    </Route>
+    <Route name="cons_to_north"      points="sw_turn west_corridor tunnel_entry overwatch_north"/>
+    <Route name="cons_to_open"       points="tunnel_entry west_corridor sw_turn overwatch_open"/>
+  </Routes>
+
+  <Params>
+    <!-- 正式 RMUL 观测：区域采样独立于 10Hz 常规消息；本机离开控制区后须超过规则保持期再确认接替 -->
+    <Param name="zone_stale_timeout_s" value="2.5" desc="zone_stamp 独立超时（区域数据约 1Hz）"/>
+    <Param name="replacement_confirm_s" value="3.0" desc="本机离开中央后连续己方激活的接替确认时间，需大于 2s 保持期"/>
+    <Param name="endgame_margin" value="10" desc="终局预测至少保留的控制度余量"/>
+    <Param name="tunnel_route_verified" value="0" desc="两张隧道卡身份、路线和3秒时序已实测才置1"/>
+    <Param name="cons_trip_cooldown_s" value="60" desc="保守分支两次隧道尝试的最短间隔"/>
+    <!-- 安全校验 -->
+    <Param name="forbidden_margin"      value="0.4"  desc="航点离禁区的最小距离 m"/>
+    <Param name="min_route_spacing"     value="0.75" desc="路线相邻航点最小间距 m（Nav2 RemovePassedGoals 半径 0.7）"/>
+    <!-- 态势估计 -->
+    <Param name="stale_timeout_s"       value="1.0"  desc="裁判数据超过此时间没更新 -> data_fresh=false"/>
+    <Param name="trend_window_s"        value="1.5"  desc="进度上升/下降判定窗口（进度是整数，1Hz 跳变）"/>
+    <Param name="highland_window_s"     value="1.5"  desc="高地敌情证据窗口"/>
+    <Param name="highland_debounce_s"   value="0.5"  desc="高地敌人数变化需稳定这么久才输出"/>
+    <!-- 1 自保 -->
+    <Param name="hp_retreat"            value="140"  desc="血量低于此值进入自保"/>
+    <Param name="hp_resume"             value="300"  desc="自保后血量回到此值才解除（补给区 25%/s，约 2s）"/>
+    <Param name="self_timeout_s"        value="30"   desc="自保 30s 仍未解除就放弃，退保守"/>
+    <Param name="self_suppress_s"       value="15"   desc="放弃后多久内不再进自保"/>
+    <!-- 2 中央 / 3 激进 -->
+    <Param name="hp_engage"             value="200"  desc="中央紧急抢点/激进需要血量 > 此值；激进中低于此值撤退"/>
+    <Param name="hp_charge"             value="300"  desc="敌方已控中央且只有 1 台时强冲需要的血量"/>
+    <Param name="ammo_low"              value="30"   desc="剩余发弹量不高于此值不进攻（哨兵全局 750 发不可补）"/>
+    <Param name="heavy_enemy_num"       value="2"    desc="中央敌人数 >= 此值算重兵（未知也按重兵）"/>
+    <Param name="time_pressure_s"       value="90"   desc="控制度落后且剩余时间少于此值 -> 允许激进"/>
+    <Param name="endgame_s"             value="20"   desc="控制度领先且剩余时间少于此值 -> 激进撤退保分"/>
+    <!-- 防抖 -->
+    <Param name="min_dwell_s"           value="5"    desc="进入中央/激进后最短驻留"/>
+    <Param name="switch_confirm_s"      value="0.5"  desc="新模式要连续成立这么久才切（自保除外）"/>
+    <Param name="aggressive_cooldown_s" value="5"    desc="退出激进后多久内不再进激进"/>
+    <Param name="fail_cooldown_s"       value="5"    desc="某分支执行失败（导航失败/超时）后的冷却"/>
+    <!-- 隧道增益 -->
+    <Param name="buff_skip_tunnel_s"    value="30"   desc="激进时 Buff 剩余 > 此值就不绕隧道"/>
+    <Param name="buff_refresh_s"        value="10"   desc="保守时 Buff 剩余低于此值（或没有）就穿隧道刷新"/>
+    <!-- 动作时长 -->
+    <Param name="nav_timeout_s"         value="25"   desc="单条路线导航超时，超时取消目标并判失败"/>
+    <Param name="pose_wait_s"           value="1.0"  desc="选路线走法前最多等多久 TF 位姿（等不到用默认走法）"/>
+    <Param name="arrive_tolerance"      value="0.5"  desc="Nav2 报到达后车心离终点超过此值 m 就当假成功，重发目标"/>
+    <Param name="patrol_pause_s"        value="2"    desc="两点来回巡逻每个点停留"/>
+    <Param name="hold_open_min_s"       value="6"    desc="开阔区架枪至少停这么久"/>
+    <Param name="hold_open_max_s"       value="30"   desc="开阔区架枪最长停这么久（没到期也去隧道口那边转一圈）"/>
+    <Param name="hold_north_s"          value="8"    desc="隧道口北侧架枪停留"/>
+  </Params>
+</XiZoneConfig>

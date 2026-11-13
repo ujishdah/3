@@ -1,0 +1,257 @@
+<?xml version="1.0"?>
+<robot name="sentry_robot">
+  <material name="chassis_dark">
+    <color rgba="0.16 0.20 0.22 1"/>
+  </material>
+  <material name="armor_orange">
+    <color rgba="0.92 0.25 0.07 1"/>
+  </material>
+  <material name="rubber">
+    <color rgba="0.035 0.04 0.045 1"/>
+  </material>
+  <material name="metal">
+    <color rgba="0.58 0.63 0.65 1"/>
+  </material>
+  <material name="sensor_green">
+    <color rgba="0.12 0.78 0.48 1"/>
+  </material>
+  <material name="lens_blue">
+    <color rgba="0.08 0.42 0.82 1"/>
+  </material>
+
+  <link name="base_footprint"/>
+
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="12.0"/>
+      <inertia ixx="0.15" ixy="0" ixz="0" iyy="0.22" iyz="0" izz="0.30"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0"/>
+      <geometry><box size="0.42 0.34 0.10"/></geometry>
+      <material name="chassis_dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0"/>
+      <geometry><box size="0.42 0.34 0.10"/></geometry>
+    </collision>
+  </link>
+
+  <!-- 装甲板单独作为一个 link：RViz2 的 RobotModel 对同一个 link 只取
+       第一个 <visual> 的材质，写在 base_link 里的橙色板会被刷成底盘色。 -->
+  <link name="armor_link">
+    <visual>
+      <geometry><box size="0.28 0.30 0.012"/></geometry>
+      <material name="armor_orange"/>
+    </visual>
+  </link>
+  <joint name="base_to_armor" type="fixed">
+    <parent link="base_link"/><child link="armor_link"/>
+    <origin xyz="0.04 0 0.056" rpy="0 0 0"/>
+  </joint>
+
+  <joint name="base_to_footprint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0.14" rpy="0 0 0"/>
+  </joint>
+
+  <link name="wheel_front_left">
+    <inertial>
+      <mass value="0.65"/>
+      <inertia ixx="0.0012" ixy="0" ixz="0" iyy="0.0012" iyz="0" izz="0.0018"/>
+    </inertial>
+    <visual>
+      <geometry><cylinder radius="0.07" length="0.045"/></geometry>
+      <material name="rubber"/>
+    </visual>
+    <visual>
+      <geometry><cylinder radius="0.038" length="0.048"/></geometry>
+      <material name="metal"/>
+    </visual>
+    <collision><geometry><cylinder radius="0.07" length="0.045"/></geometry></collision>
+  </link>
+  <link name="wheel_front_right">
+    <inertial>
+      <mass value="0.65"/>
+      <inertia ixx="0.0012" ixy="0" ixz="0" iyy="0.0012" iyz="0" izz="0.0018"/>
+    </inertial>
+    <visual>
+      <geometry><cylinder radius="0.07" length="0.045"/></geometry>
+      <material name="rubber"/>
+    </visual>
+    <visual>
+      <geometry><cylinder radius="0.038" length="0.048"/></geometry>
+      <material name="metal"/>
+    </visual>
+    <collision><geometry><cylinder radius="0.07" length="0.045"/></geometry></collision>
+  </link>
+  <link name="wheel_rear_left">
+    <inertial>
+      <mass value="0.65"/>
+      <inertia ixx="0.0012" ixy="0" ixz="0" iyy="0.0012" iyz="0" izz="0.0018"/>
+    </inertial>
+    <visual>
+      <geometry><cylinder radius="0.07" length="0.045"/></geometry>
+      <material name="rubber"/>
+    </visual>
+    <visual>
+      <geometry><cylinder radius="0.038" length="0.048"/></geometry>
+      <material name="metal"/>
+    </visual>
+    <collision><geometry><cylinder radius="0.07" length="0.045"/></geometry></collision>
+  </link>
+  <link name="wheel_rear_right">
+    <inertial>
+      <mass value="0.65"/>
+      <inertia ixx="0.0012" ixy="0" ixz="0" iyy="0.0012" iyz="0" izz="0.0018"/>
+    </inertial>
+    <visual>
+      <geometry><cylinder radius="0.07" length="0.045"/></geometry>
+      <material name="rubber"/>
+    </visual>
+    <visual>
+      <geometry><cylinder radius="0.038" length="0.048"/></geometry>
+      <material name="metal"/>
+    </visual>
+    <collision><geometry><cylinder radius="0.07" length="0.045"/></geometry></collision>
+  </link>
+
+  <joint name="base_to_wheel1" type="continuous">
+    <parent link="base_link"/><child link="wheel_front_left"/>
+    <origin xyz="0.15 0.19 -0.07" rpy="1.5707963 0 0"/>
+    <axis xyz="0 0 1"/><limit effort="30" velocity="30"/>
+  </joint>
+  <joint name="base_to_wheel3" type="continuous">
+    <parent link="base_link"/><child link="wheel_front_right"/>
+    <origin xyz="0.15 -0.19 -0.07" rpy="1.5707963 0 0"/>
+    <axis xyz="0 0 1"/><limit effort="30" velocity="30"/>
+  </joint>
+  <joint name="base_to_wheel2" type="continuous">
+    <parent link="base_link"/><child link="wheel_rear_left"/>
+    <origin xyz="-0.15 0.19 -0.07" rpy="1.5707963 0 0"/>
+    <axis xyz="0 0 1"/><limit effort="30" velocity="30"/>
+  </joint>
+  <joint name="base_to_wheel4" type="continuous">
+    <parent link="base_link"/><child link="wheel_rear_right"/>
+    <origin xyz="-0.15 -0.19 -0.07" rpy="1.5707963 0 0"/>
+    <axis xyz="0 0 1"/><limit effort="30" velocity="30"/>
+  </joint>
+
+  <link name="lidar_mount">
+    <inertial>
+      <mass value="0.25"/><origin xyz="0 0 0"/>
+      <inertia ixx="0.0005" ixy="0" ixz="0" iyy="0.0005" iyz="0" izz="0.0005"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.012"/>
+      <geometry><cylinder radius="0.065" length="0.024"/></geometry>
+      <material name="chassis_dark"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.033"/>
+      <geometry><cylinder radius="0.052" length="0.018"/></geometry>
+      <material name="sensor_green"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.044"/>
+      <geometry><cylinder radius="0.034" length="0.006"/></geometry>
+      <material name="metal"/>
+    </visual>
+  </link>
+  <joint name="lidar_mount_joint" type="fixed">
+    <parent link="base_link"/><child link="lidar_mount"/>
+    <origin xyz="-0.02 0 0.05" rpy="0 0 0"/>
+  </joint>
+
+  <!-- 合并点云的参考系（merged_cloud 发的 frame_id=livox_frame），落在云台/支架中心上方 -->
+  <link name="livox_frame"/>
+  <joint name="livox_joint" type="fixed">
+    <parent link="lidar_mount"/><child link="livox_frame"/>
+    <origin xyz="0 0 0.047" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================
+       双雷达哨兵：左右各一台 MID360（hx_Sentry_jc_2025_small_pointlio 是双雷达车，
+       hx_Sentry_jc_tdt_2025 的单雷达车这里只有上面一个 livox_frame）。
+       下面两台雷达的安装位置/倾角取自
+         src/rm_driver/src/config/MID360_config.json 的 extrinsic_parameter
+         （y = ∓165 mm、roll = ±38.5°，即 0.672 rad）。
+       只是 RViz 里的显示模型，不参与导航/决策；真车安装参数改了要跟着改这里。
+       ================================================================ -->
+  <link name="mid360_left">
+    <inertial>
+      <mass value="0.265"/><origin xyz="0 0 0"/>
+      <inertia ixx="0.0005" ixy="0" ixz="0" iyy="0.0005" iyz="0" izz="0.0005"/>
+    </inertial>
+    <visual>
+      <geometry><cylinder radius="0.065" length="0.04"/></geometry>
+      <material name="metal"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.021"/>
+      <geometry><cylinder radius="0.038" length="0.008"/></geometry>
+      <material name="lens_blue"/>
+    </visual>
+  </link>
+  <joint name="mid360_left_joint" type="fixed">
+    <parent link="livox_frame"/><child link="mid360_left"/>
+    <origin xyz="0 0.165 0.02" rpy="0.672 0 0"/>
+  </joint>
+
+  <link name="mid360_right">
+    <inertial>
+      <mass value="0.265"/><origin xyz="0 0 0"/>
+      <inertia ixx="0.0005" ixy="0" ixz="0" iyy="0.0005" iyz="0" izz="0.0005"/>
+    </inertial>
+    <visual>
+      <geometry><cylinder radius="0.065" length="0.04"/></geometry>
+      <material name="metal"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.021"/>
+      <geometry><cylinder radius="0.038" length="0.008"/></geometry>
+      <material name="lens_blue"/>
+    </visual>
+  </link>
+  <joint name="mid360_right_joint" type="fixed">
+    <parent link="livox_frame"/><child link="mid360_right"/>
+    <origin xyz="0 -0.165 0.02" rpy="-0.672 0 0"/>
+  </joint>
+
+  <link name="imu_link">
+    <inertial>
+      <mass value="0.02"/><origin xyz="0 0 0"/>
+      <inertia ixx="0.00001" ixy="0" ixz="0" iyy="0.00001" iyz="0" izz="0.00001"/>
+    </inertial>
+    <visual>
+      <geometry><box size="0.045 0.045 0.022"/></geometry>
+      <material name="sensor_green"/>
+    </visual>
+  </link>
+  <joint name="imu_joint" type="fixed">
+    <parent link="base_link"/><child link="imu_link"/>
+    <origin xyz="0.10 0 0.058" rpy="0 0 0"/>
+  </joint>
+
+  <link name="camera_link">
+    <inertial>
+      <mass value="0.08"/><origin xyz="0 0 0"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+    <visual>
+      <geometry><box size="0.065 0.10 0.045"/></geometry>
+      <material name="chassis_dark"/>
+    </visual>
+    <visual>
+      <origin xyz="0.034 0 0" rpy="0 1.5707963 0"/>
+      <geometry><cylinder radius="0.016" length="0.008"/></geometry>
+      <material name="lens_blue"/>
+    </visual>
+  </link>
+  <joint name="camera_joint" type="fixed">
+    <parent link="base_link"/><child link="camera_link"/>
+    <origin xyz="0.205 0 0.015" rpy="0 0 0"/>
+  </joint>
+</robot>

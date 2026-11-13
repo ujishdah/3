@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="go2abc_feedback">
+  <BehaviorTree ID="go2abc_feedback">
+    <Sequence>
+      <RunOnce then_skip="true">
+        <SetBlackboard value="1"
+                       output_key="flag"/>
+      </RunOnce>
+      <WhileDoElse>
+        <CheckAtPosition x="{x3}"
+                         y="{y3}"
+                         A="0.5"/>
+        <SetBlackboard value="1"
+                       output_key="flag"
+                       _onSuccess="flag:=&apos;1&apos;"/>
+        <ForceFailure>
+          <Fallback>
+            <SendGoalCondition x="{x1}"
+                               y="{y1}"
+                               _while="flag==1"
+                               _onSuccess="flag=&apos;2&apos;"/>
+            <SendGoalCondition x="{x2}"
+                               y="{y2}"
+                               _while="flag==2"
+                               _onSuccess="flag=&apos;3&apos;"/>
+            <SendGoalCondition x="{x2}"
+                               y="{y2}"
+                               _while="flag==3"/>
+          </Fallback>
+        </ForceFailure>
+      </WhileDoElse>
+    </Sequence>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Condition ID="CheckAtPosition"
+               editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+      <input_port name="A"/>
+    </Condition>
+    <Action ID="SendGoalCondition"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+  </TreeNodesModel>
+</root>

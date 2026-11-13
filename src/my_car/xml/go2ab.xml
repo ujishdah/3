@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="go2ab">
+  <BehaviorTree ID="go2ab">
+    <Sequence>
+      <ForceSuccess>
+        <Sequence>
+          <CheckAtPosition x="{x0}"
+                           y="{y0}"
+                           A="0.5"/>
+          <SetBlackboard value="1"
+                         output_key="flag"/>
+        </Sequence>
+      </ForceSuccess>
+      <RunOnce then_skip="true">
+        <SetBlackboard value="1"
+                       output_key="flag"/>
+      </RunOnce>
+      <WhileDoElse>
+        <CheckAtPosition name="第二个点"
+                         x="{x2}"
+                         y="{y2}"
+                         A="1"/>
+        <SetBlackboard value="1"
+                       output_key="flag"
+                       _onSuccess="flag:=&apos;1&apos;"/>
+        <ForceFailure>
+          <WhileDoElse>
+            <CheckAtPosition x="{x1}"
+                             y="{y1}"
+                             A="0.5"
+                             _onSuccess="flag:=&apos;2&apos;"/>
+            <SendGoalSync x="{x2}"
+                          y="{y2}"/>
+            <Fallback>
+              <SendGoalSync x="{x1}"
+                            y="{y1}"
+                            _while="flag==1"/>
+              <SendGoalSync name="第二个点"
+                            x="{x2}"
+                            y="{y2}"
+                            _while="flag==2"/>
+            </Fallback>
+          </WhileDoElse>
+        </ForceFailure>
+      </WhileDoElse>
+    </Sequence>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Condition ID="CheckAtPosition"
+               editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+      <input_port name="A"/>
+    </Condition>
+    <Action ID="SendGoalSync"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+  </TreeNodesModel>
+</root>

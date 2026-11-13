@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4">
+  <BehaviorTree ID="r_zhongxin">
+    <RunOnce>
+      <Sequence>
+        <PointOne x="2.0" y="-4.0"/>
+        <WaitForArrival tolerance="0.3"/>
+        <Sleep msec="200"/>
+      </Sequence>
+    </RunOnce>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Decorator ID="RunOnce"
+               editable="true"/>
+  </TreeNodesModel>
+
+</root>

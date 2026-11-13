@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="MainTree">
+  <include path="/home/rm/red/src/my_car/xml/zhuiji002.xml"/>
+
+  <BehaviorTree ID="MainTree">
+    <SubTree ID="zhuiji002"
+             _blackboard="MainTree"
+             _autoremap="true"/>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel/>
+</root>

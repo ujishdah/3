@@ -1,0 +1,1 @@
+/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces/rosidl_generator_c/rm_decision_interfaces/msg/all_robot_hp.h

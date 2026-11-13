@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4">
+  <BehaviorTree ID="abc_patrols">
+    <ReactiveSequence>
+      <!-- <CheckNoFireZone/> -->
+      <PoseBasedAttitudeMode/>
+      <Sequence>
+
+      <Sequence>
+         <SendGoalSync x="3"
+                       y="-1"/> 
+         <CheckAtPosition x="3"
+                          y="-1"
+                          A="0.5"/>
+        <Sleep msec="5000"/>
+      </Sequence>
+      <Sequence>
+         <SendGoalSync x="2"
+                       y="-2"/>
+         <CheckAtPosition x="2"
+                          y="-2"
+                          A="0.5"/>
+        <Sleep msec="5000"/>
+      </Sequence>
+      <Sequence>
+         <SendGoalSync x="3"
+                       y="-5"/>
+         <CheckAtPosition x="3"
+                          y="-5"
+                          A="0.5"/>
+        <Sleep msec="5000"/>
+      </Sequence>
+      </Sequence>
+
+     </ReactiveSequence>   
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Condition ID="CheckAtPosition"
+               editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+      <input_port name="A"/>
+    </Condition>
+    <Action ID="SendGoalSync"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+  </TreeNodesModel>
+
+</root>

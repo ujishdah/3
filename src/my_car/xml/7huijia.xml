@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="MainTree">
+  <include path="go_home.xml"/>
+
+  <BehaviorTree ID="MainTree">
+    <ReactiveSequence>
+      <WhileDoElse>
+       <CheckBloodVolume blood="400"/>
+            <!-- <Sequence>
+              <SendGoalSync x="3.0"
+                            y="-4"/>
+              <CheckAtPosition x="3.0"
+                               y="-4"
+                               A="0.5"/>
+              <Sleep msec="2500"/>
+            </Sequence>
+           -->
+        <SubTree ID="go_home"
+                 _autoremap="true"/>
+      </WhileDoElse>
+    </ReactiveSequence>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Condition ID="CheckAtPosition"
+               editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+      <input_port name="A"/>
+    </Condition>
+    <Condition ID="CheckBloodVolume"
+               editable="true">
+      <input_port name="blood"/>
+    </Condition>
+    <Condition ID="CheckBulletsFired"
+               editable="true">
+      <input_port name="bullets_fired"/>
+    </Condition>
+    <Condition ID="CheckEnergy"
+               editable="true"/>
+    <Action ID="CheckRemainingTime"
+            editable="true"/>
+    <Control ID="ParallelNode"
+             editable="true">
+      <input_port name="success_threshold"/>
+      <input_port name="failure_threshold"/>
+    </Control>
+    <Action ID="SendGoalSync"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+  </TreeNodesModel>
+
+</root>

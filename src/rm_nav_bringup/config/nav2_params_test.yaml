@@ -1,0 +1,319 @@
+bt_navigator:
+  ros__parameters:
+    use_sim_time: False
+    global_frame: map
+    robot_base_frame: base_link
+    odom_topic: /Odometry
+    bt_loop_duration: 10
+    default_server_timeout: 20
+    # 'default_nav_through_poses_bt_xml' and 'default_nav_to_pose_bt_xml' are use defaults:
+    # nav2_bt_navigator/navigate_to_pose_w_replanning_and_recovery.xml
+    default_nav_through_poses_bt_xml: src/rm_nav_bringup/behavior_tree/navigate_through_pose_w_replanning_and_recovery.xml
+    default_nav_to_pose_bt_xml: src/rm_nav_bringup/behavior_tree/navigate_to_pose_w_replanning_and_recovery.xml
+    # They can be set here or via a RewrittenYaml remap from a parent launch file to Nav2.
+    plugin_lib_names:
+      - nav2_compute_path_to_pose_action_bt_node
+      - nav2_compute_path_through_poses_action_bt_node
+      - nav2_smooth_path_action_bt_node
+      - nav2_follow_path_action_bt_node
+      - nav2_spin_action_bt_node
+      - nav2_wait_action_bt_node
+      - nav2_assisted_teleop_action_bt_node
+      - nav2_back_up_action_bt_node
+      - nav2_drive_on_heading_bt_node
+      - nav2_clear_costmap_service_bt_node
+      - nav2_is_stuck_condition_bt_node
+      - nav2_goal_reached_condition_bt_node
+      - nav2_goal_updated_condition_bt_node
+      - nav2_globally_updated_goal_condition_bt_node
+      - nav2_is_path_valid_condition_bt_node
+      - nav2_initial_pose_received_condition_bt_node
+      - nav2_reinitialize_global_localization_service_bt_node
+      - nav2_rate_controller_bt_node
+      - nav2_distance_controller_bt_node
+      - nav2_speed_controller_bt_node
+      - nav2_truncate_path_action_bt_node
+      - nav2_truncate_path_local_action_bt_node
+      - nav2_goal_updater_node_bt_node
+      - nav2_recovery_node_bt_node
+      - nav2_pipeline_sequence_bt_node
+      - nav2_round_robin_node_bt_node
+      - nav2_transform_available_condition_bt_node
+      - nav2_time_expired_condition_bt_node
+      - nav2_path_expiring_timer_condition
+      - nav2_distance_traveled_condition_bt_node
+      - nav2_single_trigger_bt_node
+      - nav2_goal_updated_controller_bt_node
+      - nav2_is_battery_low_condition_bt_node
+      - nav2_navigate_through_poses_action_bt_node
+      - nav2_navigate_to_pose_action_bt_node
+      - nav2_remove_passed_goals_action_bt_node
+      - nav2_planner_selector_bt_node
+      - nav2_controller_selector_bt_node
+      - nav2_goal_checker_selector_bt_node
+      - nav2_controller_cancel_bt_node
+      - nav2_path_longer_on_approach_bt_node
+      - nav2_wait_cancel_bt_node
+      - nav2_spin_cancel_bt_node
+      - nav2_back_up_cancel_bt_node
+      - nav2_assisted_teleop_cancel_bt_node
+      - nav2_drive_on_heading_cancel_bt_node
+      - nav2_is_battery_charging_condition_bt_node
+
+bt_navigator_navigate_through_poses_rclcpp_node:
+  ros__parameters:
+    use_sim_time: False
+
+bt_navigator_navigate_to_pose_rclcpp_node:
+  ros__parameters:
+    use_sim_time: False
+
+controller_server:
+  ros__parameters:
+    odom_topic: /Odometry #可能错误
+    controller_frequency: 20.0
+    min_x_velocity_threshold: 0.001
+    min_y_velocity_threshold: 0.5
+    min_theta_velocity_threshold: 0.001
+    failure_tolerance: 0.3
+    progress_checker_plugins: ["progress_checker"]
+    goal_checker_plugins: ["general_goal_checker"]
+    controller_plugins: ["FollowPath"]
+    progress_checker:
+      plugin: "nav2_controller::SimpleProgressChecker"
+      required_movement_radius: 0.5
+      movement_time_allowance: 10.0
+    general_goal_checker:
+      stateful: True
+      plugin: "nav2_controller::SimpleGoalChecker"
+      xy_goal_tolerance: 0.15
+      yaw_goal_tolerance: 6.28
+    FollowPath:
+      plugin: "pb_omni_pid_pursuit_controller::OmniPidPursuitController"
+      translation_kp: 3.6                      #比例（线性速度）
+      translation_ki: 0.3                      #积分
+      translation_kd: 0.3                      #微分
+      rotation_kp: 4.0                         #比例（角速度）
+      rotation_ki: 0.3                         #积分
+      rotation_kd: 0.3                         #微分
+      transform_tolerance: 0.1                 #坐标变换容差，超过此值变换会被认为失败
+      min_max_sum_error: 1.0                   #限制PID控制器累积误差的最小和最大值
+      lookahead_dist: 2.0                      #基础前瞻距离（m）
+      use_velocity_scaled_lookahead_dist: true #速度自适应，如果为true，则会根据当前速度动态调整前瞻距离
+      lookahead_time: 1.0                      #速度时间系数，会影响前瞻距离的调整速度
+      min_lookahead_dist: 1.0                  #最小前瞻距离（m）
+      max_lookahead_dist: 2.0                  #最大前瞻距离（m）
+      use_interpolation: true                  #是否启用路径插值，可得到更平滑的路径轨迹
+      use_rotate_to_heading: false             #是否启用终点朝向对齐，不建议使用，若为true,会先转到规定朝向再开始运动
+      use_rotate_to_heading_treshold: 0.1      #终点朝向对齐角度阈值
+      min_approach_linear_velocity: 0.5        #最小接近速度
+      approach_velocity_scaling_dist: 1.5      #速度衰减距离
+      min_translation_speed: -3.5              #最小线速度
+      max_translation_speed: 3.5               #最大线速度
+      min_rotation_speed: -4.0                 #最小角速度
+      max_rotation_speed: 4.0                  #最大角速度
+
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      update_frequency: 20.0        #局部代价地图的更新频率
+      publish_frequency: 10.0       #局部代价地图的发布频率
+      global_frame: map  #可能改为odom
+      robot_base_frame: base_link
+      use_sim_time: False
+      rolling_window: true
+      width: 5
+      height: 5
+      resolution: 0.02              #局部代价地图的分辨率，即每个栅格代表0.02米 分辨率是指每米在代价地图中对应的栅格数量。分辨率值越小，表示每个栅格代表的实际区域越小，代价地图的分辨率越高；反之，分辨率值越大，表示每个栅格代表的实际区域越大，代价地图的分辨率越低。
+      robot_radius: 0.3             #机器人的半径，用于路径规划和避障算法
+      plugins: ["obstacle_layer", "inflation_layer"]
+      obstacle_layer:
+        plugin: "nav2_costmap_2d::ObstacleLayer"
+        enabled: true
+        observation_sources: LaserScan
+        LaserScan:
+          topic: /segmentation/obstacle
+          sensor_frame: "livox_frame"
+          observation_persistence: 0.5
+          expected_update_rate: 0.0
+          raytrace_max_range: 6.0    #设置激光雷达数据的最大射线追踪距离为6.0米
+          raytrace_min_range: 0.3    #设置激光雷达数据的最小射线追踪距离为0.3米
+          obstacle_max_range: 6.0    #设置激光雷达数据的最大障碍物检测距离为6.0米
+          obstacle_min_range: 0.3    #设置激光雷达数据的最小障碍物检测距离为0.3米
+          max_obstacle_height: 2.0   #设置最大障碍物高度为2.0米
+          min_obstacle_height: 0.0   #设置最小障碍物高度为0.0米
+          clearing: true
+          marking: true
+          inf_is_valid: false
+          data_type: PointCloud2
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+        cost_scaling_factor: 6.0
+        inflation_radius: 0.45         #inflation_radius 设置为 robot_radius 的 1.5 倍左右，这样既不会让膨胀层过大，也不会让机器人过于接近障碍物，设置成本缩放因子为6.0。这决定了障碍物周围区域的膨胀程度，数值越大，障碍物周围的区域成本越高
+      always_send_full_costmap: true
+
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      update_frequency: 5.0
+      publish_frequency: 2.0
+      global_frame: map
+      robot_base_frame: base_link
+      use_sim_time: False
+      robot_radius: 0.3
+      resolution: 0.02
+      track_unknown_space: true   #启用跟踪未知空间的功能。这意味着代价地图会将未知的区域（如传感器未覆盖的区域）标记为未知状态，而不是空或障碍物。
+      plugins: ["static_layer", "stvl_layer", "inflation_layer"]
+      # filters: ["speed_filter"]
+      stvl_layer:
+        plugin: "spatio_temporal_voxel_layer/SpatioTemporalVoxelLayer"
+        # https://github.com/SteveMacenski/spatio_temporal_voxel_layer
+        enabled:                  true
+        voxel_decay:              0.5                               # 体素衰减时间，如果是线性衰减，单位为秒；如果是指数衰减，则为e的n次方
+        decay_model:              0                                 # 衰减模型，0=线性，1=指数，-1=持久
+        voxel_size:               0.02                              # 每个体素的尺寸，单位为米
+        track_unknown_space:      true                              # 是否跟踪未知空间
+        mark_threshold:           0                                 # 标记阈值，用于确定哪些体素被标记为障碍物
+        update_footprint_enabled: true
+        combination_method:       1                                 # 组合方法，1=最大值，0=覆盖
+        origin_z:                 0.0                               # 体素地图的Z轴原点，单位为米
+        publish_voxel_map:        true                              # 是否发布体素地图
+        transform_tolerance:      0.2                               # 坐标变换的容差，单位为秒
+        mapping_mode:             false                             # 是否启用建图模式
+        map_save_duration:        60.0                              # 地图保存间隔，单位为秒
+        observation_sources:      livox_mark livox_clear
+        livox_mark:
+          data_type: PointCloud2
+          topic: /segmentation/obstacle
+          marking: true
+          clearing: false
+          obstacle_range: 3.0                                       # 障碍物的最大检测距离，单位为米
+          min_obstacle_height: 0.2                                  # 障碍物的最小高度，单位为米
+          max_obstacle_height: 2.0                                  # 障碍物的最大高度，单位为米
+          expected_update_rate: 0.0                                 # 期望的更新频率，单位为Hz
+          observation_persistence: 0.0   #5.0                       # 观测数据的持久时间，单位为秒
+          inf_is_valid: false                                       # 无穷大的数值是否被视为有效
+          filter: "voxel"                                           # 使用的过滤器类型，"voxel"表示使用体素滤波器，"ray"表示使用射线滤波器
+          voxel_min_points: 0                                       # 体素中需要的最少点数
+          clear_after_reading: true      #false                     # 读取后是否清除数据
+        livox_clear:
+          enabled: true                                             # 是否启用清除功能
+          data_type: PointCloud2
+          topic: /segmentation/obstacle
+          marking: false
+          clearing: true
+          max_z: 4.0                                                # 清除的最大高度，单位为米
+          min_z: 0.0                                                # 清除的最小高度，单位为米
+          vertical_fov_angle: 1.0297                                # 垂直视场角，单位为弧度
+          vertical_fov_padding: 0.05                                # 垂直视场角的填充，单位为米
+          horizontal_fov_angle: 6.29                                # 水平视场角，单位为弧度
+          decay_acceleration: 5.0                                   # 衰减的加速度，单位为1/s^2
+          model_type: 1                                             # 模型类型的选择，0代表深度相机，1代表3D激光雷达
+      static_layer:
+        plugin: "nav2_costmap_2d::StaticLayer"
+        footprint_clearing_enabled: True
+        map_subscribe_transient_local: True
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+        cost_scaling_factor: 6.0
+        inflation_radius: 0.45
+      # speed_filter:
+      #   plugin: "nav2_costmap_2d::SpeedFilter"
+      #   enabled: True
+      #   filter_info_topic: "/costmap_filter_info"
+      #   speed_limit_topic: "/speed_limit"
+      always_send_full_costmap: True
+
+# The yaml_filename does not need to be specified since it going to be set by defaults in launch.
+# If you'd rather set it in the yaml, remove the default "map" value in the tb3_simulation_launch.py
+# file & provide full path to map below. If CLI map configuration or launch default is provided, that will be used.
+map_server:
+  ros__parameters:
+    yaml_filename: ""
+
+map_saver:
+  ros__parameters:
+    save_map_timeout: 5.0
+    free_thresh_default: 0.25
+    occupied_thresh_default: 0.65
+    map_subscribe_transient_local: True
+
+planner_server:
+  ros__parameters:
+    expected_planner_frequency: 20.0
+    planner_plugins: ["GridBased"]
+    GridBased:
+      plugin: "nav2_navfn_planner/NavfnPlanner"
+      tolerance: 0.5
+      use_astar: true
+      allow_unknown: true
+
+smoother_server:
+  ros__parameters:
+    smoother_plugins: ["simple_smoother"]
+    simple_smoother:
+      plugin: "nav2_smoother::SimpleSmoother"
+      tolerance: 1.0e-10
+      max_its: 1000
+      do_refinement: True
+
+behavior_server:
+  ros__parameters:
+    local_costmap_topic: local_costmap/costmap_raw
+    global_costmap_topic: global_costmap/costmap_raw
+    local_footprint_topic: local_costmap/published_footprint
+    global_footprint_topic: global_costmap/published_footprint
+    cycle_frequency: 20.0
+    behavior_plugins: ["spin", "backup", "drive_on_heading", "assisted_teleop", "wait", "rotate_to_heading"]
+    spin:
+      plugin: "nav2_behaviors/Spin"
+    backup:
+      plugin: "nav2_behaviors/BackUp"
+    drive_on_heading:
+      plugin: "nav2_behaviors/DriveOnHeading"
+    wait:
+      plugin: "nav2_behaviors/Wait"
+    assisted_teleop:
+      plugin: "nav2_behaviors/AssistedTeleop"
+    rotate_to_heading:
+      plugin: "rm_behavior_plugins/RotateToHeading"
+      kp: 8.5
+      ki: 1.0
+      kd: 0.05
+      max_integral: 1.0
+      min_rotational_vel: 6.0
+      max_rotational_vel: 10.0
+      yaw_tolerance: 0.05
+    local_frame: odom
+    global_frame: map
+    robot_base_frame: base_link
+    transform_tolerance: 0.1
+    simulate_ahead_time: 2.0
+    max_rotational_vel: 1.0
+    min_rotational_vel: 0.4
+    rotational_acc_lim: 3.2
+
+waypoint_follower:
+  ros__parameters:
+    loop_rate: 20
+    stop_on_failure: false
+    waypoint_task_executor_plugin: "wait_at_waypoint"
+    wait_at_waypoint:
+      plugin: "nav2_waypoint_follower::WaitAtWaypoint"
+      enabled: True
+      waypoint_pause_duration: 200
+
+velocity_smoother:
+  ros__parameters:
+    smoothing_frequency: 20.0
+    scale_velocities: False
+    feedback: "OPEN_LOOP"
+    max_velocity: [3.5, 3.5, 4.0]
+    min_velocity: [-3.5, -3.5, -4.0]
+    max_accel: [8.0, 8.0, 6.0]
+    max_decel: [-8.0, -8.0, -6.0]
+    odom_topic: "Odometry"
+    odom_duration: 0.1
+    deadband_velocity: [0.0, 0.0, 0.0]
+    velocity_timeout: 1.0
+

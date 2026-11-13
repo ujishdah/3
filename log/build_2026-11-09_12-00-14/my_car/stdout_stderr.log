@@ -1,0 +1,154 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found behaviortree_cpp: 4.9.0 (/opt/ros/humble/share/behaviortree_cpp/cmake)
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rclcpp_lifecycle: 16.0.19 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+-- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found nav2_core: 1.1.20 (/opt/ros/humble/share/nav2_core/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found nav2_behaviors: 1.1.20 (/opt/ros/humble/share/nav2_behaviors/cmake)
+-- Found rm_decision_interfaces: 0.0.0 (/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car
+[ 25%] [32mBuilding CXX object CMakeFiles/t01.dir/src/t01.cpp.o[0m
+[ 50%] [32m[1mLinking CXX executable t01[0m
+[ 50%] Built target t01
+[ 75%] [32mBuilding CXX object CMakeFiles/my_car_rotate_to_heading.dir/src/rotate_to_heading.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library libmy_car_rotate_to_heading.so[0m
+[100%] Built target my_car_rotate_to_heading
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car//behavior_plugins.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/my_car/t01
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/libmy_car_rotate_to_heading.so
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckAim.h
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckAtPosition.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckBase.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckBloodVolume.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckBulletsFired.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckEnemyOutpost.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckEnergy.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckEnergyMechanism.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckNoFireZone.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckProgressGame.h
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckRemainingTime.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckSemanticAreaEnemy.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckSemanticAreaMode.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckSemanticAreahome.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/EnergyMechanism.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/FollowAction.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/IsAim.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/Iterate.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/LoadZoneConfig.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/MoveToHome.h
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/Parallel.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/PointOne.h
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/PoseBasedAttitudeMode.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/RandomSelector.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/RotateToHeadingAction.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendGoalCondition.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendGoalSync.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendGoalThroughSync.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendStop.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SetChassisMode.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/TacticalModeSelector.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/TacticalStateEstimator.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/WaitForArrival.h
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/WhileNotSuccess.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiChassisMode.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiConfig.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiHold.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiNavigateRoute.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiPose.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/rotate_to_heading.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/semantic_map.hpp
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/zhuiji01.h
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/3V3.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/3v3xi.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7 2.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7ce.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7huijia.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7kaifu.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7kaihuo.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7sandian.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7shijian.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 basegou.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 goulixian.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 timegou.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 timegouliantiao.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7zhuantai.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7zhuiji002.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7zitai.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/abc_home.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/abc_patrols.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/abc_zhong.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/cs.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/go2ab.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/go2abc_feedback.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/go_home.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/r_zhongxin.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/zs.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/launch/my_car_launch.py
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/launch/sim_decision.launch.py
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/3v3dong.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/3v3initialmap.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/3v3xi_zones.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/77home.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/77yyzhuiji.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/77yyzitai.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/cs.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/no_fire_zones.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/testyou.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/testzhong.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/testzuo.xml
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/rviz/sentry_sim.rviz
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/urdf/sentry.urdf
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/package_run_dependencies/my_car
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/parent_prefix_path/my_car
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/ament_prefix_path.sh
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/path.sh
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/path.dsv
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.bash
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.sh
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.zsh
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.dsv
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.dsv
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/packages/my_car
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/nav2_core__pluginlib__plugin/my_car
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/cmake/my_carConfig.cmake
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/cmake/my_carConfig-version.cmake
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.xml

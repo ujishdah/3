@@ -1,0 +1,20 @@
+[100%] Built target caipan_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/lib/caipan/caipan_node
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/config/caipan_3v3.yaml
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/ament_index/resource_index/package_run_dependencies/caipan
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/ament_index/resource_index/parent_prefix_path/caipan
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/environment/path.sh
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/environment/path.dsv
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/local_setup.bash
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/local_setup.sh
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/local_setup.zsh
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/local_setup.dsv
+-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.dsv
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/ament_index/resource_index/packages/caipan
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/cmake/caipanConfig.cmake
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/cmake/caipanConfig-version.cmake
+-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.xml

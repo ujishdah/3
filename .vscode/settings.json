@@ -1,0 +1,9 @@
+{
+    "cmake.sourceDirectory": "/home/jc/hx_Sentry_jc_2025_small_pointlio_small_pointlio/build/livox_ros_driver2/livox_interfaces2__rs",
+    "trae.chatLanguage": "cn",
+    "trae.enableCodelens": {
+        "enableInlineDocumentation": false,
+        "enableInlineExplain": false
+    },
+    "trae.tab.enablePartialAccept": true
+}

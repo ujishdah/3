@@ -1,0 +1,929 @@
+[0.104s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-up-to', 'my_car', 'caipan', 'zhuanfa', 'rm_nav_bringup', 'pb_omni_pid_pursuit_controller', '--symlink-install']
+[0.104s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=14, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=['my_car', 'caipan', 'zhuanfa', 'rm_nav_bringup', 'pb_omni_pid_pursuit_controller'], packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7d162335d660>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d162345ed40>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d162345ed40>>)
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.230s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/auto_aim_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/auto_aim_interfaces) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/auto_aim_interfaces) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/auto_aim_interfaces) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/auto_aim_interfaces) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/auto_aim_interfaces) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/auto_aim_interfaces) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/auto_aim_interfaces) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/auto_aim_interfaces) by extension 'ros'
+[0.244s] DEBUG:colcon.colcon_core.package_identification:Package 'src/auto_aim_interfaces' with type 'ros.ament_cmake' and name 'auto_aim_interfaces'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/caipan) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/caipan) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/caipan) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/caipan) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/caipan) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/caipan) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/caipan) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/caipan) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/caipan) by extension 'ros'
+[0.245s] DEBUG:colcon.colcon_core.package_identification:Package 'src/caipan' with type 'ros.ament_cmake' and name 'caipan'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extension 'ros'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extensions ['cmake', 'python']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extension 'cmake'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extension 'python'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extensions ['python_setup_py']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/cmake) by extension 'python_setup_py'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extension 'ros'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extensions ['cmake', 'python']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extension 'cmake'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extension 'python'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extensions ['python_setup_py']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/config) by extension 'python_setup_py'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_car) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_car) by extension 'ignore'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_car) by extension 'ignore_ament_install'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_car) by extensions ['colcon_pkg']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_car) by extension 'colcon_pkg'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_car) by extensions ['colcon_meta']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_car) by extension 'colcon_meta'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_car) by extensions ['ros']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_car) by extension 'ros'
+[0.248s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_car' with type 'ros.ament_cmake' and name 'my_car'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'ros'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['cmake', 'python']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'cmake'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'python'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['python_setup_py']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'python_setup_py'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extension 'ros'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extensions ['cmake', 'python']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extension 'cmake'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extension 'python'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extensions ['python_setup_py']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception/icp_relocalization) by extension 'python_setup_py'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_decision_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_decision_interfaces) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_decision_interfaces) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_decision_interfaces) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_decision_interfaces) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_decision_interfaces) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_decision_interfaces) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_decision_interfaces) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_decision_interfaces) by extension 'ros'
+[0.250s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_decision_interfaces' with type 'ros.ament_cmake' and name 'rm_decision_interfaces'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extension 'ros'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extensions ['cmake', 'python']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extension 'cmake'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extension 'python'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extensions ['python_setup_py']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver) by extension 'python_setup_py'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver/src) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver/src) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver/src) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver/src) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver/src) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver/src) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver/src) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver/src) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_driver/src) by extension 'ros'
+[0.252s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_driver/src' with type 'ros.ament_cmake' and name 'livox_ros_driver2'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extension 'ignore'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extension 'ignore_ament_install'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extensions ['colcon_pkg']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extension 'colcon_pkg'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extensions ['colcon_meta']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extension 'colcon_meta'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extensions ['ros']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extension 'ros'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extensions ['cmake', 'python']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extension 'cmake'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extension 'python'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extensions ['python_setup_py']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization) by extension 'python_setup_py'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/fast_lio) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/fast_lio) by extension 'ignore'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/fast_lio) by extension 'ignore_ament_install'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/fast_lio) by extensions ['colcon_pkg']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/fast_lio) by extension 'colcon_pkg'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/fast_lio) by extensions ['colcon_meta']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/fast_lio) by extension 'colcon_meta'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/fast_lio) by extensions ['ros']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/fast_lio) by extension 'ros'
+[0.254s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_localization/fast_lio' with type 'ros.ament_cmake' and name 'fast_lio'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/frontend) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/frontend) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/frontend) by extension 'ignore_ament_install'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/frontend) by extensions ['colcon_pkg']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/frontend) by extension 'colcon_pkg'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/frontend) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/frontend) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/frontend) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/frontend) by extension 'ros'
+[0.257s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_localization/frontend' with type 'ros.ament_cmake' and name 'frontend'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/icp_relocalization) by extensions ['ignore', 'ignore_ament_install']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/icp_relocalization) by extension 'ignore'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/icp_relocalization) by extension 'ignore_ament_install'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/icp_relocalization) by extensions ['colcon_pkg']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/icp_relocalization) by extension 'colcon_pkg'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/icp_relocalization) by extensions ['colcon_meta']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/icp_relocalization) by extension 'colcon_meta'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/icp_relocalization) by extensions ['ros']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/icp_relocalization) by extension 'ros'
+[0.258s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_localization/icp_relocalization' with type 'ros.ament_cmake' and name 'icp_relocalization'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/localization_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/localization_interfaces) by extension 'ignore'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/localization_interfaces) by extension 'ignore_ament_install'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/localization_interfaces) by extensions ['colcon_pkg']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/localization_interfaces) by extension 'colcon_pkg'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/localization_interfaces) by extensions ['colcon_meta']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/localization_interfaces) by extension 'colcon_meta'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/localization_interfaces) by extensions ['ros']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/localization_interfaces) by extension 'ros'
+[0.260s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_localization/localization_interfaces' with type 'ros.ament_cmake' and name 'localization_interfaces'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/point_lio) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/point_lio) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/point_lio) by extension 'ignore_ament_install'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/point_lio) by extensions ['colcon_pkg']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/point_lio) by extension 'colcon_pkg'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/point_lio) by extensions ['colcon_meta']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/point_lio) by extension 'colcon_meta'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/point_lio) by extensions ['ros']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/point_lio) by extension 'ros'
+[0.276s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_localization/point_lio' with type 'ros.ament_cmake' and name 'point_lio'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_gicp_relocalization) by extensions ['ignore', 'ignore_ament_install']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_gicp_relocalization) by extension 'ignore'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_gicp_relocalization) by extension 'ignore_ament_install'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_gicp_relocalization) by extensions ['colcon_pkg']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_gicp_relocalization) by extension 'colcon_pkg'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_gicp_relocalization) by extensions ['colcon_meta']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_gicp_relocalization) by extension 'colcon_meta'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_gicp_relocalization) by extensions ['ros']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_gicp_relocalization) by extension 'ros'
+[0.278s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_localization/small_gicp_relocalization' with type 'ros.ament_cmake' and name 'small_gicp_relocalization'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_point_lio-ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_point_lio-ros2) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_point_lio-ros2) by extension 'ignore_ament_install'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_point_lio-ros2) by extensions ['colcon_pkg']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_point_lio-ros2) by extension 'colcon_pkg'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_point_lio-ros2) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_point_lio-ros2) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_point_lio-ros2) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_localization/small_point_lio-ros2) by extension 'ros'
+[0.279s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_localization/small_point_lio-ros2' with type 'ros.ament_cmake' and name 'small_point_lio'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_nav_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_nav_bringup) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_nav_bringup) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_nav_bringup) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_nav_bringup) by extension 'colcon_pkg'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_nav_bringup) by extensions ['colcon_meta']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_nav_bringup) by extension 'colcon_meta'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_nav_bringup) by extensions ['ros']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_nav_bringup) by extension 'ros'
+[0.280s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_nav_bringup' with type 'ros.ament_cmake' and name 'rm_nav_bringup'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extension 'ros'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extensions ['cmake', 'python']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extension 'cmake'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extension 'python'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extensions ['python_setup_py']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation) by extension 'python_setup_py'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extension 'ros'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extensions ['cmake', 'python']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extension 'cmake'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extension 'python'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extensions ['python_setup_py']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter) by extension 'python_setup_py'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter) by extensions ['ros']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter) by extension 'ros'
+[0.283s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_navigation/costmap_converter/costmap_converter' with type 'ros.ament_cmake' and name 'costmap_converter'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter_msgs) by extension 'ignore'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter_msgs) by extension 'ignore_ament_install'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter_msgs) by extensions ['colcon_pkg']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter_msgs) by extension 'colcon_pkg'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter_msgs) by extensions ['colcon_meta']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter_msgs) by extension 'colcon_meta'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter_msgs) by extensions ['ros']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/costmap_converter/costmap_converter_msgs) by extension 'ros'
+[0.284s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_navigation/costmap_converter/costmap_converter_msgs' with type 'ros.ament_cmake' and name 'costmap_converter_msgs'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/nav2_navfn_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/nav2_navfn_planner) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/nav2_navfn_planner) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/nav2_navfn_planner) by extensions ['colcon_pkg']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/nav2_navfn_planner) by extension 'colcon_pkg'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/nav2_navfn_planner) by extensions ['colcon_meta']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/nav2_navfn_planner) by extension 'colcon_meta'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/nav2_navfn_planner) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/nav2_navfn_planner) by extension 'ros'
+[0.285s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_navigation/nav2_navfn_planner' with type 'ros.ament_cmake' and name 'nav2_navfn_planner'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/pb_omni_pid_pursuit_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/pb_omni_pid_pursuit_controller) by extension 'ignore'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/pb_omni_pid_pursuit_controller) by extension 'ignore_ament_install'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/pb_omni_pid_pursuit_controller) by extensions ['colcon_pkg']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/pb_omni_pid_pursuit_controller) by extension 'colcon_pkg'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/pb_omni_pid_pursuit_controller) by extensions ['colcon_meta']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/pb_omni_pid_pursuit_controller) by extension 'colcon_meta'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/pb_omni_pid_pursuit_controller) by extensions ['ros']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/pb_omni_pid_pursuit_controller) by extension 'ros'
+[0.287s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_navigation/pb_omni_pid_pursuit_controller' with type 'ros.ament_cmake' and name 'pb_omni_pid_pursuit_controller'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/rm_behavior_plugins) by extensions ['ignore', 'ignore_ament_install']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/rm_behavior_plugins) by extension 'ignore'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/rm_behavior_plugins) by extension 'ignore_ament_install'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/rm_behavior_plugins) by extensions ['colcon_pkg']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/rm_behavior_plugins) by extension 'colcon_pkg'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/rm_behavior_plugins) by extensions ['colcon_meta']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/rm_behavior_plugins) by extension 'colcon_meta'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/rm_behavior_plugins) by extensions ['ros']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/rm_behavior_plugins) by extension 'ros'
+[0.288s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_navigation/rm_behavior_plugins' with type 'ros.ament_cmake' and name 'rm_behavior_plugins'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/tdt_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/tdt_planner) by extension 'ignore'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/tdt_planner) by extension 'ignore_ament_install'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/tdt_planner) by extensions ['colcon_pkg']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/tdt_planner) by extension 'colcon_pkg'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/tdt_planner) by extensions ['colcon_meta']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/tdt_planner) by extension 'colcon_meta'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/tdt_planner) by extensions ['ros']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/tdt_planner) by extension 'ros'
+[0.289s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_navigation/tdt_planner' with type 'ros.ament_cmake' and name 'tdt_planner'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extension 'ignore'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extension 'ignore_ament_install'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extensions ['colcon_pkg']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extension 'colcon_pkg'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extensions ['colcon_meta']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extension 'colcon_meta'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extensions ['ros']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extension 'ros'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extensions ['cmake', 'python']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extension 'cmake'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extension 'python'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extensions ['python_setup_py']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner) by extension 'python_setup_py'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_local_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_local_planner) by extension 'ignore'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_local_planner) by extension 'ignore_ament_install'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_local_planner) by extensions ['colcon_pkg']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_local_planner) by extension 'colcon_pkg'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_local_planner) by extensions ['colcon_meta']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_local_planner) by extension 'colcon_meta'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_local_planner) by extensions ['ros']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_local_planner) by extension 'ros'
+[0.292s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_navigation/teb_local_planner/teb_local_planner' with type 'ros.ament_cmake' and name 'teb_local_planner'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_msgs) by extension 'ignore'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_msgs) by extension 'ignore_ament_install'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_msgs) by extensions ['colcon_pkg']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_msgs) by extension 'colcon_pkg'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_msgs) by extensions ['colcon_meta']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_msgs) by extension 'colcon_meta'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_msgs) by extensions ['ros']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_navigation/teb_local_planner/teb_msgs) by extension 'ros'
+[0.293s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_navigation/teb_local_planner/teb_msgs' with type 'ros.ament_cmake' and name 'teb_msgs'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extensions ['ignore', 'ignore_ament_install']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extension 'ignore'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extension 'ignore_ament_install'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extensions ['colcon_pkg']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extension 'colcon_pkg'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extensions ['colcon_meta']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extension 'colcon_meta'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extensions ['ros']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extension 'ros'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extensions ['cmake', 'python']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extension 'cmake'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extension 'python'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extensions ['python_setup_py']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception) by extension 'python_setup_py'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/imu_complementary_filter) by extensions ['ignore', 'ignore_ament_install']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/imu_complementary_filter) by extension 'ignore'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/imu_complementary_filter) by extension 'ignore_ament_install'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/imu_complementary_filter) by extensions ['colcon_pkg']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/imu_complementary_filter) by extension 'colcon_pkg'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/imu_complementary_filter) by extensions ['colcon_meta']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/imu_complementary_filter) by extension 'colcon_meta'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/imu_complementary_filter) by extensions ['ros']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/imu_complementary_filter) by extension 'ros'
+[0.294s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_perception/imu_complementary_filter' with type 'ros.ament_cmake' and name 'imu_complementary_filter'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extension 'ignore'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extension 'ignore_ament_install'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extensions ['colcon_pkg']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extension 'colcon_pkg'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extensions ['colcon_meta']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extension 'colcon_meta'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extensions ['ros']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extension 'ros'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extensions ['cmake', 'python']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extension 'cmake'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extension 'python'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extensions ['python_setup_py']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2) by extension 'python_setup_py'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extensions ['ignore', 'ignore_ament_install']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extension 'ignore'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extension 'ignore_ament_install'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extensions ['colcon_pkg']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extension 'colcon_pkg'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extensions ['colcon_meta']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extension 'colcon_meta'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extensions ['ros']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extension 'ros'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extensions ['cmake', 'python']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extension 'cmake'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extension 'python'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extensions ['python_setup_py']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/doc) by extension 'python_setup_py'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation) by extensions ['ignore', 'ignore_ament_install']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation) by extension 'ignore'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation) by extension 'ignore_ament_install'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation) by extensions ['colcon_pkg']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation) by extension 'colcon_pkg'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation) by extensions ['colcon_meta']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation) by extension 'colcon_meta'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation) by extensions ['ros']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation) by extension 'ros'
+[0.296s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation' with type 'ros.ament_cmake' and name 'linefit_ground_segmentation'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros) by extension 'ignore'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros) by extension 'ignore_ament_install'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros) by extensions ['colcon_pkg']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros) by extension 'colcon_pkg'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros) by extensions ['colcon_meta']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros) by extension 'colcon_meta'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros) by extensions ['ros']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros) by extension 'ros'
+[0.297s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros' with type 'ros.ament_cmake' and name 'linefit_ground_segmentation_ros'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/pointcloud_to_laserscan) by extensions ['ignore', 'ignore_ament_install']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/pointcloud_to_laserscan) by extension 'ignore'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/pointcloud_to_laserscan) by extension 'ignore_ament_install'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/pointcloud_to_laserscan) by extensions ['colcon_pkg']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/pointcloud_to_laserscan) by extension 'colcon_pkg'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/pointcloud_to_laserscan) by extensions ['colcon_meta']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/pointcloud_to_laserscan) by extension 'colcon_meta'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/pointcloud_to_laserscan) by extensions ['ros']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_perception/pointcloud_to_laserscan) by extension 'ros'
+[0.298s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_perception/pointcloud_to_laserscan' with type 'ros.ament_cmake' and name 'pointcloud_to_laserscan'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_serial_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_serial_driver) by extension 'ignore'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_serial_driver) by extension 'ignore_ament_install'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_serial_driver) by extensions ['colcon_pkg']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_serial_driver) by extension 'colcon_pkg'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_serial_driver) by extensions ['colcon_meta']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_serial_driver) by extension 'colcon_meta'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_serial_driver) by extensions ['ros']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_serial_driver) by extension 'ros'
+[0.300s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_serial_driver' with type 'ros.ament_cmake' and name 'rm_serial_driver'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extensions ['ignore', 'ignore_ament_install']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extension 'ignore'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extension 'ignore_ament_install'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extensions ['colcon_pkg']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extension 'colcon_pkg'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extensions ['colcon_meta']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extension 'colcon_meta'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extensions ['ros']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extension 'ros'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extensions ['cmake', 'python']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extension 'cmake'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extension 'python'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extensions ['python_setup_py']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation) by extension 'python_setup_py'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/livox_laser_simulation_RO2) by extensions ['ignore', 'ignore_ament_install']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/livox_laser_simulation_RO2) by extension 'ignore'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/livox_laser_simulation_RO2) by extension 'ignore_ament_install'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/livox_laser_simulation_RO2) by extensions ['colcon_pkg']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/livox_laser_simulation_RO2) by extension 'colcon_pkg'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/livox_laser_simulation_RO2) by extensions ['colcon_meta']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/livox_laser_simulation_RO2) by extension 'colcon_meta'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/livox_laser_simulation_RO2) by extensions ['ros']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/livox_laser_simulation_RO2) by extension 'ros'
+[0.301s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_simulation/livox_laser_simulation_RO2' with type 'ros.ament_cmake' and name 'ros2_livox_simulation'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/pb_rm_simulation) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/pb_rm_simulation) by extension 'ignore'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/pb_rm_simulation) by extension 'ignore_ament_install'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/pb_rm_simulation) by extensions ['colcon_pkg']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/pb_rm_simulation) by extension 'colcon_pkg'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/pb_rm_simulation) by extensions ['colcon_meta']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/pb_rm_simulation) by extension 'colcon_meta'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/pb_rm_simulation) by extensions ['ros']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rm_simulation/pb_rm_simulation) by extension 'ros'
+[0.302s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rm_simulation/pb_rm_simulation' with type 'ros.ament_cmake' and name 'pb_rm_simulation'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/zhuanfa) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/zhuanfa) by extension 'ignore'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/zhuanfa) by extension 'ignore_ament_install'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/zhuanfa) by extensions ['colcon_pkg']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/zhuanfa) by extension 'colcon_pkg'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/zhuanfa) by extensions ['colcon_meta']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/zhuanfa) by extension 'colcon_meta'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/zhuanfa) by extensions ['ros']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/zhuanfa) by extension 'ros'
+[0.304s] DEBUG:colcon.colcon_core.package_identification:Package 'src/zhuanfa' with type 'ros.ament_cmake' and name 'zhuanfa'
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.304s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.330s] INFO:colcon.colcon_core.package_selection:Skipping package 'teb_local_planner' in 'src/rm_navigation/teb_local_planner/teb_local_planner'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'teb_msgs' in 'src/rm_navigation/teb_local_planner/teb_msgs'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'small_point_lio' in 'src/rm_localization/small_point_lio-ros2'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'ros2_livox_simulation' in 'src/rm_simulation/livox_laser_simulation_RO2'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'rm_serial_driver' in 'src/rm_serial_driver'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'point_lio' in 'src/rm_localization/point_lio'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'linefit_ground_segmentation_ros' in 'src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation_ros'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'frontend' in 'src/rm_localization/frontend'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'fast_lio' in 'src/rm_localization/fast_lio'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'costmap_converter' in 'src/rm_navigation/costmap_converter/costmap_converter'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'tdt_planner' in 'src/rm_navigation/tdt_planner'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'small_gicp_relocalization' in 'src/rm_localization/small_gicp_relocalization'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'rm_behavior_plugins' in 'src/rm_navigation/rm_behavior_plugins'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'pointcloud_to_laserscan' in 'src/rm_perception/pointcloud_to_laserscan'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'pb_rm_simulation' in 'src/rm_simulation/pb_rm_simulation'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'nav2_navfn_planner' in 'src/rm_navigation/nav2_navfn_planner'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'localization_interfaces' in 'src/rm_localization/localization_interfaces'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'livox_ros_driver2' in 'src/rm_driver/src'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'linefit_ground_segmentation' in 'src/rm_perception/linefit_ground_segementation_ros2/linefit_ground_segmentation'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'imu_complementary_filter' in 'src/rm_perception/imu_complementary_filter'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'icp_relocalization' in 'src/rm_localization/icp_relocalization'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'costmap_converter_msgs' in 'src/rm_navigation/costmap_converter/costmap_converter_msgs'
+[0.331s] INFO:colcon.colcon_core.package_selection:Skipping package 'auto_aim_interfaces' in 'src/auto_aim_interfaces'
+[0.332s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.332s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.335s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 480 installed packages in /opt/ros/humble
+[0.336s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_target' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'pb_omni_pid_pursuit_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.377s] DEBUG:colcon.colcon_core.verb:Building package 'pb_omni_pid_pursuit_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller', 'merge_install': False, 'path': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_navigation/pb_omni_pid_pursuit_controller', 'symlink_install': True, 'test_result_base': None}
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'rm_decision_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'rm_decision_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_decision_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_decision_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_decision_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_decision_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_decision_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_decision_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_decision_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.378s] DEBUG:colcon.colcon_core.verb:Building package 'rm_decision_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces', 'merge_install': False, 'path': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_nav_bringup' build argument 'cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_nav_bringup' build argument 'cmake_target' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_nav_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_nav_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_nav_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_nav_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_nav_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_nav_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'rm_nav_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.378s] DEBUG:colcon.colcon_core.verb:Building package 'rm_nav_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup', 'merge_install': False, 'path': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_nav_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'caipan' build argument 'cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'caipan' build argument 'cmake_target' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'caipan' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'caipan' build argument 'cmake_clean_cache' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'caipan' build argument 'cmake_clean_first' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'caipan' build argument 'cmake_force_configure' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'caipan' build argument 'ament_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'caipan' build argument 'catkin_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'caipan' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.379s] DEBUG:colcon.colcon_core.verb:Building package 'caipan' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan', 'merge_install': False, 'path': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/caipan', 'symlink_install': True, 'test_result_base': None}
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'my_car' build argument 'cmake_args' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'my_car' build argument 'cmake_target' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'my_car' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'my_car' build argument 'cmake_clean_cache' from command line to 'False'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'my_car' build argument 'cmake_clean_first' from command line to 'False'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'my_car' build argument 'cmake_force_configure' from command line to 'False'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'my_car' build argument 'ament_cmake_args' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'my_car' build argument 'catkin_cmake_args' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'my_car' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.379s] DEBUG:colcon.colcon_core.verb:Building package 'my_car' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car', 'merge_install': False, 'path': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/my_car', 'symlink_install': True, 'test_result_base': None}
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'zhuanfa' build argument 'cmake_args' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'zhuanfa' build argument 'cmake_target' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'zhuanfa' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'zhuanfa' build argument 'cmake_clean_cache' from command line to 'False'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'zhuanfa' build argument 'cmake_clean_first' from command line to 'False'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'zhuanfa' build argument 'cmake_force_configure' from command line to 'False'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'zhuanfa' build argument 'ament_cmake_args' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'zhuanfa' build argument 'catkin_cmake_args' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'zhuanfa' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.379s] DEBUG:colcon.colcon_core.verb:Building package 'zhuanfa' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa', 'merge_install': False, 'path': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/zhuanfa', 'symlink_install': True, 'test_result_base': None}
+[0.379s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.381s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.382s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces' with build type 'ament_cmake'
+[0.383s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces'
+[0.385s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.385s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.385s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.389s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_navigation/pb_omni_pid_pursuit_controller' with build type 'ament_cmake'
+[0.389s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_navigation/pb_omni_pid_pursuit_controller'
+[0.389s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.390s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.394s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_nav_bringup' with build type 'ament_cmake'
+[0.394s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_nav_bringup'
+[0.395s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.395s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.408s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces
+[0.418s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_navigation/pb_omni_pid_pursuit_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller
+[0.428s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_nav_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup
+[2.353s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_nav_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup
+[2.353s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup -- -j14 -l14
+[2.402s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_navigation/pb_omni_pid_pursuit_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller
+[2.403s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller -- -j14 -l14
+[2.430s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup -- -j14 -l14
+[2.433s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup
+[2.927s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces
+[2.927s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces -- -j14 -l14
+[3.212s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rm_nav_bringup)
+[3.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_nav_bringup
+[3.220s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup' for CMake module files
+[3.221s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup' for CMake config files
+[3.222s] Level 1:colcon.colcon_core.shell:create_environment_hook('rm_nav_bringup', 'cmake_prefix_path')
+[3.222s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/hook/cmake_prefix_path.ps1'
+[3.224s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/hook/cmake_prefix_path.dsv'
+[3.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/hook/cmake_prefix_path.sh'
+[3.227s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/bin'
+[3.227s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/lib/pkgconfig/rm_nav_bringup.pc'
+[3.228s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/lib/python3.10/site-packages'
+[3.228s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/bin'
+[3.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.ps1'
+[3.232s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.dsv'
+[3.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.sh'
+[3.234s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.bash'
+[3.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.zsh'
+[3.236s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/colcon-core/packages/rm_nav_bringup)
+[3.236s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rm_nav_bringup)
+[3.237s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup' for CMake module files
+[3.238s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup' for CMake config files
+[3.238s] Level 1:colcon.colcon_core.shell:create_environment_hook('rm_nav_bringup', 'cmake_prefix_path')
+[3.239s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/hook/cmake_prefix_path.ps1'
+[3.239s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/hook/cmake_prefix_path.dsv'
+[3.240s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/hook/cmake_prefix_path.sh'
+[3.240s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/bin'
+[3.240s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/lib/pkgconfig/rm_nav_bringup.pc'
+[3.241s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/lib/python3.10/site-packages'
+[3.241s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/bin'
+[3.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.ps1'
+[3.242s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.dsv'
+[3.242s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.sh'
+[3.243s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.bash'
+[3.243s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/rm_nav_bringup/package.zsh'
+[3.243s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_nav_bringup/share/colcon-core/packages/rm_nav_bringup)
+[7.991s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller -- -j14 -l14
+[7.992s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller
+[8.271s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pb_omni_pid_pursuit_controller)
+[8.272s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller' for CMake module files
+[8.273s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller
+[8.274s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller' for CMake config files
+[8.274s] Level 1:colcon.colcon_core.shell:create_environment_hook('pb_omni_pid_pursuit_controller', 'cmake_prefix_path')
+[8.275s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/cmake_prefix_path.ps1'
+[8.276s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/cmake_prefix_path.dsv'
+[8.276s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/cmake_prefix_path.sh'
+[8.277s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/lib'
+[8.277s] Level 1:colcon.colcon_core.shell:create_environment_hook('pb_omni_pid_pursuit_controller', 'ld_library_path_lib')
+[8.277s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/ld_library_path_lib.ps1'
+[8.278s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/ld_library_path_lib.dsv'
+[8.278s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/ld_library_path_lib.sh'
+[8.278s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/bin'
+[8.278s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/lib/pkgconfig/pb_omni_pid_pursuit_controller.pc'
+[8.278s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/lib/python3.10/site-packages'
+[8.279s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/bin'
+[8.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.ps1'
+[8.279s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.dsv'
+[8.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.sh'
+[8.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.bash'
+[8.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.zsh'
+[8.280s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/colcon-core/packages/pb_omni_pid_pursuit_controller)
+[8.281s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pb_omni_pid_pursuit_controller)
+[8.281s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller' for CMake module files
+[8.281s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller' for CMake config files
+[8.281s] Level 1:colcon.colcon_core.shell:create_environment_hook('pb_omni_pid_pursuit_controller', 'cmake_prefix_path')
+[8.281s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/cmake_prefix_path.ps1'
+[8.282s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/cmake_prefix_path.dsv'
+[8.282s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/cmake_prefix_path.sh'
+[8.282s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/lib'
+[8.282s] Level 1:colcon.colcon_core.shell:create_environment_hook('pb_omni_pid_pursuit_controller', 'ld_library_path_lib')
+[8.282s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/ld_library_path_lib.ps1'
+[8.282s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/ld_library_path_lib.dsv'
+[8.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/hook/ld_library_path_lib.sh'
+[8.283s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/bin'
+[8.283s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/lib/pkgconfig/pb_omni_pid_pursuit_controller.pc'
+[8.283s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/lib/python3.10/site-packages'
+[8.283s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/bin'
+[8.283s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.ps1'
+[8.284s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.dsv'
+[8.284s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.sh'
+[8.284s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.bash'
+[8.284s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.zsh'
+[8.285s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/colcon-core/packages/pb_omni_pid_pursuit_controller)
+[30.199s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces -- -j14 -l14
+[30.201s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces
+[32.994s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rm_decision_interfaces)
+[32.995s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces' for CMake module files
+[32.995s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces
+[32.996s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces' for CMake config files
+[32.996s] Level 1:colcon.colcon_core.shell:create_environment_hook('rm_decision_interfaces', 'cmake_prefix_path')
+[32.996s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/cmake_prefix_path.ps1'
+[32.997s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/cmake_prefix_path.dsv'
+[32.997s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/cmake_prefix_path.sh'
+[32.997s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib'
+[32.997s] Level 1:colcon.colcon_core.shell:create_environment_hook('rm_decision_interfaces', 'ld_library_path_lib')
+[32.998s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/ld_library_path_lib.ps1'
+[32.998s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/ld_library_path_lib.dsv'
+[32.998s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/ld_library_path_lib.sh'
+[32.999s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/bin'
+[32.999s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/pkgconfig/rm_decision_interfaces.pc'
+[32.999s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/python3.10/site-packages'
+[32.999s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/bin'
+[32.999s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.ps1'
+[33.000s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.dsv'
+[33.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.sh'
+[33.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.bash'
+[33.001s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.zsh'
+[33.001s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/colcon-core/packages/rm_decision_interfaces)
+[33.001s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rm_decision_interfaces)
+[33.001s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces' for CMake module files
+[33.002s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces' for CMake config files
+[33.002s] Level 1:colcon.colcon_core.shell:create_environment_hook('rm_decision_interfaces', 'cmake_prefix_path')
+[33.003s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/cmake_prefix_path.ps1'
+[33.003s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/cmake_prefix_path.dsv'
+[33.003s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/cmake_prefix_path.sh'
+[33.004s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib'
+[33.004s] Level 1:colcon.colcon_core.shell:create_environment_hook('rm_decision_interfaces', 'ld_library_path_lib')
+[33.004s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/ld_library_path_lib.ps1'
+[33.004s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/ld_library_path_lib.dsv'
+[33.004s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/hook/ld_library_path_lib.sh'
+[33.005s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/bin'
+[33.005s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/pkgconfig/rm_decision_interfaces.pc'
+[33.005s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/python3.10/site-packages'
+[33.005s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/bin'
+[33.006s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.ps1'
+[33.006s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.dsv'
+[33.007s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.sh'
+[33.007s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.bash'
+[33.007s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.zsh'
+[33.007s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/colcon-core/packages/rm_decision_interfaces)
+[33.008s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/caipan' with build type 'ament_cmake'
+[33.008s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/caipan'
+[33.008s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[33.008s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[33.013s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/my_car' with build type 'ament_cmake'
+[33.013s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/my_car'
+[33.014s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[33.014s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[33.020s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/zhuanfa' with build type 'ament_cmake'
+[33.020s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/zhuanfa'
+[33.020s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[33.020s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[33.030s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/caipan -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan
+[33.033s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/my_car -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car
+[33.036s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/zhuanfa -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa
+[35.422s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/caipan -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan
+[35.424s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan -- -j14 -l14
+[35.535s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/zhuanfa -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa
+[35.538s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa -- -j14 -l14
+[36.597s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/my_car -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car
+[36.597s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car -- -j14 -l14
+[41.953s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan -- -j14 -l14
+[41.955s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan
+[42.118s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(caipan)
+[42.119s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan
+[42.119s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan' for CMake module files
+[42.119s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan' for CMake config files
+[42.120s] Level 1:colcon.colcon_core.shell:create_environment_hook('caipan', 'cmake_prefix_path')
+[42.120s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/hook/cmake_prefix_path.ps1'
+[42.120s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/hook/cmake_prefix_path.dsv'
+[42.121s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/hook/cmake_prefix_path.sh'
+[42.121s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/lib'
+[42.121s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/bin'
+[42.121s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/lib/pkgconfig/caipan.pc'
+[42.121s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/lib/python3.10/site-packages'
+[42.122s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/bin'
+[42.122s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.ps1'
+[42.122s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.dsv'
+[42.123s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.sh'
+[42.123s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.bash'
+[42.123s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.zsh'
+[42.123s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/colcon-core/packages/caipan)
+[42.124s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(caipan)
+[42.124s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan' for CMake module files
+[42.124s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan' for CMake config files
+[42.124s] Level 1:colcon.colcon_core.shell:create_environment_hook('caipan', 'cmake_prefix_path')
+[42.125s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/hook/cmake_prefix_path.ps1'
+[42.125s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/hook/cmake_prefix_path.dsv'
+[42.125s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/hook/cmake_prefix_path.sh'
+[42.126s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/lib'
+[42.126s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/bin'
+[42.126s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/lib/pkgconfig/caipan.pc'
+[42.126s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/lib/python3.10/site-packages'
+[42.126s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/bin'
+[42.126s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.ps1'
+[42.127s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.dsv'
+[42.127s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.sh'
+[42.127s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.bash'
+[42.127s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.zsh'
+[42.128s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/colcon-core/packages/caipan)
+[46.462s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa -- -j14 -l14
+[46.463s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa
+[46.589s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(zhuanfa)
+[46.590s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa' for CMake module files
+[46.590s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa
+[46.590s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa' for CMake config files
+[46.591s] Level 1:colcon.colcon_core.shell:create_environment_hook('zhuanfa', 'cmake_prefix_path')
+[46.591s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/hook/cmake_prefix_path.ps1'
+[46.591s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/hook/cmake_prefix_path.dsv'
+[46.591s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/hook/cmake_prefix_path.sh'
+[46.592s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/lib'
+[46.592s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/bin'
+[46.592s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/lib/pkgconfig/zhuanfa.pc'
+[46.592s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/lib/python3.10/site-packages'
+[46.592s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/bin'
+[46.592s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.ps1'
+[46.593s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.dsv'
+[46.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.sh'
+[46.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.bash'
+[46.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.zsh'
+[46.593s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/colcon-core/packages/zhuanfa)
+[46.594s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(zhuanfa)
+[46.594s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa' for CMake module files
+[46.594s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa' for CMake config files
+[46.594s] Level 1:colcon.colcon_core.shell:create_environment_hook('zhuanfa', 'cmake_prefix_path')
+[46.594s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/hook/cmake_prefix_path.ps1'
+[46.595s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/hook/cmake_prefix_path.dsv'
+[46.595s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/hook/cmake_prefix_path.sh'
+[46.595s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/lib'
+[46.595s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/bin'
+[46.595s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/lib/pkgconfig/zhuanfa.pc'
+[46.595s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/lib/python3.10/site-packages'
+[46.596s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/bin'
+[46.596s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.ps1'
+[46.596s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.dsv'
+[46.596s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.sh'
+[46.597s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.bash'
+[46.597s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.zsh'
+[46.597s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/colcon-core/packages/zhuanfa)
+[79.549s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car -- -j14 -l14
+[79.549s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car
+[81.404s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_car)
+[81.404s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car' for CMake module files
+[81.404s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car' for CMake config files
+[81.405s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_car', 'cmake_prefix_path')
+[81.405s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/cmake_prefix_path.ps1'
+[81.405s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/cmake_prefix_path.dsv'
+[81.405s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/cmake_prefix_path.sh'
+[81.406s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib'
+[81.406s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_car', 'ld_library_path_lib')
+[81.406s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/ld_library_path_lib.ps1'
+[81.406s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/ld_library_path_lib.dsv'
+[81.406s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/ld_library_path_lib.sh'
+[81.406s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/bin'
+[81.406s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/pkgconfig/my_car.pc'
+[81.406s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/python3.10/site-packages'
+[81.408s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car
+[81.409s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/bin'
+[81.409s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.ps1'
+[81.409s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.dsv'
+[81.410s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.sh'
+[81.410s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.bash'
+[81.410s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.zsh'
+[81.410s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/colcon-core/packages/my_car)
+[81.410s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_car)
+[81.411s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car' for CMake module files
+[81.411s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car' for CMake config files
+[81.411s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_car', 'cmake_prefix_path')
+[81.411s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/cmake_prefix_path.ps1'
+[81.412s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/cmake_prefix_path.dsv'
+[81.412s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/cmake_prefix_path.sh'
+[81.412s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib'
+[81.412s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_car', 'ld_library_path_lib')
+[81.412s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/ld_library_path_lib.ps1'
+[81.413s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/ld_library_path_lib.dsv'
+[81.413s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/hook/ld_library_path_lib.sh'
+[81.414s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/bin'
+[81.414s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/pkgconfig/my_car.pc'
+[81.414s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/python3.10/site-packages'
+[81.414s] Level 1:colcon.colcon_core.environment:checking '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/bin'
+[81.414s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.ps1'
+[81.415s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.dsv'
+[81.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.sh'
+[81.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.bash'
+[81.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.zsh'
+[81.415s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/colcon-core/packages/my_car)
+[81.416s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[81.416s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[81.416s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[81.416s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[81.431s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[81.431s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[81.431s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[81.442s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[81.442s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/local_setup.ps1'
+[81.445s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/_local_setup_util_ps1.py'
+[81.449s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/setup.ps1'
+[81.453s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/local_setup.sh'
+[81.456s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/_local_setup_util_sh.py'
+[81.457s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/setup.sh'
+[81.460s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/local_setup.bash'
+[81.462s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/setup.bash'
+[81.465s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/local_setup.zsh'
+[81.466s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/setup.zsh'

@@ -1,0 +1,74 @@
+[0.018s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/caipan -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan
+[0.132s] -- The C compiler identification is GNU 11.4.0
+[0.232s] -- The CXX compiler identification is GNU 11.4.0
+[0.243s] -- Detecting C compiler ABI info
+[0.457s] -- Detecting C compiler ABI info - done
+[0.478s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.478s] -- Detecting C compile features
+[0.478s] -- Detecting C compile features - done
+[0.478s] -- Detecting CXX compiler ABI info
+[0.675s] -- Detecting CXX compiler ABI info - done
+[0.688s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.688s] -- Detecting CXX compile features
+[0.689s] -- Detecting CXX compile features - done
+[0.694s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.042s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.216s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.285s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.386s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.397s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.414s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.442s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.480s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.576s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.582s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.757s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.805s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.872s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.886s] -- Looking for pthread.h
+[2.074s] -- Looking for pthread.h - found
+[2.074s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.164s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.165s] -- Found Threads: TRUE  
+[2.212s] -- Found rm_decision_interfaces: 0.0.0 (/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake)
+[2.238s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.256s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.353s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.353s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/caipan/include>
+[2.353s] -- Configured cppcheck exclude dirs and/or files: 
+[2.354s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.354s] -- Added test 'lint_cmake' to check CMake code style
+[2.355s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.356s] -- Added test 'uncrustify' to check C / C++ code style
+[2.357s] -- Configured uncrustify additional arguments: 
+[2.357s] -- Added test 'xmllint' to check XML markup files
+[2.360s] -- Configuring done
+[2.377s] -- Generating done
+[2.383s] -- Build files have been written to: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan
+[2.410s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/caipan -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan
+[2.412s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan -- -j14 -l14
+[2.490s] [ 50%] [32mBuilding CXX object CMakeFiles/caipan_node.dir/src/caipan_node.cpp.o[0m
+[8.632s] [100%] [32m[1mLinking CXX executable caipan_node[0m
+[8.930s] [100%] Built target caipan_node
+[8.942s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan -- -j14 -l14
+[8.944s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan
+[8.950s] -- Install configuration: ""
+[8.951s] -- Execute custom install script
+[8.951s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/lib/caipan/caipan_node
+[8.960s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/config/caipan_3v3.yaml
+[8.969s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/ament_index/resource_index/package_run_dependencies/caipan
+[8.978s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/ament_index/resource_index/parent_prefix_path/caipan
+[8.992s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/environment/ament_prefix_path.sh
+[9.000s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/environment/ament_prefix_path.dsv
+[9.010s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/environment/path.sh
+[9.018s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/environment/path.dsv
+[9.027s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/local_setup.bash
+[9.036s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/local_setup.sh
+[9.044s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/local_setup.zsh
+[9.052s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/local_setup.dsv
+[9.061s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.dsv
+[9.070s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/ament_index/resource_index/packages/caipan
+[9.079s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/cmake/caipanConfig.cmake
+[9.088s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/cmake/caipanConfig-version.cmake
+[9.097s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/caipan/share/caipan/package.xml
+[9.107s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/caipan

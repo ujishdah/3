@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="abc_patrols">
+  <BehaviorTree ID="abc_patrols">
+    <RandomSelector name="随机巡逻">
+      <Sequence>
+          <CheckAtPosition x="{x1}"
+                           y="{y1}"
+                           A="0.5"/>
+          <SendGoalSync x="{x1}"
+                        y="{y1}"/>
+        <Sleep msec="{sleep_ms}"/>
+      </Sequence>
+      <Sequence>
+          <CheckAtPosition x="{x2}"
+                           y="{y2}"
+                           A="0.5"/>
+          <SendGoalSync x="{x2}"
+                        y="{y2}"/>
+        <Sleep msec="{sleep_ms}"/>
+      </Sequence>
+      <Sequence>
+          <CheckAtPosition x="{x3}"
+                           y="{y3}"
+                           A="0.5"/>
+          <SendGoalSync x="{x3}"
+                        y="{y3}"/>
+        <Sleep msec="{sleep_ms}"/>
+      </Sequence>
+    </RandomSelector>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Condition ID="CheckAtPosition"
+               editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+      <input_port name="A"/>
+    </Condition>
+    <Control ID="RandomSelector"
+             editable="true"/>
+    <Action ID="SendGoalSync"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+  </TreeNodesModel>
+
+</root>

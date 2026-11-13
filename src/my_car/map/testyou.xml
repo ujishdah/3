@@ -1,0 +1,13 @@
+<SemanticMap>
+    <SemanticAreas>
+      <Area name="收枪头">
+        <Boundary>
+          <Point x="2.0" y="-1.0" />
+          <Point x="8.0" y="-1.0" />
+          <Point x="8.0" y="-7.0" />
+          <Point x="2.0" y="-5.0" />
+        </Boundary>
+        <Description>多边形区域</Description>
+      </Area>
+    </SemanticAreas>
+</SemanticMap>

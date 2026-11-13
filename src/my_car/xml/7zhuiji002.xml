@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4">
+  <BehaviorTree ID="zhuiji002">
+    <!-- <ReactiveSequence>
+      <CheckAim max="5.1"
+                min="0.5"/>
+      <ReactiveSequence>
+        <FollowAction/>
+        <WaitForArrival tolerance="1.1"/>
+      </ReactiveSequence>
+    </ReactiveSequence> -->
+    <WhileDoElse>
+      <Inverter>
+        <CheckAim min="2.85"
+                  max="3.5"/>
+      </Inverter>
+      <FollowAction/>
+      <SendStop/>
+    </WhileDoElse>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Action ID="CheckAim"
+            editable="true">
+      <input_port name="max"/>
+      <input_port name="min"/>
+    </Action>
+    <Action ID="WaitForArrival"
+            editable="true">
+      <input_port name="tolerance"/>
+    </Action>
+    <Action ID="zhuiji01"
+            editable="true"/>
+  </TreeNodesModel>
+</root>

@@ -1,0 +1,4 @@
+source;share/caipan/local_setup.bash
+source;share/caipan/local_setup.dsv
+source;share/caipan/local_setup.sh
+source;share/caipan/local_setup.zsh

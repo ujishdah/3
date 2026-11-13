@@ -1,0 +1,33 @@
+<SemanticMap>
+  <SemanticAreas>
+    <Area name="attack_zone"> 
+      <Boundary>
+        <Point x="4.0" y="-5" />
+        <Point x="4" y="-4" />
+        <Point x="3.0" y="-4" />
+        <Point x="3.0" y="-5" />
+      </Boundary>
+      <Description>Attack_zone</Description>
+    </Area>
+    <Area name="defense_zone">
+      <Boundary>
+        <Point x="3.0" y="-1" />
+        <Point x="4.0" y="-1.0" />
+        <Point x="3.0" y="0.0" />
+        <Point x="4.0" y="0.0" />
+      </Boundary>
+      <Description>Defense_zone</Description>
+    </Area>
+    <Area name="move_zone">
+      <Boundary>
+        <Point x="3.0" y="3" />
+        <!-- <Point x="-3.0" y="-1.0" /> -->
+        <Point x="12.0" y="3" />
+        <!-- <Point x="12.0" y="-1.0" /> -->
+        <Point x="12.0" y="7.0" />
+        <Point x="3.0" y="7.0" />
+      </Boundary>
+      <Description>Move_zone</Description>
+    </Area>
+  </SemanticAreas>
+</SemanticMap>

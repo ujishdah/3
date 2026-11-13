@@ -1,0 +1,22 @@
+<!-- 3v3追击语意地图 -->
+<SemanticMap>
+    <SemanticAreas>
+      <Area name="可追击1">
+        <Boundary>
+          <Point x="5" y="-3" />
+          <Point x="5" y="6" />
+          <Point x="-3" y="6" />
+          <Point x="-3" y="-3" /> 
+        </Boundary>
+        <Description>多边形区域</Description>
+      </Area>
+      <Area name="可追击2">
+        <Boundary>
+          <Point x="7.8" y="5.4" />
+          <Point x="5" y="3" />
+          <Point x="5" y="6" />
+        </Boundary>
+        <Description>多边形区域</Description>
+      </Area>
+    </SemanticAreas>
+</SemanticMap>

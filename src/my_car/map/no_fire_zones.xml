@@ -1,0 +1,24 @@
+<!-- 当敌人位于这些区域内时，禁止开火 -->
+<SemanticMap>
+    <SemanticAreas>
+      <!-- 敌方基地区域 - 禁止射击 -->
+      <Area name="禁射区_敌方基地">
+        <Boundary>
+          <Point x="16" y="4" />
+          <Point x="17" y="4" />
+          <Point x="17" y="5" />
+          <Point x="16" y="5" />
+        </Boundary>
+        <Description>敌方基地保护区域，禁止开火</Description>
+      </Area>
+      <Area name="禁射区_装配区">
+        <Boundary>
+          <Point x="11" y="-2" />
+          <Point x="11" y="0" />
+          <Point x="9" y="0" />
+          <Point x="9" y="-2" />
+        </Boundary>
+        <Description>装配区保护区域，禁止开火</Description>
+      </Area>
+    </SemanticAreas>
+</SemanticMap>

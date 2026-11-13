@@ -1,0 +1,549 @@
+[0.025s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces
+[0.131s] -- The C compiler identification is GNU 11.4.0
+[0.232s] -- The CXX compiler identification is GNU 11.4.0
+[0.254s] -- Detecting C compiler ABI info
+[0.345s] -- Detecting C compiler ABI info - done
+[0.349s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.350s] -- Detecting C compile features
+[0.350s] -- Detecting C compile features - done
+[0.352s] -- Detecting CXX compiler ABI info
+[0.485s] -- Detecting CXX compiler ABI info - done
+[0.490s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.490s] -- Detecting CXX compile features
+[0.491s] -- Detecting CXX compile features - done
+[0.493s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.610s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.745s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.766s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.768s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.773s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.800s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.825s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.398s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.742s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.135s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.186s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.189s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.243s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.243s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.243s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.243s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.280s] -- Found PythonExtra: .so  
+[2.409s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.440s] -- Added test 'lint_cmake' to check CMake code style
+[2.441s] -- Added test 'xmllint' to check XML markup files
+[2.445s] -- Configuring done
+[2.510s] -- Generating done
+[2.524s] -- Build files have been written to: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces
+[2.544s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_decision_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces
+[2.545s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces -- -j14 -l14
+[2.616s] [  1%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[3.451s] [  1%] Built target rm_decision_interfaces__rs
+[3.495s] [  1%] Built target ament_cmake_python_symlink_rm_decision_interfaces
+[3.529s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.255s] [  1%] Built target rm_decision_interfaces__cpp
+[5.756s] running egg_info
+[5.758s] creating rm_decision_interfaces.egg-info
+[5.759s] writing rm_decision_interfaces.egg-info/PKG-INFO
+[5.759s] writing dependency_links to rm_decision_interfaces.egg-info/dependency_links.txt
+[5.759s] writing top-level names to rm_decision_interfaces.egg-info/top_level.txt
+[5.759s] writing manifest file 'rm_decision_interfaces.egg-info/SOURCES.txt'
+[5.767s] reading manifest file 'rm_decision_interfaces.egg-info/SOURCES.txt'
+[5.769s] writing manifest file 'rm_decision_interfaces.egg-info/SOURCES.txt'
+[5.854s] [  1%] Built target ament_cmake_python_build_rm_decision_interfaces_egg
+[5.874s] [  2%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[7.079s] [  2%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/all_robot_hp__type_support.cpp.o[0m
+[7.328s] [  3%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/udp_data__type_support.cpp.o[0m
+[7.536s] [  4%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/yaw__type_support.cpp.o[0m
+[7.742s] [  4%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/fire_flag__type_support.cpp.o[0m
+[7.912s] [  5%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/energy_mechanism__type_support.cpp.o[0m
+[8.113s] [  6%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/flag__type_support.cpp.o[0m
+[8.307s] [  6%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/speed_solve__type_support.cpp.o[0m
+[8.508s] [  7%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/robot_status__type_support.cpp.o[0m
+[8.712s] [  8%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/rfid__type_support.cpp.o[0m
+[8.915s] [  9%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/mode__type_support.cpp.o[0m
+[9.075s] [  9%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/goal_xy__type_support.cpp.o[0m
+[9.220s] [ 10%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/friend_location__type_support.cpp.o[0m
+[9.435s] [ 11%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/attitude__type_support.cpp.o[0m
+[9.674s] [ 12%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/armor__type_support.cpp.o[0m
+[9.925s] [ 13%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_cpp.so[0m
+[9.989s] [ 13%] Built target rm_decision_interfaces__rosidl_typesupport_cpp
+[10.009s] [ 14%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[11.260s] [ 14%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/all_robot_hp__type_support.cpp.o[0m
+[11.466s] [ 15%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/yaw__type_support.cpp.o[0m
+[11.708s] [ 15%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/fire_flag__type_support.cpp.o[0m
+[12.003s] [ 16%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/energy_mechanism__type_support.cpp.o[0m
+[12.299s] [ 17%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/udp_data__type_support.cpp.o[0m
+[12.602s] [ 18%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/flag__type_support.cpp.o[0m
+[12.918s] [ 18%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/speed_solve__type_support.cpp.o[0m
+[13.204s] [ 19%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/robot_status__type_support.cpp.o[0m
+[13.494s] [ 20%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/rfid__type_support.cpp.o[0m
+[13.779s] [ 21%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/mode__type_support.cpp.o[0m
+[14.051s] [ 21%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/goal_xy__type_support.cpp.o[0m
+[14.327s] [ 22%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/friend_location__type_support.cpp.o[0m
+[14.615s] [ 23%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/attitude__type_support.cpp.o[0m
+[14.891s] [ 24%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/armor__type_support.cpp.o[0m
+[15.087s] [ 25%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[15.148s] [ 25%] Built target rm_decision_interfaces__rosidl_typesupport_introspection_cpp
+[15.158s] [ 26%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[16.324s] [ 26%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/all_robot_hp__type_support.cpp.o[0m
+[16.642s] [ 26%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/fire_flag__type_support.cpp.o[0m
+[16.931s] [ 27%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/energy_mechanism__type_support.cpp.o[0m
+[17.226s] [ 28%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/yaw__type_support.cpp.o[0m
+[17.522s] [ 29%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/udp_data__type_support.cpp.o[0m
+[17.784s] [ 30%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/flag__type_support.cpp.o[0m
+[17.981s] [ 30%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/speed_solve__type_support.cpp.o[0m
+[18.178s] [ 31%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/robot_status__type_support.cpp.o[0m
+[18.457s] [ 32%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/rfid__type_support.cpp.o[0m
+[18.775s] [ 33%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/mode__type_support.cpp.o[0m
+[19.117s] [ 33%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/goal_xy__type_support.cpp.o[0m
+[19.119s] [ 34%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/friend_location__type_support.cpp.o[0m
+[19.431s] [ 35%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/attitude__type_support.cpp.o[0m
+[19.493s] [ 36%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/armor__type_support.cpp.o[0m
+[19.831s] [ 37%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[19.924s] [ 37%] Built target rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp
+[19.937s] [ 38%] [34m[1mGenerating C code for ROS interfaces[0m
+[21.233s] [ 38%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/all_robot_hp__functions.c.o[0m
+[21.233s] [ 39%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/armor__functions.c.o[0m
+[21.279s] [ 40%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/energy_mechanism__functions.c.o[0m
+[21.284s] [ 40%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/fire_flag__functions.c.o[0m
+[21.318s] [ 41%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/yaw__functions.c.o[0m
+[21.328s] [ 42%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/udp_data__functions.c.o[0m
+[21.365s] [ 43%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/flag__functions.c.o[0m
+[21.369s] [ 43%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/speed_solve__functions.c.o[0m
+[21.411s] [ 44%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/robot_status__functions.c.o[0m
+[21.412s] [ 45%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/rfid__functions.c.o[0m
+[21.454s] [ 46%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/mode__functions.c.o[0m
+[21.461s] [ 46%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/goal_xy__functions.c.o[0m
+[21.499s] [ 47%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/friend_location__functions.c.o[0m
+[21.505s] [ 48%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/attitude__functions.c.o[0m
+[21.550s] [ 49%] [32m[1mLinking C shared library librm_decision_interfaces__rosidl_generator_c.so[0m
+[21.590s] [ 49%] Built target rm_decision_interfaces__rosidl_generator_c
+[21.604s] [ 50%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[21.604s] [ 51%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[22.752s] [ 52%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/armor__type_support_c.cpp.o[0m
+[22.756s] [ 52%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/all_robot_hp__type_support_c.cpp.o[0m
+[22.867s] [ 52%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/all_robot_hp__type_support.c.o[0m
+[22.927s] [ 53%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/armor__type_support.c.o[0m
+[22.969s] [ 54%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/attitude__type_support.c.o[0m
+[22.975s] [ 54%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/yaw__type_support_c.cpp.o[0m
+[23.029s] [ 54%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/friend_location__type_support.c.o[0m
+[23.070s] [ 55%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/goal_xy__type_support.c.o[0m
+[23.117s] [ 56%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/mode__type_support.c.o[0m
+[23.170s] [ 57%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/rfid__type_support.c.o[0m
+[23.235s] [ 57%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/robot_status__type_support.c.o[0m
+[23.291s] [ 58%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/speed_solve__type_support.c.o[0m
+[23.312s] [ 59%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/fire_flag__type_support_c.cpp.o[0m
+[23.349s] [ 60%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/flag__type_support.c.o[0m
+[23.368s] [ 61%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/energy_mechanism__type_support_c.cpp.o[0m
+[23.406s] [ 62%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/udp_data__type_support.c.o[0m
+[23.463s] [ 62%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/yaw__type_support.c.o[0m
+[23.526s] [ 63%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/fire_flag__type_support.c.o[0m
+[23.565s] [ 64%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/udp_data__type_support_c.cpp.o[0m
+[23.584s] [ 65%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/energy_mechanism__type_support.c.o[0m
+[23.639s] [ 66%] [32m[1mLinking C shared library librm_decision_interfaces__rosidl_typesupport_introspection_c.so[0m
+[23.681s] [ 66%] Built target rm_decision_interfaces__rosidl_typesupport_introspection_c
+[23.898s] [ 67%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/flag__type_support_c.cpp.o[0m
+[24.227s] [ 68%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/speed_solve__type_support_c.cpp.o[0m
+[24.450s] [ 68%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/robot_status__type_support_c.cpp.o[0m
+[24.727s] [ 69%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/rfid__type_support_c.cpp.o[0m
+[24.928s] [ 70%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/mode__type_support_c.cpp.o[0m
+[25.219s] [ 71%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/goal_xy__type_support_c.cpp.o[0m
+[25.482s] [ 71%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/friend_location__type_support_c.cpp.o[0m
+[25.659s] [ 72%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/attitude__type_support_c.cpp.o[0m
+[25.904s] [ 73%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[25.983s] [ 73%] Built target rm_decision_interfaces__rosidl_typesupport_fastrtps_c
+[25.993s] [ 74%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[26.880s] [ 74%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/all_robot_hp__type_support.cpp.o[0m
+[26.905s] [ 75%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/energy_mechanism__type_support.cpp.o[0m
+[26.929s] [ 76%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/fire_flag__type_support.cpp.o[0m
+[26.952s] [ 76%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/yaw__type_support.cpp.o[0m
+[26.976s] [ 77%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/udp_data__type_support.cpp.o[0m
+[26.999s] [ 78%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/flag__type_support.cpp.o[0m
+[27.022s] [ 79%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/speed_solve__type_support.cpp.o[0m
+[27.044s] [ 79%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/robot_status__type_support.cpp.o[0m
+[27.069s] [ 80%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/rfid__type_support.cpp.o[0m
+[27.094s] [ 81%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/mode__type_support.cpp.o[0m
+[27.119s] [ 82%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/goal_xy__type_support.cpp.o[0m
+[27.143s] [ 82%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/friend_location__type_support.cpp.o[0m
+[27.171s] [ 83%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/attitude__type_support.cpp.o[0m
+[27.198s] [ 84%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/armor__type_support.cpp.o[0m
+[27.224s] [ 85%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_c.so[0m
+[27.265s] [ 85%] Built target rm_decision_interfaces__rosidl_typesupport_c
+[27.285s] [ 85%] Built target rm_decision_interfaces
+[27.306s] [ 86%] [34m[1mGenerating Python code for ROS interfaces[0m
+[28.870s] [ 86%] Built target rm_decision_interfaces__py
+[28.887s] [ 86%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_all_robot_hp_s.c.o[0m
+[28.888s] [ 87%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_armor_s.c.o[0m
+[28.961s] [ 88%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_energy_mechanism_s.c.o[0m
+[28.963s] [ 88%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_fire_flag_s.c.o[0m
+[29.034s] [ 89%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_yaw_s.c.o[0m
+[29.044s] [ 90%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_udp_data_s.c.o[0m
+[29.109s] [ 91%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_flag_s.c.o[0m
+[29.122s] [ 91%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_speed_solve_s.c.o[0m
+[29.189s] [ 92%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_robot_status_s.c.o[0m
+[29.207s] [ 93%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_rfid_s.c.o[0m
+[29.287s] [ 94%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_mode_s.c.o[0m
+[29.292s] [ 94%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_goal_xy_s.c.o[0m
+[29.369s] [ 95%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_attitude_s.c.o[0m
+[29.370s] [ 96%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_friend_location_s.c.o[0m
+[29.457s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/rm_decision_interfaces/librm_decision_interfaces__rosidl_generator_py.so[0m
+[29.499s] [ 97%] Built target rm_decision_interfaces__rosidl_generator_py
+[29.519s] [ 97%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[29.519s] [ 97%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[29.621s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[29.624s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[29.656s] [ 99%] Built target rm_decision_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[29.656s] [ 99%] Built target rm_decision_interfaces__rosidl_typesupport_introspection_c__pyext
+[29.675s] [ 99%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[29.772s] [100%] [32m[1mLinking C shared library rosidl_generator_py/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[29.805s] [100%] Built target rm_decision_interfaces__rosidl_typesupport_c__pyext
+[29.817s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces -- -j14 -l14
+[29.818s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces
+[29.825s] -- Install configuration: ""
+[29.826s] -- Execute custom install script
+[29.826s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/ament_index/resource_index/rosidl_interfaces/rm_decision_interfaces
+[29.835s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/all_robot_hp.h
+[29.843s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/armor.h
+[29.850s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/attitude.h
+[29.858s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__functions.h
+[29.867s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__struct.h
+[29.876s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__type_support.h
+[29.886s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__functions.h
+[29.895s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__struct.h
+[29.904s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__type_support.h
+[29.913s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__functions.h
+[29.921s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__struct.h
+[29.932s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__type_support.h
+[29.941s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__functions.h
+[29.950s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__struct.h
+[29.960s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__type_support.h
+[29.969s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__functions.h
+[29.978s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__struct.h
+[29.987s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__type_support.h
+[29.995s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__functions.h
+[30.004s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__struct.h
+[30.012s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__type_support.h
+[30.022s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__functions.h
+[30.031s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__struct.h
+[30.039s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__type_support.h
+[30.047s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__functions.h
+[30.058s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__struct.h
+[30.069s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__type_support.h
+[30.078s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__functions.h
+[30.089s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__struct.h
+[30.099s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__type_support.h
+[30.108s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__functions.h
+[30.117s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__struct.h
+[30.125s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__type_support.h
+[30.135s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__functions.h
+[30.143s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__struct.h
+[30.152s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__type_support.h
+[30.161s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__functions.h
+[30.169s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__struct.h
+[30.177s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__type_support.h
+[30.186s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__functions.h
+[30.195s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__struct.h
+[30.203s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__type_support.h
+[30.211s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__functions.h
+[30.219s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__struct.h
+[30.227s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__type_support.h
+[30.235s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/energy_mechanism.h
+[30.243s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/fire_flag.h
+[30.251s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/flag.h
+[30.259s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/friend_location.h
+[30.267s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/goal_xy.h
+[30.275s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/mode.h
+[30.283s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rfid.h
+[30.291s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/robot_status.h
+[30.298s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rosidl_generator_c__visibility_control.h
+[30.306s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/speed_solve.h
+[30.314s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/udp_data.h
+[30.322s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/yaw.h
+[30.329s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/library_path.sh
+[30.337s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/library_path.dsv
+[30.344s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__rosidl_typesupport_fastrtps_c.h
+[30.351s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__rosidl_typesupport_fastrtps_c.h
+[30.359s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__rosidl_typesupport_fastrtps_c.h
+[30.367s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__rosidl_typesupport_fastrtps_c.h
+[30.375s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__rosidl_typesupport_fastrtps_c.h
+[30.383s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__rosidl_typesupport_fastrtps_c.h
+[30.391s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__rosidl_typesupport_fastrtps_c.h
+[30.399s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__rosidl_typesupport_fastrtps_c.h
+[30.407s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__rosidl_typesupport_fastrtps_c.h
+[30.415s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__rosidl_typesupport_fastrtps_c.h
+[30.423s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h
+[30.431s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__rosidl_typesupport_fastrtps_c.h
+[30.439s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__rosidl_typesupport_fastrtps_c.h
+[30.447s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__rosidl_typesupport_fastrtps_c.h
+[30.455s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[30.463s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__rosidl_typesupport_introspection_c.h
+[30.471s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__rosidl_typesupport_introspection_c.h
+[30.479s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__rosidl_typesupport_introspection_c.h
+[30.487s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__rosidl_typesupport_introspection_c.h
+[30.495s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__rosidl_typesupport_introspection_c.h
+[30.503s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__rosidl_typesupport_introspection_c.h
+[30.512s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__rosidl_typesupport_introspection_c.h
+[30.519s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__rosidl_typesupport_introspection_c.h
+[30.528s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__rosidl_typesupport_introspection_c.h
+[30.536s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__rosidl_typesupport_introspection_c.h
+[30.544s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_c.h
+[30.551s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__rosidl_typesupport_introspection_c.h
+[30.560s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__rosidl_typesupport_introspection_c.h
+[30.568s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__rosidl_typesupport_introspection_c.h
+[30.577s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[30.586s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/all_robot_hp.hpp
+[30.595s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/armor.hpp
+[30.603s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/attitude.hpp
+[30.612s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__builder.hpp
+[30.621s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__struct.hpp
+[30.630s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__traits.hpp
+[30.639s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__type_support.hpp
+[30.648s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__builder.hpp
+[30.656s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__struct.hpp
+[30.665s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__traits.hpp
+[30.674s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__type_support.hpp
+[30.683s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__builder.hpp
+[30.692s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__struct.hpp
+[30.703s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__traits.hpp
+[30.712s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__type_support.hpp
+[30.721s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__builder.hpp
+[30.732s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__struct.hpp
+[30.742s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__traits.hpp
+[30.752s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__type_support.hpp
+[30.762s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__builder.hpp
+[30.771s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__struct.hpp
+[30.781s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__traits.hpp
+[30.790s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__type_support.hpp
+[30.800s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__builder.hpp
+[30.810s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__struct.hpp
+[30.819s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__traits.hpp
+[30.828s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__type_support.hpp
+[30.837s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__builder.hpp
+[30.847s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__struct.hpp
+[30.856s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__traits.hpp
+[30.866s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__type_support.hpp
+[30.877s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__builder.hpp
+[30.888s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__struct.hpp
+[30.897s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__traits.hpp
+[30.907s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__type_support.hpp
+[30.915s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__builder.hpp
+[30.925s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__struct.hpp
+[30.935s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__traits.hpp
+[30.944s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__type_support.hpp
+[30.952s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__builder.hpp
+[30.961s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__struct.hpp
+[30.969s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__traits.hpp
+[30.977s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__type_support.hpp
+[30.987s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__builder.hpp
+[30.994s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__struct.hpp
+[31.003s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__traits.hpp
+[31.010s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__type_support.hpp
+[31.019s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__builder.hpp
+[31.028s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__struct.hpp
+[31.036s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__traits.hpp
+[31.045s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__type_support.hpp
+[31.054s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__builder.hpp
+[31.064s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__struct.hpp
+[31.072s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__traits.hpp
+[31.081s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__type_support.hpp
+[31.088s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__builder.hpp
+[31.096s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__struct.hpp
+[31.104s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__traits.hpp
+[31.112s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__type_support.hpp
+[31.123s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/energy_mechanism.hpp
+[31.131s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/fire_flag.hpp
+[31.140s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/flag.hpp
+[31.147s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/friend_location.hpp
+[31.156s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/goal_xy.hpp
+[31.163s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/mode.hpp
+[31.171s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rfid.hpp
+[31.179s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/robot_status.hpp
+[31.187s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[31.196s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/speed_solve.hpp
+[31.205s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/udp_data.hpp
+[31.212s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/yaw.hpp
+[31.221s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__rosidl_typesupport_fastrtps_cpp.hpp
+[31.229s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__rosidl_typesupport_fastrtps_cpp.hpp
+[31.237s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__rosidl_typesupport_fastrtps_cpp.hpp
+[31.245s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__rosidl_typesupport_fastrtps_cpp.hpp
+[31.254s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__rosidl_typesupport_fastrtps_cpp.hpp
+[31.262s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__rosidl_typesupport_fastrtps_cpp.hpp
+[31.270s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__rosidl_typesupport_fastrtps_cpp.hpp
+[31.277s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__rosidl_typesupport_fastrtps_cpp.hpp
+[31.286s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__rosidl_typesupport_fastrtps_cpp.hpp
+[31.294s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__rosidl_typesupport_fastrtps_cpp.hpp
+[31.302s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp
+[31.310s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__rosidl_typesupport_fastrtps_cpp.hpp
+[31.319s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__rosidl_typesupport_fastrtps_cpp.hpp
+[31.326s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__rosidl_typesupport_fastrtps_cpp.hpp
+[31.335s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[31.345s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__rosidl_typesupport_introspection_cpp.hpp
+[31.354s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/armor__rosidl_typesupport_introspection_cpp.hpp
+[31.367s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/attitude__rosidl_typesupport_introspection_cpp.hpp
+[31.377s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/energy_mechanism__rosidl_typesupport_introspection_cpp.hpp
+[31.387s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/fire_flag__rosidl_typesupport_introspection_cpp.hpp
+[31.396s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/flag__rosidl_typesupport_introspection_cpp.hpp
+[31.406s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__rosidl_typesupport_introspection_cpp.hpp
+[31.417s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/goal_xy__rosidl_typesupport_introspection_cpp.hpp
+[31.427s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/mode__rosidl_typesupport_introspection_cpp.hpp
+[31.437s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__rosidl_typesupport_introspection_cpp.hpp
+[31.446s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp
+[31.457s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/speed_solve__rosidl_typesupport_introspection_cpp.hpp
+[31.469s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/udp_data__rosidl_typesupport_introspection_cpp.hpp
+[31.480s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/yaw__rosidl_typesupport_introspection_cpp.hpp
+[31.489s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/pythonpath.sh
+[31.499s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/pythonpath.dsv
+[31.510s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[31.521s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[31.535s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[31.546s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[31.559s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/__init__.py
+[31.570s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_c.c
+[31.579s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[31.588s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[31.595s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/librm_decision_interfaces__rosidl_generator_py.so
+[31.605s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/__init__.py
+[31.617s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_all_robot_hp.py
+[31.626s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_all_robot_hp_s.c
+[31.636s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_armor.py
+[31.648s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_armor_s.c
+[31.658s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_attitude.py
+[31.667s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_attitude_s.c
+[31.677s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_energy_mechanism.py
+[31.686s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_energy_mechanism_s.c
+[31.696s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_fire_flag.py
+[31.705s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_fire_flag_s.c
+[31.714s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_flag.py
+[31.725s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_flag_s.c
+[31.734s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_friend_location.py
+[31.743s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_friend_location_s.c
+[31.752s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_goal_xy.py
+[31.761s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_goal_xy_s.c
+[31.770s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_mode.py
+[31.778s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_mode_s.c
+[31.787s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_rfid.py
+[31.796s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_rfid_s.c
+[31.804s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_robot_status.py
+[31.814s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_robot_status_s.c
+[31.822s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_speed_solve.py
+[31.832s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_speed_solve_s.c
+[31.841s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_udp_data.py
+[31.851s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_udp_data_s.c
+[31.859s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_yaw.py
+[31.868s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_yaw_s.c
+[31.877s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[31.885s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[31.894s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[31.904s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[31.904s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[31.905s] -- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[31.905s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/ament_index/resource_index/rust_packages/rm_decision_interfaces
+[31.913s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/rust/Cargo.toml
+[31.921s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/rust/build.rs
+[31.930s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/rust/src/lib.rs
+[31.938s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/rust/src/msg.rs
+[31.947s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/rust/src/msg/rmw.rs
+[31.955s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/AllRobotHP.idl
+[31.964s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Armor.idl
+[31.972s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Attitude.idl
+[31.983s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/FriendLocation.idl
+[31.992s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/GoalXY.idl
+[32.002s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Mode.idl
+[32.012s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RFID.idl
+[32.021s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RobotStatus.idl
+[32.030s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/SpeedSolve.idl
+[32.039s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Flag.idl
+[32.048s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/UdpData.idl
+[32.057s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Yaw.idl
+[32.065s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/FireFlag.idl
+[32.075s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/EnergyMechanism.idl
+[32.086s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/AllRobotHP.msg
+[32.095s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Armor.msg
+[32.116s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Attitude.msg
+[32.135s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/FriendLocation.msg
+[32.151s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/GoalXY.msg
+[32.163s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Mode.msg
+[32.183s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RFID.msg
+[32.192s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RobotStatus.msg
+[32.207s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/SpeedSolve.msg
+[32.214s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Flag.msg
+[32.225s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/UdpData.msg
+[32.236s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/Yaw.msg
+[32.247s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/FireFlag.msg
+[32.260s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/EnergyMechanism.msg
+[32.274s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/ament_index/resource_index/package_run_dependencies/rm_decision_interfaces
+[32.289s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/ament_index/resource_index/parent_prefix_path/rm_decision_interfaces
+[32.302s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/ament_prefix_path.sh
+[32.312s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/ament_prefix_path.dsv
+[32.322s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/path.sh
+[32.334s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/path.dsv
+[32.351s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/local_setup.bash
+[32.373s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/local_setup.sh
+[32.384s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/local_setup.zsh
+[32.395s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/local_setup.dsv
+[32.406s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.dsv
+[32.420s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/ament_index/resource_index/packages/rm_decision_interfaces
+[32.430s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rosidl_cmake-extras.cmake
+[32.440s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[32.450s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[32.465s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[32.475s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[32.488s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[32.498s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[32.507s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[32.518s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfacesConfig.cmake
+[32.528s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfacesConfig-version.cmake
+[32.542s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/package.xml
+[32.552s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_generator_c.so
+[32.552s] -- Set runtime path of "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_generator_c.so" to ""
+[32.553s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_fastrtps_c.so
+[32.553s] -- Set runtime path of "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[32.553s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_introspection_c.so
+[32.554s] -- Set runtime path of "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[32.554s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_c.so
+[32.554s] -- Set runtime path of "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_c.so" to ""
+[32.554s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[32.554s] -- Set runtime path of "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[32.555s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_introspection_cpp.so
+[32.555s] -- Set runtime path of "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[32.555s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_cpp.so
+[32.555s] -- Set runtime path of "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_cpp.so" to ""
+[32.603s] Listing '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces'...
+[32.603s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/__init__.py'...
+[32.603s] Listing '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg'...
+[32.603s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/__init__.py'...
+[32.603s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_all_robot_hp.py'...
+[32.603s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_armor.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_attitude.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_energy_mechanism.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_fire_flag.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_flag.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_friend_location.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_goal_xy.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_mode.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_rfid.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_robot_status.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_speed_solve.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_udp_data.py'...
+[32.604s] Compiling '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_yaw.py'...
+[32.606s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_generator_py.so
+[32.607s] -- Set runtime path of "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_generator_py.so" to ""
+[32.607s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_cExport.cmake
+[32.607s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_cExport-noconfig.cmake
+[32.607s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[32.608s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[32.608s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[32.608s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[32.608s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_cExport.cmake
+[32.608s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[32.608s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_cppExport.cmake
+[32.609s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[32.609s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[32.609s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[32.609s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[32.609s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_cppExport.cmake
+[32.609s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[32.610s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_pyExport.cmake
+[32.611s] -- Installing: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[32.613s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/rm_decision_interfaces

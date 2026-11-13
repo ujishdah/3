@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!-- 声明定位前端的消息、服务与重置事务缓存的构建与运行依赖。 -->
+<package format="3">
+  <name>localization_interfaces</name>
+  <version>0.4.0</version>
+  <description>定位前端的消息、服务定义及幂等重置事务缓存。</description>
+  <maintainer email="zhujunheng2005@gmail.com">mozihe</maintainer>
+  <author email="zhujunheng2005@gmail.com">mozihe</author>
+  <license>GPL-2.0-only</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <build_depend>rosidl_default_generators</build_depend>
+
+  <depend>builtin_interfaces</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>sensor_msgs</depend>
+
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

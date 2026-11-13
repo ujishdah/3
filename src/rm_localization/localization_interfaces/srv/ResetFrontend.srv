@@ -1,0 +1,23 @@
+# 请求前端切换重置代次；按请求者与事务号去重，同一请求不会重复重置。
+uint64 requester_instance_id
+uint64 target_epoch
+uint64 transaction_id
+---
+# 已完成重置，并返回新旧里程计坐标系的边界变换。
+uint8 COMPLETED=1
+# 请求被拒绝，未改变前端状态。
+uint8 REJECTED=2
+# 重置中途失败，前端状态不确定。
+uint8 INDETERMINATE=3
+
+uint8 outcome
+uint64 frontend_instance_id
+uint64 target_epoch
+
+# 暖重置成功时给出同一后验时刻的新旧坐标系变换；冷启动时为 false。
+bool has_boundary
+uint64 source_epoch
+builtin_interfaces/Time boundary_stamp
+geometry_msgs/Transform old_from_new
+
+string message

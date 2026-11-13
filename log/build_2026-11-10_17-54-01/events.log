@@ -1,0 +1,446 @@
+[0.000000] (-) TimerEvent: {}
+[0.000086] (-) JobUnselected: {'identifier': 'auto_aim_interfaces'}
+[0.000106] (-) JobUnselected: {'identifier': 'caipan'}
+[0.000116] (-) JobUnselected: {'identifier': 'costmap_converter'}
+[0.000125] (-) JobUnselected: {'identifier': 'costmap_converter_msgs'}
+[0.000133] (-) JobUnselected: {'identifier': 'fast_lio'}
+[0.000141] (-) JobUnselected: {'identifier': 'frontend'}
+[0.000149] (-) JobUnselected: {'identifier': 'icp_relocalization'}
+[0.000157] (-) JobUnselected: {'identifier': 'imu_complementary_filter'}
+[0.000164] (-) JobUnselected: {'identifier': 'linefit_ground_segmentation'}
+[0.000172] (-) JobUnselected: {'identifier': 'linefit_ground_segmentation_ros'}
+[0.000180] (-) JobUnselected: {'identifier': 'livox_ros_driver2'}
+[0.000188] (-) JobUnselected: {'identifier': 'localization_interfaces'}
+[0.000195] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.000245] (-) JobUnselected: {'identifier': 'pb_omni_pid_pursuit_controller'}
+[0.000254] (-) JobUnselected: {'identifier': 'pb_rm_simulation'}
+[0.000262] (-) JobUnselected: {'identifier': 'point_lio'}
+[0.000270] (-) JobUnselected: {'identifier': 'pointcloud_to_laserscan'}
+[0.000277] (-) JobUnselected: {'identifier': 'rm_behavior_plugins'}
+[0.000285] (-) JobUnselected: {'identifier': 'rm_decision_interfaces'}
+[0.000292] (-) JobUnselected: {'identifier': 'rm_nav_bringup'}
+[0.000300] (-) JobUnselected: {'identifier': 'rm_serial_driver'}
+[0.000307] (-) JobUnselected: {'identifier': 'ros2_livox_simulation'}
+[0.000315] (-) JobUnselected: {'identifier': 'small_gicp_relocalization'}
+[0.000322] (-) JobUnselected: {'identifier': 'small_point_lio'}
+[0.000330] (-) JobUnselected: {'identifier': 'tdt_planner'}
+[0.000337] (-) JobUnselected: {'identifier': 'teb_local_planner'}
+[0.000345] (-) JobUnselected: {'identifier': 'teb_msgs'}
+[0.000352] (-) JobUnselected: {'identifier': 'zhuanfa'}
+[0.000361] (my_car) JobQueued: {'identifier': 'my_car', 'dependencies': OrderedDict([('rm_decision_interfaces', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces')])}
+[0.000374] (my_car) JobStarted: {'identifier': 'my_car'}
+[0.006463] (my_car) JobProgress: {'identifier': 'my_car', 'progress': 'cmake'}
+[0.006826] (my_car) JobProgress: {'identifier': 'my_car', 'progress': 'build'}
+[0.007258] (my_car) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car', '--', '-j14', '-l14'], 'cwd': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('EGL_PLATFORM', 'wayland'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AUTO_LOCAL_ROUTING', 'false'), ('RUBBER_DUCK_AGENT', 'true'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT', 'false'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'rhf'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', ''), ('__GLX_VENDOR_LIBRARY_NAME', 'nvidia'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins'), ('HOME', '/home/rhf'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('GIT_CONFIG_COUNT', '3'), ('DESKTOP_SESSION', 'ubuntu'), ('COPILOT_CLI_RUN_AS_NODE', '1'), ('NVM_BIN', '/home/rhf/.nvm/versions/node/v22.23.3/bin'), ('CLAUDE_NO_REMOTE', '1'), ('NVM_INC', '/home/rhf/.nvm/versions/node/v22.23.3/include/node'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1168'), ('COPILOT_CLI', '1'), ('SYSTEMD_EXEC_PID', '1556'), ('IM_CONFIG_CHECK_ENV', '1'), ('USE_TGREP', 'false'), ('SSH_ASKPASS', ''), ('ANTHROPIC_ADVISOR', 'false'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('USE_BUILTIN_RIPGREP', 'false'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '47705'), ('COPILOT_HOME', '/home/rhf/.copilot'), ('NVM_DIR', '/home/rhf/.nvm'), ('GIT_OPTIONAL_LOCKS', '0'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('GCM_INTERACTIVE', 'Never'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rhf'), ('JOURNAL_STREAM', '9:4707'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('SKILL_CHAR_BUDGET', '30000'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rhf'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('WINML_LOCAL_MODELS', 'false'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('GIT_CONFIG_VALUE_0', 'explicit'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/rhf/.local/bin:/home/rhf/.npm-global/bin:/home/rhf/.grok/bin:/opt/ros/humble/bin:/home/rhf/.nvm/versions/node/v22.23.3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64'), ('SESSION_MANAGER', 'local/RH:@/tmp/.ICE-unix/1518,unix/RH:/tmp/.ICE-unix/1518'), ('INVOCATION_ID', '224183e00df549a5800232d076b73aa9'), ('GIT_CONFIG_VALUE_1', 'never'), ('CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP', '1'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GIT_CONFIG_VALUE_2', ''), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('__NV_PRIME_RENDER_OFFLOAD', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.I2QNY3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('ROSDISTRO_INDEX_URL', 'https://mirrors.tuna.tsinghua.edu.cn/rosdistro/index-v4.yaml'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble'), ('COPILOT_AGENT_SESSION_ID', 'bdfe1005-2b10-4b00-8555-333b2436bfb9'), ('SHELL', '/bin/bash'), ('COPILOT_RUNTIME_PROCESS_FILE_LOGGING', '1'), ('GIT_TERMINAL_PROMPT', '0'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('GIT_CONFIG_KEY_0', 'safe.bareRepository'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_CONFIG_KEY_1', 'credential.interactive'), ('GIT_CONFIG_KEY_2', 'core.fsmonitor'), ('COPILOT_MCP_APPS', 'true'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car'), ('AUTO_APPROVAL', 'true'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COPILOT_ENABLE_BUILTIN_GITHUB_MCP', 'true'), ('PYTHONPATH', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT_MODEL', 'gpt-5.6-luna'), ('COLCON', '1'), ('COPILOT_CLI_ENABLED_FEATURE_FLAGS', 'SHELL_SPAWN_BACKEND,DYNAMIC_AUTO_TIERS'), ('CMAKE_PREFIX_PATH', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble')]), 'shell': False}
+[0.039694] (my_car) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target t01\n'}
+[0.047203] (my_car) StdoutLine: {'line': b'[ 50%] Built target my_car_rotate_to_heading\n'}
+[0.048792] (my_car) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/t01.dir/src/t01.cpp.o\n'}
+[0.099543] (-) TimerEvent: {}
+[0.199708] (-) TimerEvent: {}
+[0.299909] (-) TimerEvent: {}
+[0.400111] (-) TimerEvent: {}
+[0.500341] (-) TimerEvent: {}
+[0.600551] (-) TimerEvent: {}
+[0.700709] (-) TimerEvent: {}
+[0.800926] (-) TimerEvent: {}
+[0.901154] (-) TimerEvent: {}
+[1.001388] (-) TimerEvent: {}
+[1.101613] (-) TimerEvent: {}
+[1.201849] (-) TimerEvent: {}
+[1.302069] (-) TimerEvent: {}
+[1.402289] (-) TimerEvent: {}
+[1.502498] (-) TimerEvent: {}
+[1.602725] (-) TimerEvent: {}
+[1.702925] (-) TimerEvent: {}
+[1.803159] (-) TimerEvent: {}
+[1.903405] (-) TimerEvent: {}
+[2.003611] (-) TimerEvent: {}
+[2.103849] (-) TimerEvent: {}
+[2.204079] (-) TimerEvent: {}
+[2.304307] (-) TimerEvent: {}
+[2.404531] (-) TimerEvent: {}
+[2.504773] (-) TimerEvent: {}
+[2.604976] (-) TimerEvent: {}
+[2.705179] (-) TimerEvent: {}
+[2.805428] (-) TimerEvent: {}
+[2.905655] (-) TimerEvent: {}
+[3.005900] (-) TimerEvent: {}
+[3.106135] (-) TimerEvent: {}
+[3.206352] (-) TimerEvent: {}
+[3.306570] (-) TimerEvent: {}
+[3.406788] (-) TimerEvent: {}
+[3.507020] (-) TimerEvent: {}
+[3.607246] (-) TimerEvent: {}
+[3.707465] (-) TimerEvent: {}
+[3.807681] (-) TimerEvent: {}
+[3.907900] (-) TimerEvent: {}
+[4.008137] (-) TimerEvent: {}
+[4.108363] (-) TimerEvent: {}
+[4.208594] (-) TimerEvent: {}
+[4.308808] (-) TimerEvent: {}
+[4.409023] (-) TimerEvent: {}
+[4.509230] (-) TimerEvent: {}
+[4.609443] (-) TimerEvent: {}
+[4.709698] (-) TimerEvent: {}
+[4.809906] (-) TimerEvent: {}
+[4.910118] (-) TimerEvent: {}
+[5.010322] (-) TimerEvent: {}
+[5.110581] (-) TimerEvent: {}
+[5.210841] (-) TimerEvent: {}
+[5.311057] (-) TimerEvent: {}
+[5.411250] (-) TimerEvent: {}
+[5.511458] (-) TimerEvent: {}
+[5.611735] (-) TimerEvent: {}
+[5.711962] (-) TimerEvent: {}
+[5.812197] (-) TimerEvent: {}
+[5.912402] (-) TimerEvent: {}
+[6.012634] (-) TimerEvent: {}
+[6.112839] (-) TimerEvent: {}
+[6.213071] (-) TimerEvent: {}
+[6.313311] (-) TimerEvent: {}
+[6.413536] (-) TimerEvent: {}
+[6.513797] (-) TimerEvent: {}
+[6.614026] (-) TimerEvent: {}
+[6.714253] (-) TimerEvent: {}
+[6.814491] (-) TimerEvent: {}
+[6.914721] (-) TimerEvent: {}
+[7.014920] (-) TimerEvent: {}
+[7.115144] (-) TimerEvent: {}
+[7.215378] (-) TimerEvent: {}
+[7.315655] (-) TimerEvent: {}
+[7.415909] (-) TimerEvent: {}
+[7.516115] (-) TimerEvent: {}
+[7.616339] (-) TimerEvent: {}
+[7.716580] (-) TimerEvent: {}
+[7.816808] (-) TimerEvent: {}
+[7.917028] (-) TimerEvent: {}
+[8.017257] (-) TimerEvent: {}
+[8.117477] (-) TimerEvent: {}
+[8.217714] (-) TimerEvent: {}
+[8.317935] (-) TimerEvent: {}
+[8.418164] (-) TimerEvent: {}
+[8.518385] (-) TimerEvent: {}
+[8.618614] (-) TimerEvent: {}
+[8.718816] (-) TimerEvent: {}
+[8.819119] (-) TimerEvent: {}
+[8.919394] (-) TimerEvent: {}
+[9.019619] (-) TimerEvent: {}
+[9.119850] (-) TimerEvent: {}
+[9.220068] (-) TimerEvent: {}
+[9.320289] (-) TimerEvent: {}
+[9.420515] (-) TimerEvent: {}
+[9.520705] (-) TimerEvent: {}
+[9.620909] (-) TimerEvent: {}
+[9.721132] (-) TimerEvent: {}
+[9.821365] (-) TimerEvent: {}
+[9.921566] (-) TimerEvent: {}
+[10.021807] (-) TimerEvent: {}
+[10.122039] (-) TimerEvent: {}
+[10.222272] (-) TimerEvent: {}
+[10.322498] (-) TimerEvent: {}
+[10.422735] (-) TimerEvent: {}
+[10.523041] (-) TimerEvent: {}
+[10.623268] (-) TimerEvent: {}
+[10.723490] (-) TimerEvent: {}
+[10.823717] (-) TimerEvent: {}
+[10.923939] (-) TimerEvent: {}
+[11.024156] (-) TimerEvent: {}
+[11.124371] (-) TimerEvent: {}
+[11.224585] (-) TimerEvent: {}
+[11.324802] (-) TimerEvent: {}
+[11.425025] (-) TimerEvent: {}
+[11.525226] (-) TimerEvent: {}
+[11.625426] (-) TimerEvent: {}
+[11.725651] (-) TimerEvent: {}
+[11.825995] (-) TimerEvent: {}
+[11.926210] (-) TimerEvent: {}
+[12.026399] (-) TimerEvent: {}
+[12.126616] (-) TimerEvent: {}
+[12.226813] (-) TimerEvent: {}
+[12.327004] (-) TimerEvent: {}
+[12.427189] (-) TimerEvent: {}
+[12.527370] (-) TimerEvent: {}
+[12.627704] (-) TimerEvent: {}
+[12.727896] (-) TimerEvent: {}
+[12.828084] (-) TimerEvent: {}
+[12.928267] (-) TimerEvent: {}
+[13.028536] (-) TimerEvent: {}
+[13.128730] (-) TimerEvent: {}
+[13.228921] (-) TimerEvent: {}
+[13.329109] (-) TimerEvent: {}
+[13.429302] (-) TimerEvent: {}
+[13.529489] (-) TimerEvent: {}
+[13.629676] (-) TimerEvent: {}
+[13.729905] (-) TimerEvent: {}
+[13.830134] (-) TimerEvent: {}
+[13.930399] (-) TimerEvent: {}
+[14.030626] (-) TimerEvent: {}
+[14.130869] (-) TimerEvent: {}
+[14.231072] (-) TimerEvent: {}
+[14.331302] (-) TimerEvent: {}
+[14.431535] (-) TimerEvent: {}
+[14.531739] (-) TimerEvent: {}
+[14.631969] (-) TimerEvent: {}
+[14.732201] (-) TimerEvent: {}
+[14.832422] (-) TimerEvent: {}
+[14.932646] (-) TimerEvent: {}
+[15.032874] (-) TimerEvent: {}
+[15.133099] (-) TimerEvent: {}
+[15.233344] (-) TimerEvent: {}
+[15.333548] (-) TimerEvent: {}
+[15.433720] (-) TimerEvent: {}
+[15.533958] (-) TimerEvent: {}
+[15.634163] (-) TimerEvent: {}
+[15.734372] (-) TimerEvent: {}
+[15.834552] (-) TimerEvent: {}
+[15.934737] (-) TimerEvent: {}
+[16.034950] (-) TimerEvent: {}
+[16.135163] (-) TimerEvent: {}
+[16.235377] (-) TimerEvent: {}
+[16.335595] (-) TimerEvent: {}
+[16.435815] (-) TimerEvent: {}
+[16.535994] (-) TimerEvent: {}
+[16.636176] (-) TimerEvent: {}
+[16.736520] (-) TimerEvent: {}
+[16.836699] (-) TimerEvent: {}
+[16.936884] (-) TimerEvent: {}
+[17.037064] (-) TimerEvent: {}
+[17.137240] (-) TimerEvent: {}
+[17.237435] (-) TimerEvent: {}
+[17.337623] (-) TimerEvent: {}
+[17.437809] (-) TimerEvent: {}
+[17.538026] (-) TimerEvent: {}
+[17.638209] (-) TimerEvent: {}
+[17.738490] (-) TimerEvent: {}
+[17.838772] (-) TimerEvent: {}
+[17.938949] (-) TimerEvent: {}
+[18.039226] (-) TimerEvent: {}
+[18.139420] (-) TimerEvent: {}
+[18.239620] (-) TimerEvent: {}
+[18.339826] (-) TimerEvent: {}
+[18.439997] (-) TimerEvent: {}
+[18.540189] (-) TimerEvent: {}
+[18.640379] (-) TimerEvent: {}
+[18.740689] (-) TimerEvent: {}
+[18.840866] (-) TimerEvent: {}
+[18.941047] (-) TimerEvent: {}
+[19.041225] (-) TimerEvent: {}
+[19.141469] (-) TimerEvent: {}
+[19.241763] (-) TimerEvent: {}
+[19.341951] (-) TimerEvent: {}
+[19.442133] (-) TimerEvent: {}
+[19.542317] (-) TimerEvent: {}
+[19.642605] (-) TimerEvent: {}
+[19.742816] (-) TimerEvent: {}
+[19.843000] (-) TimerEvent: {}
+[19.943287] (-) TimerEvent: {}
+[20.043572] (-) TimerEvent: {}
+[20.143768] (-) TimerEvent: {}
+[20.243951] (-) TimerEvent: {}
+[20.344145] (-) TimerEvent: {}
+[20.444405] (-) TimerEvent: {}
+[20.544614] (-) TimerEvent: {}
+[20.644812] (-) TimerEvent: {}
+[20.745000] (-) TimerEvent: {}
+[20.845322] (-) TimerEvent: {}
+[20.945526] (-) TimerEvent: {}
+[21.045868] (-) TimerEvent: {}
+[21.146086] (-) TimerEvent: {}
+[21.246309] (-) TimerEvent: {}
+[21.346527] (-) TimerEvent: {}
+[21.446731] (-) TimerEvent: {}
+[21.546939] (-) TimerEvent: {}
+[21.647141] (-) TimerEvent: {}
+[21.747349] (-) TimerEvent: {}
+[21.847566] (-) TimerEvent: {}
+[21.947801] (-) TimerEvent: {}
+[22.048008] (-) TimerEvent: {}
+[22.148224] (-) TimerEvent: {}
+[22.248447] (-) TimerEvent: {}
+[22.348659] (-) TimerEvent: {}
+[22.448877] (-) TimerEvent: {}
+[22.549094] (-) TimerEvent: {}
+[22.649310] (-) TimerEvent: {}
+[22.749537] (-) TimerEvent: {}
+[22.849727] (-) TimerEvent: {}
+[22.949934] (-) TimerEvent: {}
+[23.050149] (-) TimerEvent: {}
+[23.150370] (-) TimerEvent: {}
+[23.250587] (-) TimerEvent: {}
+[23.350833] (-) TimerEvent: {}
+[23.451041] (-) TimerEvent: {}
+[23.551271] (-) TimerEvent: {}
+[23.651505] (-) TimerEvent: {}
+[23.751721] (-) TimerEvent: {}
+[23.851909] (-) TimerEvent: {}
+[23.952188] (-) TimerEvent: {}
+[24.052383] (-) TimerEvent: {}
+[24.152591] (-) TimerEvent: {}
+[24.252802] (-) TimerEvent: {}
+[24.353005] (-) TimerEvent: {}
+[24.453204] (-) TimerEvent: {}
+[24.553403] (-) TimerEvent: {}
+[24.653606] (-) TimerEvent: {}
+[24.753826] (-) TimerEvent: {}
+[24.854050] (-) TimerEvent: {}
+[24.954313] (-) TimerEvent: {}
+[25.054525] (-) TimerEvent: {}
+[25.154709] (-) TimerEvent: {}
+[25.254935] (-) TimerEvent: {}
+[25.355155] (-) TimerEvent: {}
+[25.455353] (-) TimerEvent: {}
+[25.555560] (-) TimerEvent: {}
+[25.655797] (-) TimerEvent: {}
+[25.755999] (-) TimerEvent: {}
+[25.856188] (-) TimerEvent: {}
+[25.956389] (-) TimerEvent: {}
+[26.056593] (-) TimerEvent: {}
+[26.156823] (-) TimerEvent: {}
+[26.257051] (-) TimerEvent: {}
+[26.357266] (-) TimerEvent: {}
+[26.457476] (-) TimerEvent: {}
+[26.557671] (-) TimerEvent: {}
+[26.657889] (-) TimerEvent: {}
+[26.758076] (-) TimerEvent: {}
+[26.858288] (-) TimerEvent: {}
+[26.958510] (-) TimerEvent: {}
+[27.058723] (-) TimerEvent: {}
+[27.158906] (-) TimerEvent: {}
+[27.259116] (-) TimerEvent: {}
+[27.359335] (-) TimerEvent: {}
+[27.459544] (-) TimerEvent: {}
+[27.559735] (-) TimerEvent: {}
+[27.659964] (-) TimerEvent: {}
+[27.760180] (-) TimerEvent: {}
+[27.860370] (-) TimerEvent: {}
+[27.960540] (-) TimerEvent: {}
+[28.060807] (-) TimerEvent: {}
+[28.161012] (-) TimerEvent: {}
+[28.261191] (-) TimerEvent: {}
+[28.361396] (-) TimerEvent: {}
+[28.461666] (-) TimerEvent: {}
+[28.561908] (-) TimerEvent: {}
+[28.662103] (-) TimerEvent: {}
+[28.762365] (-) TimerEvent: {}
+[28.862572] (-) TimerEvent: {}
+[28.962812] (-) TimerEvent: {}
+[29.063099] (-) TimerEvent: {}
+[29.163442] (-) TimerEvent: {}
+[29.263665] (-) TimerEvent: {}
+[29.309172] (my_car) StdoutLine: {'line': b'[100%] Linking CXX executable t01\n'}
+[29.363768] (-) TimerEvent: {}
+[29.463958] (-) TimerEvent: {}
+[29.559606] (my_car) StdoutLine: {'line': b'[100%] Built target t01\n'}
+[29.564046] (-) TimerEvent: {}
+[29.567065] (my_car) CommandEnded: {'returncode': 0}
+[29.567507] (my_car) JobProgress: {'identifier': 'my_car', 'progress': 'install'}
+[29.573360] (my_car) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car'], 'cwd': '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('EGL_PLATFORM', 'wayland'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AUTO_LOCAL_ROUTING', 'false'), ('RUBBER_DUCK_AGENT', 'true'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT', 'false'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'rhf'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', ''), ('__GLX_VENDOR_LIBRARY_NAME', 'nvidia'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins'), ('HOME', '/home/rhf'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('GIT_CONFIG_COUNT', '3'), ('DESKTOP_SESSION', 'ubuntu'), ('COPILOT_CLI_RUN_AS_NODE', '1'), ('NVM_BIN', '/home/rhf/.nvm/versions/node/v22.23.3/bin'), ('CLAUDE_NO_REMOTE', '1'), ('NVM_INC', '/home/rhf/.nvm/versions/node/v22.23.3/include/node'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1168'), ('COPILOT_CLI', '1'), ('SYSTEMD_EXEC_PID', '1556'), ('IM_CONFIG_CHECK_ENV', '1'), ('USE_TGREP', 'false'), ('SSH_ASKPASS', ''), ('ANTHROPIC_ADVISOR', 'false'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('USE_BUILTIN_RIPGREP', 'false'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '47705'), ('COPILOT_HOME', '/home/rhf/.copilot'), ('NVM_DIR', '/home/rhf/.nvm'), ('GIT_OPTIONAL_LOCKS', '0'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('GCM_INTERACTIVE', 'Never'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rhf'), ('JOURNAL_STREAM', '9:4707'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('SKILL_CHAR_BUDGET', '30000'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rhf'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('WINML_LOCAL_MODELS', 'false'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('GIT_CONFIG_VALUE_0', 'explicit'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/rhf/.local/bin:/home/rhf/.npm-global/bin:/home/rhf/.grok/bin:/opt/ros/humble/bin:/home/rhf/.nvm/versions/node/v22.23.3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64'), ('SESSION_MANAGER', 'local/RH:@/tmp/.ICE-unix/1518,unix/RH:/tmp/.ICE-unix/1518'), ('INVOCATION_ID', '224183e00df549a5800232d076b73aa9'), ('GIT_CONFIG_VALUE_1', 'never'), ('CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP', '1'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GIT_CONFIG_VALUE_2', ''), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('__NV_PRIME_RENDER_OFFLOAD', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.I2QNY3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('ROSDISTRO_INDEX_URL', 'https://mirrors.tuna.tsinghua.edu.cn/rosdistro/index-v4.yaml'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble'), ('COPILOT_AGENT_SESSION_ID', 'bdfe1005-2b10-4b00-8555-333b2436bfb9'), ('SHELL', '/bin/bash'), ('COPILOT_RUNTIME_PROCESS_FILE_LOGGING', '1'), ('GIT_TERMINAL_PROMPT', '0'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('GIT_CONFIG_KEY_0', 'safe.bareRepository'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_CONFIG_KEY_1', 'credential.interactive'), ('GIT_CONFIG_KEY_2', 'core.fsmonitor'), ('COPILOT_MCP_APPS', 'true'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car'), ('AUTO_APPROVAL', 'true'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COPILOT_ENABLE_BUILTIN_GITHUB_MCP', 'true'), ('PYTHONPATH', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT_MODEL', 'gpt-5.6-luna'), ('COLCON', '1'), ('COPILOT_CLI_ENABLED_FEATURE_FLAGS', 'SHELL_SPAWN_BACKEND,DYNAMIC_AUTO_TIERS'), ('CMAKE_PREFIX_PATH', '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble')]), 'shell': False}
+[29.577656] (my_car) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[29.578015] (my_car) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[29.578198] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car//behavior_plugins.xml\n'}
+[29.578226] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/my_car/t01\n'}
+[29.578284] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/lib/libmy_car_rotate_to_heading.so\n'}
+[29.578594] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckAim.h\n'}
+[29.578624] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckAtPosition.hpp\n'}
+[29.578679] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckBase.hpp\n'}
+[29.578703] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckBloodVolume.hpp\n'}
+[29.578725] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckBulletsFired.hpp\n'}
+[29.578793] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckEnemyOutpost.hpp\n'}
+[29.578825] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckEnergy.hpp\n'}
+[29.578849] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckEnergyMechanism.hpp\n'}
+[29.578909] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckNoFireZone.hpp\n'}
+[29.578934] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckProgressGame.h\n'}
+[29.578956] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckRemainingTime.hpp\n'}
+[29.578978] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckSemanticAreaEnemy.hpp\n'}
+[29.579051] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckSemanticAreaMode.hpp\n'}
+[29.579075] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/CheckSemanticAreahome.hpp\n'}
+[29.579097] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/EnergyMechanism.hpp\n'}
+[29.579117] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/FollowAction.hpp\n'}
+[29.579139] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/IsAim.hpp\n'}
+[29.579201] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/Iterate.hpp\n'}
+[29.579261] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/LoadZoneConfig.hpp\n'}
+[29.579313] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/MoveToHome.h\n'}
+[29.579401] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/Parallel.hpp\n'}
+[29.579420] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/PointOne.h\n'}
+[29.579440] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/PoseBasedAttitudeMode.hpp\n'}
+[29.579458] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/RandomSelector.hpp\n'}
+[29.579480] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/RotateToHeadingAction.hpp\n'}
+[29.579499] (my_car) StdoutLine: {'line': b'-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/RunOnceDecorator.hpp\n'}
+[29.584583] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendGoalCondition.hpp\n'}
+[29.584784] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendGoalSync.hpp\n'}
+[29.584822] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendGoalThroughSync.hpp\n'}
+[29.584907] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SendStop.hpp\n'}
+[29.584934] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/SetChassisMode.hpp\n'}
+[29.584956] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/TacticalModeSelector.hpp\n'}
+[29.584977] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/TacticalStateEstimator.hpp\n'}
+[29.585043] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/WaitForArrival.h\n'}
+[29.585065] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/WhileNotSuccess.hpp\n'}
+[29.585085] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiChassisMode.hpp\n'}
+[29.585106] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiConfig.hpp\n'}
+[29.585126] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiHold.hpp\n'}
+[29.585163] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiNavigateRoute.hpp\n'}
+[29.585184] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/XiPose.hpp\n'}
+[29.585242] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/rotate_to_heading.hpp\n'}
+[29.585356] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/semantic_map.hpp\n'}
+[29.585377] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/include//my_car/zhuiji01.h\n'}
+[29.585437] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/3V3.xml\n'}
+[29.585462] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/3v3xi.xml\n'}
+[29.585483] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7 2.xml\n'}
+[29.585503] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7ce.xml\n'}
+[29.585552] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7huijia.xml\n'}
+[29.585576] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7kaifu.xml\n'}
+[29.585597] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7kaihuo.xml\n'}
+[29.585616] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7sandian.xml\n'}
+[29.585675] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7shijian.xml\n'}
+[29.585700] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 basegou.xml\n'}
+[29.585722] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 goulixian.xml\n'}
+[29.585742] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 timegou.xml\n'}
+[29.585790] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7 timegouliantiao.xml\n'}
+[29.585812] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7v7.xml\n'}
+[29.585833] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7zhuantai.xml\n'}
+[29.585892] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7zhuiji002.xml\n'}
+[29.585913] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/7zitai.xml\n'}
+[29.585933] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/abc_home.xml\n'}
+[29.585953] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/abc_patrols.xml\n'}
+[29.586003] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/abc_zhong.xml\n'}
+[29.586025] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/cs.xml\n'}
+[29.586045] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/go2ab.xml\n'}
+[29.586096] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/go2abc_feedback.xml\n'}
+[29.586114] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/go_home.xml\n'}
+[29.586131] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/r_zhongxin.xml\n'}
+[29.586149] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/xml/zs.xml\n'}
+[29.586207] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/launch/my_car_launch.py\n'}
+[29.586244] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/launch/sim_decision.launch.py\n'}
+[29.586375] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/3v3dong.xml\n'}
+[29.586413] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/3v3initialmap.xml\n'}
+[29.586450] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/3v3xi_zones.xml\n'}
+[29.586499] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/77home.xml\n'}
+[29.586519] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/77yyzhuiji.xml\n'}
+[29.586560] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/77yyzitai.xml\n'}
+[29.586595] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/cs.xml\n'}
+[29.586615] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/no_fire_zones.xml\n'}
+[29.586658] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/testyou.xml\n'}
+[29.586698] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/testzhong.xml\n'}
+[29.586718] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/map/testzuo.xml\n'}
+[29.586783] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/rviz/sentry_sim.rviz\n'}
+[29.586887] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/urdf/sentry.urdf\n'}
+[29.586974] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/package_run_dependencies/my_car\n'}
+[29.587107] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/parent_prefix_path/my_car\n'}
+[29.587157] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/ament_prefix_path.sh\n'}
+[29.587179] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/ament_prefix_path.dsv\n'}
+[29.587222] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/path.sh\n'}
+[29.587269] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/environment/path.dsv\n'}
+[29.587316] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.bash\n'}
+[29.587362] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.sh\n'}
+[29.587452] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.zsh\n'}
+[29.587500] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/local_setup.dsv\n'}
+[29.587523] (my_car) StdoutLine: {'line': b'-- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.dsv\n'}
+[29.593407] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/packages/my_car\n'}
+[29.593531] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/ament_index/resource_index/nav2_core__pluginlib__plugin/my_car\n'}
+[29.593565] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[29.593627] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/cmake/my_carConfig.cmake\n'}
+[29.593674] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/cmake/my_carConfig-version.cmake\n'}
+[29.593695] (my_car) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/my_car/share/my_car/package.xml\n'}
+[29.594558] (my_car) CommandEnded: {'returncode': 0}
+[29.605176] (my_car) JobEnded: {'identifier': 'my_car', 'rc': 0}
+[29.605476] (-) EventReactorShutdown: {}

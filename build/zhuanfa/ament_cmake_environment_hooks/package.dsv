@@ -1,0 +1,4 @@
+source;share/zhuanfa/local_setup.bash
+source;share/zhuanfa/local_setup.dsv
+source;share/zhuanfa/local_setup.sh
+source;share/zhuanfa/local_setup.zsh

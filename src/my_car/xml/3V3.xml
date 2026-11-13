@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="MainTree">
+  <include path="go_home.xml"/>
+  <include path="abc_home.xml"/>
+  <include path="abc_zhong.xml"/>
+  <include path="abc_patrols.xml"/>
+  <include path="go2ab.xml"/>
+  <include path="go2abc_feedback.xml"/>
+  <BehaviorTree ID="MainTree">
+    <ReactiveSequence>
+
+      <CheckSemanticAreaMode/>
+      <PoseBasedAttitudeMode/>      
+      <CheckProgressGame/>
+
+      <WhileDoElse>
+
+      <CheckBloodVolume blood="205"/>
+              
+        <WhileDoElse>
+          <IsAim/>
+
+          <Sequence>
+                <SetChassisMode mode="4"/>
+                <Sleep msec="1000"/>
+          </Sequence>
+
+          <Sequence>
+              <RunOnceDecorator>
+                <SendGoalThroughSync x="6.0"
+                                     y="4.0"
+                                     via_x="5.2"
+                                     via_y="7.7"/>
+              </RunOnceDecorator>
+
+              <Sequence>
+                <SendGoalSync x="5.4"
+                              y="4.2"/>                          
+                <CheckAtPosition x="5.4"
+                                y="4.2"
+                                A="0.4"/>
+                <Sleep msec="2000"/>                                
+              </Sequence>
+
+              <Sequence>
+                <SendGoalSync x="6.5"
+                              y="4.5"/>
+                <CheckAtPosition x="6.5"
+                                y="4.5"
+                                A="0.4"/>
+                <SetChassisMode mode="4"/>
+                <Sleep msec="2000"/>
+              </Sequence>
+
+              <Sequence>
+                <SendGoalSync x="6.2"
+                              y="3.5"/>
+                <CheckAtPosition x="6.2"
+                                y="3.5"
+                                A="0.4"/>
+                <Sleep msec="2000"/>
+              </Sequence>
+
+          </Sequence>
+        </WhileDoElse>
+
+        <Sequence>
+          <SendGoalThroughSync x="1.5"
+                               y="7.5"
+                               via_x="2.0"
+                               via_y="4.0"/>
+
+          <WhileNotSuccess>
+            <CheckBloodVolume blood="390"/>
+          </WhileNotSuccess>
+
+        </Sequence>
+
+      </WhileDoElse>
+    </ReactiveSequence>
+  </BehaviorTree>
+  
+  
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Action ID="CheckNoFireZone"
+            editable="true"/>
+    <Condition ID="CheckSemanticAreaMode"
+               editable="true"/>
+    <Action ID="IsAim"
+            editable="true"/>
+    <Action ID="PoseBasedAttitudeMode"
+            editable="true"/>
+        <Action ID="SetChassisMode"
+          editable="true">
+          <input_port name="mode"/>
+        </Action>
+    <Action ID="SendGoalThroughSync"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+      <input_port name="via_x"/>
+      <input_port name="via_y"/>
+    </Action>
+  </TreeNodesModel>
+</root>

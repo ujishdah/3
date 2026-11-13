@@ -1,0 +1,65 @@
+# 虚拟裁判 caipan 的 3v3 控制区参数模板（RMUL 2027 规则手册 3.3.2 / 3.3.4 / 3.3.5）
+# sim_decision.launch.py 默认加载本文件；做测试场景时复制一份改值，用
+#   ros2 launch my_car sim_decision.launch.py caipan_params:=/path/to/场景.yaml
+# 传进去。旧字段（current_hp / game_process / bullets_fired ...）仍由 launch 参数给，不要写在这里。
+# 这里全是“初值”，运行中用 ros2 param set /zhuanfa_node <名字> <值> 覆盖，之后按规则继续演化；
+# 控制区及内部比赛倒计时只在 game_process=4 时结算，到零进入结算，不推断同分赢家。
+# 节点旧字段默认 robot_id=7 / current_hp=400 / bullets_fired=750 / remain_time=300；launch 可覆盖。
+/**:
+  ros__parameters:
+    # ---- 三块控制区：ours/own/我方、enemy/敌方 都相对本机阵营 ----
+    # *_on：该方有非虚弱的存活机器人踩在这块区的交互卡上
+    center_ours_on: false
+    center_enemy_on: false
+    own_highland_ours_on: false
+    own_highland_enemy_on: false
+    enemy_highland_ours_on: false
+    enemy_highland_enemy_on: false
+    # *_progress：占领进度 0~5，计满 5 控制，减到 0 失去控制
+    center_ours_progress: 0
+    center_enemy_progress: 0
+    own_highland_ours_progress: 0
+    own_highland_enemy_progress: 0
+    enemy_highland_ours_progress: 0
+    enemy_highland_enemy_progress: 0
+
+    # ---- 控制度：开局 600，到 0 判负 ----
+    our_control_score: 600
+    enemy_control_score: 600
+    end_game_on_zero_score: true   # 有一方归零时把 game_process 置 5
+
+    # ---- 隧道增益（1.5 倍热量冷却，60s）----
+    tunnel_buff_active: false
+    tunnel_buff_remaining_s: 0     # active=true 且此值为 0 时按 60s
+
+    # ---- 本机血量/复活 ----
+    max_hp: 400                    # 哨兵上限血量
+    virtual_state: 0               # 0 正常 / 1 虚弱
+    simulate_respawn: true         # current_hp 在比赛中到 0：控制度 -10，读条（5/10/15...s）后 20% 血 + 虚弱
+    on_own_supply: false           # 本机在己方补给区：解除虚弱/无敌 + 每秒回 25%（落后 200/400 时 33%/50%）
+
+    # ---- 其他 ----
+    enemy_on_highland_num: 255     # 裁判显式给的高地敌人数 0~3；255 = 不给
+    enemy_in_center_num: 255       # 中央敌方机器人数 0~3；255 = 未知（决策按重兵处理，不强冲敌控中央）
+    # rmul：三块归属(0/1/2)和激活(0无/1我/2敌/3双方)、当前补给RFID(0/1/255未知)以1Hz采样保持。
+    # RFID官方3Hz；此处保守降采样到1Hz，不宣称精确复现官方发送频率。
+    # stamp 为10Hz消息时间，zone_stamp 为区域最后采样时间；控制度在所有模式独立发布。
+    # rmul 不发精确进度、人数、虚弱、隧道状态/倒计时，保留msg未知默认值。
+    # full 是10Hz作弊真值调试模式，不代表真实裁判；owner_only 仅中央归属，none 无区域观测。
+    zone_report_mode: rmul
+    pause_publish: false           # true = 停发，模拟裁判数据停更
+
+    # ---- 本机位姿自动判定（仅仿真：zhuanfa 虚拟底盘的 /Odometry 与 map 重合）----
+    # 开着时：本机踩中央=我方激活、当前己方补给卡=回血/解除虚弱（不使用离卡保持）、
+    # 进敌方补给禁区 >3s=黄牌。行为树把车开到哪，裁判就按哪结算（闭环测 3v3xi.xml）。
+    # 只想手动摆数据时设 false。矩形 [xmin, xmax, ymin, ymax]，map1 坐标（场地坐标 + 0.3），红方视角。
+    auto_sentry_zones: true
+    pose_topic: /Odometry
+    own_supply_rect: [0.3, 2.8, 6.3, 8.3]
+    center_rect: [4.8, 7.8, 2.8, 5.8]
+    # 自动隧道触发已禁用：补给卡不能替代第一张隧道卡，两卡身份/坐标未经核验。
+    # 保留下列旧参数仅为兼容；内部规则试验使用 trigger_tunnel_buff，不猜测两卡坐标。
+    own_tunnel_card_rect: [3.95, 4.8, 7.35, 8.3]
+    enemy_supply_rect: [9.8, 12.3, 0.3, 2.3]
+    activation_hold_s: 2.0         # 仅中央激活离卡保持；补给RFID和解虚弱使用当前卡
+    tunnel_window_s: 3.0

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="MainTree">
+  <include path="go_home.xml"/>
+
+  <include path="abc_home.xml"/>
+
+  <include path="abc_zhong.xml"/>
+
+  <include path="abc_patrols.xml"/>
+
+  <include path="go2ab.xml"/>
+
+  <BehaviorTree ID="MainTree">
+    <ReactiveSequence>
+      <WhileDoElse>
+        <CheckRemainingTime/>
+        <Sequence>
+          <SendGoalSync x="3.0"
+                        y="-4"/>
+          <CheckAtPosition x="3.0"
+                           y="-4.0"
+                           A="0.5"/>
+          <Sleep msec="4000"/>
+        </Sequence>
+        <Sequence>
+          <SendGoalSync x="3.0"
+                        y="-1"/>
+          <CheckAtPosition x="3.0"
+                           y="-1"
+                           A="0.5"/>
+          <Sleep msec="2500"/>
+        </Sequence>
+      </WhileDoElse>
+    </ReactiveSequence>
+  </BehaviorTree>
+
+  
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Condition ID="CheckAtPosition"
+               editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+      <input_port name="A"/>
+    </Condition>
+    <Action ID="CheckRemainingTime"
+            editable="true"/>
+    <Action ID="SendGoalSync"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+  </TreeNodesModel>
+
+</root>

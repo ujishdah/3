@@ -1,0 +1,8 @@
+source;share/caipan/hook/cmake_prefix_path.ps1
+source;share/caipan/hook/cmake_prefix_path.dsv
+source;share/caipan/hook/cmake_prefix_path.sh
+source;share/caipan/local_setup.bash
+source;share/caipan/local_setup.dsv
+source;share/caipan/local_setup.ps1
+source;share/caipan/local_setup.sh
+source;share/caipan/local_setup.zsh

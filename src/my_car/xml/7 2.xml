@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="MainTree">
+  <include path="go_home.xml"/>
+  <include path="abc_home.xml"/>
+  <include path="abc_zhong.xml"/>
+  <include path="abc_patrols.xml"/>
+  <include path="go2ab.xml"/>
+  <include path="go2abc_feedback.xml"/>
+  <BehaviorTree ID="MainTree">
+    <ReactiveSequence>
+      <PoseBasedAttitudeMode/>
+      <CheckSemanticAreahome home_flag="{home_flag}"/>
+      <CheckNoFireZone/>
+      <CheckProgressGame/>
+      <CheckSemanticAreaMode/>
+      <WhileDoElse>
+
+        <IsAim/>
+
+         <Sequence>
+              <SetChassisMode mode="4"/>
+              <Timeout msec="60000">
+                <SendGoalThroughSync x="4.0" y="-4.0"/>
+              </Timeout>
+              <Sleep msec="2000"/>
+        </Sequence>
+
+        <Sequence>
+
+            <Timeout msec="120000">
+              <SendGoalThroughSync x="-1.0" y="-15.5"
+                                 via_x="-4.0" via_y="-3.0"
+                                 via_x2="6.5" via_y2="-7.0"
+                                 via_x3="6.8" via_y3="-13.2" />
+            </Timeout>
+
+            <Sequence>
+              <Timeout msec="60000">
+                <SendGoalThroughSync x="6.5" y="-7.0"/>
+              </Timeout>
+              <Sleep msec="1000"/>                
+              <Sleep msec="2000"/>
+            </Sequence>
+
+            <Sequence>
+              <Timeout msec="60000">
+                <SendGoalThroughSync x="0.0" y="-2.0"/>
+              </Timeout>
+              <Sleep msec="2000"/>
+            </Sequence>
+
+            <Sequence>
+              <Timeout msec="60000">
+                <SendGoalThroughSync x="-3.0" y="-2.0"/>
+              </Timeout>
+              <Sleep msec="2000"/>
+            </Sequence>
+
+            <Sequence>
+              <Timeout msec="60000">
+                <SendGoalThroughSync x="-5.0" y="-3.0"/>
+              </Timeout>
+              <SetChassisMode mode="1"/>
+              <Sleep msec="2000"/>
+            </Sequence>
+
+       </Sequence>
+
+      </WhileDoElse>
+    </ReactiveSequence>
+  </BehaviorTree>
+  
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Action ID="CheckNoFireZone"
+            editable="true"/>
+    <Condition ID="CheckSemanticAreaMode"
+               editable="true"/>
+    <Condition ID="CheckSemanticAreahome"
+               editable="true">
+      <output_port name="home_flag"/>
+    </Condition>
+    <Action ID="IsAim"
+            editable="true"/>
+    <Action ID="PoseBasedAttitudeMode"
+            editable="true"/>
+        <Action ID="SetChassisMode"
+          editable="true">
+          <input_port name="mode"/>
+        </Action>
+  </TreeNodesModel>
+</root>

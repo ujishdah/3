@@ -1,0 +1,52 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/yk/hx_Sentry_jc_2025/install/teb_local_planner/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/teb_msgs/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/ros2_livox_simulation/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/rm_serial_driver/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/pid_position_follow/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/pb_omni_pid_pursuit_controller/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/rm_decision_interfaces/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/pointcloud_to_laserscan/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/nav2_navfn_planner/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/nav2_bt_navigator/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/fast_lio/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/livox_ros_driver2/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/linefit_ground_segmentation/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/imu_complementary_filter/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/costmap_converter/include/**",
+        "/home/yk/hx_Sentry_jc_2025/install/costmap_converter_msgs/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/caipan/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/plan1/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_localization/fast_lio/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_localization/point_lio/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_navigation/costmap_converter/costmap_converter/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_navigation/nav2_bt_navigator/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_navigation/nav2_navfn_planner/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_navigation/pb_omni_pid_pursuit_controller/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_navigation/pid_position_follow/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_navigation/teb_local_planner/teb_local_planner/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_perception/imu_complementary_filter/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_perception/linefit_ground_segmentation_ros2-main/linefit_ground_segmentation/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_perception/pointcloud_to_laserscan/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_serial_driver/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/rm_simulation/livox_laser_simulation_RO2/include/**",
+        "/home/yk/hx_Sentry_jc_2025/src/zhuanfa/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

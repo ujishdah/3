@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="go_home">
+  <BehaviorTree ID="go_home">
+    <Sequence>
+      <Iterate>
+        <SendGoalCondition x="0.8"
+                           y="-5.8"/>
+      </Iterate>
+      <WhileNotSuccess>
+        <CheckBloodVolume blood="370"/>
+      </WhileNotSuccess>
+    </Sequence>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Condition ID="CheckBloodVolume"
+               editable="true">
+      <input_port name="blood"/>
+    </Condition>
+    <Decorator ID="Iterate"
+               editable="true"/>
+    <Action ID="SendGoalCondition"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+    <Decorator ID="WhileNotSuccess"
+               editable="true"/>
+  </TreeNodesModel>
+
+</root>

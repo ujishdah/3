@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="MainTree">
+
+  <include path="abc_zhong.xml"/>
+  <BehaviorTree ID="MainTree">
+    <ReactiveSequence>
+      <CheckSemanticAreaMode/>
+      <SubTree ID="abc_zhong"
+               name="中场三点巡逻"
+               _blackboard="MainTree"
+               sleep_ms="5000"
+                       x1="4"
+                       x2="4"
+                       x3="3"
+                       y1="5"
+                       y2="-3"
+                       y3="4"
+               _autoremap="true"/>
+    </ReactiveSequence>
+  </BehaviorTree>
+
+</root>

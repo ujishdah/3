@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/my_car/libmy_car_rotate_to_heading.so" "TARGETS" "my_car_rotate_to_heading" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

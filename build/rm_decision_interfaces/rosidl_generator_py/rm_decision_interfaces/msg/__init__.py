@@ -1,0 +1,14 @@
+from rm_decision_interfaces.msg._all_robot_hp import AllRobotHP  # noqa: F401
+from rm_decision_interfaces.msg._armor import Armor  # noqa: F401
+from rm_decision_interfaces.msg._attitude import Attitude  # noqa: F401
+from rm_decision_interfaces.msg._energy_mechanism import EnergyMechanism  # noqa: F401
+from rm_decision_interfaces.msg._fire_flag import FireFlag  # noqa: F401
+from rm_decision_interfaces.msg._flag import Flag  # noqa: F401
+from rm_decision_interfaces.msg._friend_location import FriendLocation  # noqa: F401
+from rm_decision_interfaces.msg._goal_xy import GoalXY  # noqa: F401
+from rm_decision_interfaces.msg._mode import Mode  # noqa: F401
+from rm_decision_interfaces.msg._rfid import RFID  # noqa: F401
+from rm_decision_interfaces.msg._robot_status import RobotStatus  # noqa: F401
+from rm_decision_interfaces.msg._speed_solve import SpeedSolve  # noqa: F401
+from rm_decision_interfaces.msg._udp_data import UdpData  # noqa: F401
+from rm_decision_interfaces.msg._yaw import Yaw  # noqa: F401

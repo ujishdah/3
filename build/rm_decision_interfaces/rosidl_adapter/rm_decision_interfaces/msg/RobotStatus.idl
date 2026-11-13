@@ -1,0 +1,206 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rm_decision_interfaces/msg/RobotStatus.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module rm_decision_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "v1.6 0x0201 机器人性能体系数据")
+    struct RobotStatus {
+      @verbatim (language="comment", text=
+        "机器人ID （1~7->红，101~107->蓝）")
+      uint8 robot_id;
+
+      @verbatim (language="comment", text=
+        "血量")
+      uint16 current_hp;
+
+      @verbatim (language="comment", text=
+        "友方机器人颜色")
+      boolean friend_colcor;
+
+      @verbatim (language="comment", text=
+        "v1.6 0x0202 实时功率热量数据" "\n"
+        "枪口热量")
+      uint16 shooter_heat;
+
+      @verbatim (language="comment", text=
+        "剩余时间")
+      uint16 remain_time;
+
+      @verbatim (language="comment", text=
+        "比赛进程")
+      uint8 game_process;
+
+      @verbatim (language="comment", text=
+        "受击警告")
+      uint8 hit_warning;
+
+      @verbatim (language="comment", text=
+        "基地虚拟护盾")
+      uint8 base_virtual_shield;
+
+      @verbatim (language="comment", text=
+        "复活")
+      uint8 resurrection;
+
+      @verbatim (language="comment", text=
+        "己方前哨战")
+      uint16 outpost_hp;
+
+      @verbatim (language="comment", text=
+        "敌方前哨战")
+      uint16 enemy_outpost_hp;
+
+      @verbatim (language="comment", text=
+        "己方基地")
+      uint16 base_hp;
+
+      @verbatim (language="comment", text=
+        "敌方基地")
+      uint16 enemy_base_hp;
+
+      @verbatim (language="comment", text=
+        "剩余发弹量")
+      uint16 bullets_fired;
+
+      @verbatim (language="comment", text=
+        "剩余能量")
+      uint16 remaining_energy;
+
+      @verbatim (language="comment", text=
+        "己方符")
+      uint8 energy_rune;
+
+      @verbatim (language="comment", text=
+        "视觉消息" "\n"
+        "是否识别到 识别到为1")
+      uint8 self_aim;
+
+      @verbatim (language="comment", text=
+        "目标X坐标")
+      double target_x;
+
+      @verbatim (language="comment", text=
+        "目标Y坐标")
+      double target_y;
+
+      @verbatim (language="comment", text=
+        "雷达")
+      uint8 radar_set;
+
+      double radar_x;
+
+      double radar_y;
+
+      @verbatim (language="comment", text=
+        "云台手标点" "\n"
+        "手标点X坐标")
+      double ext_x;
+
+      @verbatim (language="comment", text=
+        "手标点Y坐标")
+      double ext_y;
+
+      double aim_x;
+
+      double aim_y;
+
+      int16 mode;
+
+      double distance_3d;
+
+      @verbatim (language="comment", text=
+        "===================== RMUL 2027 观测接口 =====================" "\n"
+        "依据2026-10-29协议。这里是ROS内部消息，不是电控自定义0xB6包布局。" "\n"
+        "当前实车rm_serial_driver尚未转发控制区/控制度；需电控配套后赋值，不能改包长冒充接入。" "\n"
+        "我方/敌方相对robot_id阵营；R/B固定场地区域需在接入层转换为own/enemy_highland。" "\n"
+        "默认未知；stamp=0/超时不得当作中立。精确进度等仅供显式full调试或有来源的估计。" "\n"
+        "官方0x0101不发送0~5进度。-1未知，0~5仅仿真内部真值调试。")
+      @default (value=-1)
+      int8 center_ours_progress;
+
+      @default (value=-1)
+      int8 center_enemy_progress;
+
+      @default (value=-1)
+      int8 own_highland_ours_progress;
+
+      @default (value=-1)
+      int8 own_highland_enemy_progress;
+
+      @default (value=-1)
+      int8 enemy_highland_ours_progress;
+
+      @default (value=-1)
+      int8 enemy_highland_enemy_progress;
+
+      @verbatim (language="comment", text=
+        "0x0101控制归属：0中立、1我控、2敌控、255未知；不以争夺覆盖既有控制权。")
+      @default (value=255)
+      uint8 center_owner;
+
+      @default (value=255)
+      uint8 own_highland_owner;
+
+      @default (value=255)
+      uint8 enemy_highland_owner;
+
+      @verbatim (language="comment", text=
+        "0x0003双方控制度：初始600；65535未知。与控制区占领进度不是同一量。")
+      @default (value=65535)
+      uint16 our_control_score;
+
+      @default (value=65535)
+      uint16 enemy_control_score;
+
+      @verbatim (language="comment", text=
+        "常规串口0x0204无隧道来源/剩余时间；真实观测模式保持未知。" "\n"
+        "仅显式full调试或具备来源及有效性的本地估计可填；不可把未知remaining=0当作已到期。")
+      @default (value=255)
+      uint8 tunnel_buff_active;
+
+      @default (value=0)
+      uint16 tunnel_buff_remaining_s;
+
+      @verbatim (language="comment", text=
+        "无官方直接虚弱布尔。0正常/1复活虚弱/255未知；full真值或连续HP+补给卡推断。")
+      @default (value=255)
+      uint8 virtual_state;
+
+      @verbatim (language="comment", text=
+        "非裁判直接信息：仅视觉等独立感知/显式full单测可填。255未知。")
+      @default (value=255)
+      uint8 enemy_on_highland_num;
+
+      @default (value=255)
+      uint8 enemy_in_center_num;
+
+      @verbatim (language="comment", text=
+        "生成时间，转发原样保留；不能用此10Hz整包时间代替下方1Hz区域采样时间。")
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "0x0101 event_data_2：激活和归属独立；0无/1己/2敌/3双方/255未知。" "\n"
+        "R高地bit16~17、B高地bit20~21、中央bit24~25；own/enemy需按阵营映射。")
+      @default (value=255)
+      uint8 center_activation;
+
+      @default (value=255)
+      uint8 own_highland_activation;
+
+      @default (value=255)
+      uint8 enemy_highland_activation;
+
+      builtin_interfaces::msg::Time zone_stamp;
+
+      @verbatim (language="comment", text=
+        "0x0209 bit0：本机当前检测己方补给区卡，0未检出/1检出/255未知。" "\n"
+        "不是离卡延时2秒的激活保持状态，也不代表双方控制区激活。")
+      @default (value=255)
+      uint8 own_supply_rfid;
+    };
+  };
+};

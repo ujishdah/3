@@ -1,0 +1,51 @@
+<SemanticMap>
+    <SemanticAreas>
+      <Area name="回家敌方半场">
+        <Boundary>
+          <Point x="25" y="8" />
+          <Point x="19.5" y="8" />
+          <Point x="19.5" y="5" />
+          <Point x="15" y="5" />
+          <Point x="14" y="4" />
+          <Point x="14" y="3" />
+          <Point x="12" y="2" />
+          <Point x="13" y="1.5" />
+          <Point x="14" y="2" />
+          <Point x="15" y="1" />
+          <Point x="15" y="-2" />
+          <Point x="12" y="-6" />
+          <Point x="10" y="-6" />
+          <Point x="10" y="-9" />
+          <Point x="25" y="-9" />
+        </Boundary>
+        <Description>多边形区域</Description>
+      </Area>
+      <Area name="回家中场">
+        <Boundary>
+          <Point x="19.5" y="8" />
+          <Point x="11" y="8" />
+          <Point x="11" y="5" />
+          <Point x="9" y="5" />
+          <Point x="6" y="1" />
+          <Point x="6" y="-2" />
+          <Point x="6.5" y="-3" />
+          <Point x="8" y="-2.2" />
+          <Point x="8.5" y="-3" />
+          <Point x="7" y="-4" />
+          <Point x="7" y="-5" />
+          <Point x="6" y="-6" />
+          <Point x="12" y="-6" />
+          <Point x="15" y="-2" />
+          <Point x="15" y="1" />
+          <Point x="14" y="2" />
+          <Point x="13" y="1.5" />
+          <Point x="12" y="2" />
+          <Point x="14" y="3" />
+          <Point x="14" y="4" />
+          <Point x="15" y="5" />
+          <Point x="19.5" y="5" />
+        </Boundary>
+        <Description>多边形区域</Description>
+      </Area>
+    </SemanticAreas>
+</SemanticMap>

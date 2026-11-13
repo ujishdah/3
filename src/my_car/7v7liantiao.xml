@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="MainTree">
+  <include path="go_home.xml"/>
+
+  <include path="abc_zhong.xml"/>
+
+  <include path="abc_patrols.xml"/>
+
+  <BehaviorTree ID="MainTree">
+    <ReactiveSequence>
+      <CheckSemanticAreaMode/>
+      <PoseBasedAttitudeMode/>
+      <CheckNoFireZone/>
+      <WhileDoElse>
+        <CheckProgressGame/>
+        <WhileDoElse>
+          <ParallelNode success_threshold="1"
+                        failure_threshold="2">
+            <Inverter>
+              <CheckBloodVolume blood="160"/>
+            </Inverter>
+            <Inverter>
+              <CheckBulletsFired bullets_fired="15"/>
+            </Inverter>
+          </ParallelNode>
+          <SubTree ID="go_home"
+                   _autoremap="true"/>
+          <WhileDoElse>
+            <CheckRemainingTime/>
+            <WhileDoElse>
+              <CheckEnergy/>
+              <Iterate>
+                <SubTree ID="abc_patrols"
+                         name="虚弱守家三点巡逻"
+                         _blackboard="MainTree"
+                         sleep_ms="10000"
+                         x1="5"
+                         x2="5.4"
+                         x3="4"
+                         y1="-3"
+                         y2="3.7"
+                         y3="0.4"
+                         _autoremap="true"/>
+              </Iterate>
+              <SubTree ID="abc_zhong"
+                       name="中场三点巡逻"
+                       _blackboard="MainTree"
+                       sleep_ms="10000"
+                       x1="7"
+                       x2="12"
+                       x3="9.1"
+                       y1="-2.8"
+                       y2="0"
+                       y3="-4"
+                       _autoremap="true"/>
+            </WhileDoElse>
+            <Sequence>
+              <Sequence>
+                <SendGoalSync x="5.4"
+                              y="3.7"/>
+                <CheckAtPosition x="5.4"
+                                 y="3.7"
+                                 A="0.5"/>
+                <Sleep msec="8000"/>
+              </Sequence>
+              <Sequence>
+                <SendGoalSync x="5"
+                              y="-3"/>
+                <CheckAtPosition x="5"
+                                 y="-3"
+                                 A="0.5"/>
+                <Sleep msec="8000"/>
+              </Sequence>
+            </Sequence>
+          </WhileDoElse>
+        </WhileDoElse>
+        <SendStop/>
+      </WhileDoElse>
+    </ReactiveSequence>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Condition ID="CheckAtPosition"
+               editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+      <input_port name="A"/>
+    </Condition>
+    <Condition ID="CheckBloodVolume"
+               editable="true">
+      <input_port name="blood"/>
+    </Condition>
+    <Condition ID="CheckBulletsFired"
+               editable="true">
+      <input_port name="bullets_fired"/>
+    </Condition>
+    <Condition ID="CheckEnergy"
+               editable="true"/>
+    <Action ID="CheckNoFireZone"
+            editable="true"/>
+    <Condition ID="CheckProgressGame"
+               editable="true"/>
+    <Action ID="CheckRemainingTime"
+            editable="true"/>
+    <Condition ID="CheckSemanticAreaMode"
+               editable="true"/>
+    <Decorator ID="Iterate"
+               editable="true"/>
+    <Control ID="ParallelNode"
+             editable="true">
+      <input_port name="success_threshold"/>
+      <input_port name="failure_threshold"/>
+    </Control>
+    <Action ID="PoseBasedAttitudeMode"
+            editable="true"/>
+    <Action ID="SendGoalSync"
+            editable="true">
+      <input_port name="x"/>
+      <input_port name="y"/>
+    </Action>
+    <Action ID="SendStop"
+            editable="true"/>
+  </TreeNodesModel>
+
+</root>

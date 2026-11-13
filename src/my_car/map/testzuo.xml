@@ -1,0 +1,13 @@
+<SemanticMap>
+    <SemanticAreas>
+      <Area name="小陀螺">
+        <Boundary>
+          <Point x="-4.0" y="-4.0" />
+          <Point x="-4.0" y="0.0" />
+          <Point x="-2.0" y="0.0" />
+          <Point x="-2.0" y="-5.0" />
+        </Boundary>
+        <Description>多边形区域</Description>
+      </Area>
+    </SemanticAreas>
+</SemanticMap>

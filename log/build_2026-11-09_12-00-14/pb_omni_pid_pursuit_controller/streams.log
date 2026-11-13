@@ -1,0 +1,81 @@
+[0.028s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_navigation/pb_omni_pid_pursuit_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller
+[0.093s] -- The C compiler identification is GNU 11.4.0
+[0.167s] -- The CXX compiler identification is GNU 11.4.0
+[0.172s] -- Detecting C compiler ABI info
+[0.276s] -- Detecting C compiler ABI info - done
+[0.281s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.281s] -- Detecting C compile features
+[0.282s] -- Detecting C compile features - done
+[0.284s] -- Detecting CXX compiler ABI info
+[0.399s] -- Detecting CXX compiler ABI info - done
+[0.405s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.406s] -- Detecting CXX compile features
+[0.406s] -- Detecting CXX compile features - done
+[0.409s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.638s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.715s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.896s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.901s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.912s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.923s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.940s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.987s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.990s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.127s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.193s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.272s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.289s] -- Looking for pthread.h
+[1.420s] -- Looking for pthread.h - found
+[1.420s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.554s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.559s] -- Found Threads: TRUE  
+[1.800s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.800s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.901s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.914s] [0mIn this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/pb_omni_pid_pursuit_controller` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.[0m
+[1.922s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.922s] -- Configured cppcheck include dirs: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_navigation/pb_omni_pid_pursuit_controller/include
+[1.922s] -- Configured cppcheck exclude dirs and/or files: 
+[1.923s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.923s] -- Configured cpplint exclude dirs and/or files: 
+[1.923s] -- Added test 'lint_cmake' to check CMake code style
+[1.923s] -- Added test 'xmllint' to check XML markup files
+[1.925s] -- Configuring done
+[1.989s] -- Generating done
+[1.996s] -- Build files have been written to: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller
+[2.013s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/rm_navigation/pb_omni_pid_pursuit_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller
+[2.014s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller -- -j14 -l14
+[2.081s] [ 33%] [32mBuilding CXX object CMakeFiles/pb_omni_pid_pursuit_controller.dir/src/omni_pid_pursuit_controller.cpp.o[0m
+[6.893s] [ 66%] [32mBuilding CXX object CMakeFiles/pb_omni_pid_pursuit_controller.dir/src/pid.cpp.o[0m
+[7.135s] [100%] [32m[1mLinking CXX shared library libpb_omni_pid_pursuit_controller.so[0m
+[7.588s] [100%] Built target pb_omni_pid_pursuit_controller
+[7.601s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller -- -j14 -l14
+[7.603s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller
+[7.611s] -- Install configuration: ""
+[7.611s] -- Execute custom install script
+[7.611s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller//pb_omni_pid_pursuit_controller.xml
+[7.622s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/include/pb_omni_pid_pursuit_controller/omni_pid_pursuit_controller.hpp
+[7.631s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/include/pb_omni_pid_pursuit_controller/pid.hpp
+[7.644s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/library_path.sh
+[7.654s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/library_path.dsv
+[7.663s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/lib/libpb_omni_pid_pursuit_controller.so
+[7.673s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/ament_index/resource_index/package_run_dependencies/pb_omni_pid_pursuit_controller
+[7.682s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/ament_index/resource_index/parent_prefix_path/pb_omni_pid_pursuit_controller
+[7.701s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/ament_prefix_path.sh
+[7.710s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/ament_prefix_path.dsv
+[7.720s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/path.sh
+[7.729s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/environment/path.dsv
+[7.737s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/local_setup.bash
+[7.747s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/local_setup.sh
+[7.756s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/local_setup.zsh
+[7.765s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/local_setup.dsv
+[7.781s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.dsv
+[7.794s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/ament_index/resource_index/packages/pb_omni_pid_pursuit_controller
+[7.803s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/ament_index/resource_index/nav2_core__pluginlib__plugin/pb_omni_pid_pursuit_controller
+[7.812s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.820s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/ament_cmake_export_include_directories-extras.cmake
+[7.829s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/ament_cmake_export_libraries-extras.cmake
+[7.838s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/pb_omni_pid_pursuit_controllerConfig.cmake
+[7.852s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/cmake/pb_omni_pid_pursuit_controllerConfig-version.cmake
+[7.863s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/pb_omni_pid_pursuit_controller/share/pb_omni_pid_pursuit_controller/package.xml
+[7.884s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/pb_omni_pid_pursuit_controller

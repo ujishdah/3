@@ -1,0 +1,75 @@
+[0.016s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/zhuanfa -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa
+[0.130s] -- The C compiler identification is GNU 11.4.0
+[0.238s] -- The CXX compiler identification is GNU 11.4.0
+[0.260s] -- Detecting C compiler ABI info
+[0.427s] -- Detecting C compiler ABI info - done
+[0.439s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.439s] -- Detecting C compile features
+[0.440s] -- Detecting C compile features - done
+[0.449s] -- Detecting CXX compiler ABI info
+[0.653s] -- Detecting CXX compiler ABI info - done
+[0.666s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.667s] -- Detecting CXX compile features
+[0.667s] -- Detecting CXX compile features - done
+[0.671s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.133s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.268s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.311s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.378s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.386s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.426s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.471s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.531s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.677s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.684s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.863s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.930s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.047s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.064s] -- Looking for pthread.h
+[2.168s] -- Looking for pthread.h - found
+[2.168s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.262s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.264s] -- Found Threads: TRUE  
+[2.312s] -- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+[2.344s] -- Found rm_decision_interfaces: 0.0.0 (/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake)
+[2.365s] -- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)
+[2.392s] -- Found tf2_msgs: 0.25.20 (/opt/ros/humble/share/tf2_msgs/cmake)
+[2.405s] -- Found tinyxml2_vendor: 0.7.7 (/opt/ros/humble/share/tinyxml2_vendor/cmake)
+[2.413s] -- Found TinyXML2: /usr/lib/x86_64-linux-gnu/libtinyxml2.so  
+[2.417s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.483s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.484s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/zhuanfa/include>
+[2.484s] -- Configured cppcheck exclude dirs and/or files: 
+[2.484s] -- Added test 'lint_cmake' to check CMake code style
+[2.485s] -- Added test 'uncrustify' to check C / C++ code style
+[2.485s] -- Configured uncrustify additional arguments: 
+[2.485s] -- Added test 'xmllint' to check XML markup files
+[2.486s] -- Configuring done
+[2.497s] -- Generating done
+[2.501s] -- Build files have been written to: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa
+[2.516s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/src/zhuanfa -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa
+[2.518s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa -- -j14 -l14
+[2.601s] [ 50%] [32mBuilding CXX object CMakeFiles/zhuanfa_node.dir/src/zhuanfa_node.cpp.o[0m
+[12.859s] [100%] [32m[1mLinking CXX executable zhuanfa_node[0m
+[13.432s] [100%] Built target zhuanfa_node
+[13.442s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa -- -j14 -l14
+[13.443s] Invoking command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa
+[13.450s] -- Install configuration: ""
+[13.450s] -- Execute custom install script
+[13.450s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/lib/zhuanfa/zhuanfa_node
+[13.458s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/ament_index/resource_index/package_run_dependencies/zhuanfa
+[13.465s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/ament_index/resource_index/parent_prefix_path/zhuanfa
+[13.473s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/environment/ament_prefix_path.sh
+[13.481s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/environment/ament_prefix_path.dsv
+[13.488s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/environment/path.sh
+[13.496s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/environment/path.dsv
+[13.503s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/local_setup.bash
+[13.510s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/local_setup.sh
+[13.518s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/local_setup.zsh
+[13.526s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/local_setup.dsv
+[13.534s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.dsv
+[13.541s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/ament_index/resource_index/packages/zhuanfa
+[13.548s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/cmake/zhuanfaConfig.cmake
+[13.555s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/cmake/zhuanfaConfig-version.cmake
+[13.562s] -- Symlinking: /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/zhuanfa/share/zhuanfa/package.xml
+[13.570s] Invoked command in '/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa' returned '0': AMENT_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhf/hx_Sentry_jc_2025_small_pointlio_3v3/build/zhuanfa
